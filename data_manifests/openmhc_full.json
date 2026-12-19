@@ -1,0 +1,341 @@
+{
+  "revision": "2026-11-01T16:55:53.793587Z",
+  "manifest_sha256": "20f92f15bb7175a2ebb627bfc34f03de525395a562116be97bedb65807656839",
+  "files": [
+    {
+      "path": "dataset_version.json",
+      "bytes": 97,
+      "md5": "9bf6fb5a411ef713702496481ec47ddd"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6740,
+      "md5": "7749e67fbf6ebb549be4f411f12c9d65"
+    },
+    {
+      "path": "archives/daily_hf_full.tar.gz.part-00",
+      "bytes": 2147483648,
+      "md5": "6822f91d71e22c97e3fa8585cc221552"
+    },
+    {
+      "path": "archives/daily_hf_full.tar.gz.part-01",
+      "bytes": 2147483648,
+      "md5": "54fdd9f92e91fb844d3f16ed713ead32"
+    },
+    {
+      "path": "archives/daily_hf_full.tar.gz.part-02",
+      "bytes": 2147483648,
+      "md5": "5c700b3b33fd503e2509d015b58d9955"
+    },
+    {
+      "path": "archives/daily_hf_full.tar.gz.part-03",
+      "bytes": 2147483648,
+      "md5": "1dc447ea5e7f6570eb72a772f0a914dc"
+    },
+    {
+      "path": "archives/daily_hf_full.tar.gz.part-04",
+      "bytes": 192802269,
+      "md5": "460de0b8dc9e700162e5bc6c66025107"
+    },
+    {
+      "path": "archives/daily_hourly_hf_full.tar.gz",
+      "bytes": 465828786,
+      "md5": "8bb2b41f57ad9a8c0c2273a3711c4d2d"
+    },
+    {
+      "path": "archives/hdf5_sharable_2026_full.tar.gz.part-00",
+      "bytes": 2147483648,
+      "md5": "6e80833f6cf9924a9b5349d54fa34f00"
+    },
+    {
+      "path": "archives/hdf5_sharable_2026_full.tar.gz.part-01",
+      "bytes": 2147483648,
+      "md5": "f5373b3c5942f455856497dcb4be4d23"
+    },
+    {
+      "path": "archives/hdf5_sharable_2026_full.tar.gz.part-02",
+      "bytes": 2147483648,
+      "md5": "ab8e057f0ce4cb8bff16f9cf0d1cbda5"
+    },
+    {
+      "path": "archives/hdf5_sharable_2026_full.tar.gz.part-03",
+      "bytes": 2147483648,
+      "md5": "2f44cf1023f6fe13fda72805f274f45e"
+    },
+    {
+      "path": "archives/hdf5_sharable_2026_full.tar.gz.part-04",
+      "bytes": 1043601543,
+      "md5": "e3b094f5262b26f11581cfd4378154cd"
+    },
+    {
+      "path": "archives/hourly_trajectory_full.tar.gz",
+      "bytes": 1192236464,
+      "md5": "28b0292419762349b78b78ba8ee62141"
+    },
+    {
+      "path": "archives/minute_trajectory_full.tar.gz.part-00",
+      "bytes": 2147483648,
+      "md5": "f45e98df54df01a83d0ea31a4be67bb7"
+    },
+    {
+      "path": "archives/minute_trajectory_full.tar.gz.part-01",
+      "bytes": 2147483648,
+      "md5": "8079239de75476f34c52ffedf002e408"
+    },
+    {
+      "path": "archives/minute_trajectory_full.tar.gz.part-02",
+      "bytes": 2147483648,
+      "md5": "6115e318490b044a7a1b1bc41ba76ebc"
+    },
+    {
+      "path": "archives/minute_trajectory_full.tar.gz.part-03",
+      "bytes": 2147483648,
+      "md5": "5410bc4d67b62560da7b21ceb0e1ba52"
+    },
+    {
+      "path": "archives/minute_trajectory_full.tar.gz.part-04",
+      "bytes": 2147483648,
+      "md5": "8bdbca6dcbe4f4cddb7cde1632c85ffa"
+    },
+    {
+      "path": "archives/minute_trajectory_full.tar.gz.part-05",
+      "bytes": 2147483648,
+      "md5": "71f740ebf83c5c917ee1bb47e172b320"
+    },
+    {
+      "path": "archives/minute_trajectory_full.tar.gz.part-06",
+      "bytes": 2147483648,
+      "md5": "88aaaef6f380f848bc271b4b90e62744"
+    },
+    {
+      "path": "archives/minute_trajectory_full.tar.gz.part-07",
+      "bytes": 2147483648,
+      "md5": "c4d8bdbf477ea07a4da7b47a9a04ea3c"
+    },
+    {
+      "path": "archives/minute_trajectory_full.tar.gz.part-08",
+      "bytes": 2147483648,
+      "md5": "5c850da99dab3fc921b16555e9273b4a"
+    },
+    {
+      "path": "archives/minute_trajectory_full.tar.gz.part-09",
+      "bytes": 731711541,
+      "md5": "f775a6cb5a4c1e6d38f6215b403b359b"
+    },
+    {
+      "path": "data/forecasting_sample_index/day_remain_mask.json",
+      "bytes": 20739614,
+      "md5": "f9b0bcb7a339cda8cb46a52e38d68c2a"
+    },
+    {
+      "path": "data/forecasting_sample_index/sample_index_P_24_M.json",
+      "bytes": 11166481,
+      "md5": "a27867890605dbb9ba19aad12bb991d7"
+    },
+    {
+      "path": "data/forecasting_sample_index/sample_index_P_24_M_H_7_3.json",
+      "bytes": 10003660,
+      "md5": "a36793b580f2237ffd03241b36c34814"
+    },
+    {
+      "path": "data/forecasting_sample_index/sample_index_P_24_M_H_7_3_S_100.json",
+      "bytes": 1468680,
+      "md5": "829f3b37c4cae7b5d7acd347f27f1539"
+    },
+    {
+      "path": "data/forecasting_sample_index/sample_index_P_24_raw.json",
+      "bytes": 42626756,
+      "md5": "cef62e4930b3b94e42817df52c5f9d2b"
+    },
+    {
+      "path": "data/forecasting_sample_index/sample_index_P_48_M.json",
+      "bytes": 9399378,
+      "md5": "a7d7a230f3c93ffaec99b2f923469d6b"
+    },
+    {
+      "path": "data/forecasting_sample_index/sample_index_P_48_M_H_7_3.json",
+      "bytes": 8900253,
+      "md5": "34e24f6e2a4378c6b3c0471fc2b538af"
+    },
+    {
+      "path": "data/forecasting_sample_index/sample_index_P_48_M_H_7_3_S_100.json",
+      "bytes": 1355316,
+      "md5": "f9e43cbc09b0188eef233c8be336aa33"
+    },
+    {
+      "path": "data/forecasting_sample_index/sample_index_P_48_raw.json",
+      "bytes": 42472183,
+      "md5": "0293c70109989f9aaec2b99b23464157"
+    },
+    {
+      "path": "data/imputation/masks/sharable_users_seed42_2026_max91d/test/intensity_failure.npz",
+      "bytes": 85838,
+      "md5": "7fcd3b5d24dfa3f08d141511f92ba75a"
+    },
+    {
+      "path": "data/imputation/masks/sharable_users_seed42_2026_max91d/test/random_noise.npz",
+      "bytes": 10853001,
+      "md5": "0505c05cceffbc168855dc5c15366814"
+    },
+    {
+      "path": "data/imputation/masks/sharable_users_seed42_2026_max91d/test/signal_slice.npz",
+      "bytes": 3484170,
+      "md5": "e9b1f73b21f71df0b38ca488e3a81efc"
+    },
+    {
+      "path": "data/imputation/masks/sharable_users_seed42_2026_max91d/test/sleep_gap.npz",
+      "bytes": 1865504,
+      "md5": "92b3713a76e68716364acf7547468387"
+    },
+    {
+      "path": "data/imputation/masks/sharable_users_seed42_2026_max91d/test/temporal_slice.npz",
+      "bytes": 4453874,
+      "md5": "2bc54b34b63d0edf2c4ba62fc15b7343"
+    },
+    {
+      "path": "data/imputation/masks/sharable_users_seed42_2026_max91d/test/workout_gap.npz",
+      "bytes": 528153,
+      "md5": "cf2e761b3a55a3a911b24f302bd440b8"
+    },
+    {
+      "path": "data/imputation/masks/sharable_users_seed42_2026_max91d/val/intensity_failure.npz",
+      "bytes": 30628,
+      "md5": "282d8a96ef7b5986c0d8079912d19091"
+    },
+    {
+      "path": "data/imputation/masks/sharable_users_seed42_2026_max91d/val/random_noise.npz",
+      "bytes": 3880809,
+      "md5": "65ad833e3ef31e721e0e340edd6b75a5"
+    },
+    {
+      "path": "data/imputation/masks/sharable_users_seed42_2026_max91d/val/signal_slice.npz",
+      "bytes": 1270344,
+      "md5": "17ceb7f66b235f3fc4227438d6c6e969"
+    },
+    {
+      "path": "data/imputation/masks/sharable_users_seed42_2026_max91d/val/sleep_gap.npz",
+      "bytes": 712280,
+      "md5": "a57719b3de71bb4588e5adbd4ac7d8d2"
+    },
+    {
+      "path": "data/imputation/masks/sharable_users_seed42_2026_max91d/val/temporal_slice.npz",
+      "bytes": 1603571,
+      "md5": "90540841c46910e9395e12866221ed38"
+    },
+    {
+      "path": "data/imputation/masks/sharable_users_seed42_2026_max91d/val/workout_gap.npz",
+      "bytes": 204510,
+      "md5": "3cf3ce29b893c160950c620f381c51f6"
+    },
+    {
+      "path": "data/labels/context_labels.json",
+      "bytes": 68077938,
+      "md5": "ef76a736ccbb531af8415920e1b7a809"
+    },
+    {
+      "path": "data/labels/enrollment_info.json",
+      "bytes": 1750748,
+      "md5": "11d2d83a35573e7c6bd7ff0ac28881ac"
+    },
+    {
+      "path": "data/labels/healthkit_daily.json",
+      "bytes": 376042637,
+      "md5": "49d15bf353a2aafc9b46291684593316"
+    },
+    {
+      "path": "data/labels/healthkit_daily.parquet",
+      "bytes": 31900247,
+      "md5": "c81cca6a6483ccac9751aa78a62624be"
+    },
+    {
+      "path": "data/labels/labels_wide.parquet",
+      "bytes": 1103289,
+      "md5": "8eeff9545f62c12ffcb0999034343585"
+    },
+    {
+      "path": "data/labels/label_pretty_names.json",
+      "bytes": 6021,
+      "md5": "79892117967cd86ca56f4f7463381734"
+    },
+    {
+      "path": "data/labels/label_types.json",
+      "bytes": 13180,
+      "md5": "b28c3bf3db32a4d00024acae27416805"
+    },
+    {
+      "path": "data/labels/label_validity.json",
+      "bytes": 17510970,
+      "md5": "b0dee3bc91ff0aae0bda300a07662dcb"
+    },
+    {
+      "path": "data/labels/label_validity.parquet",
+      "bytes": 357702,
+      "md5": "da62c410f1d6bc59d410369b5dbf6857"
+    },
+    {
+      "path": "data/labels/last_labels.json",
+      "bytes": 107942405,
+      "md5": "1cda5187e51111600adabf21d6e853f6"
+    },
+    {
+      "path": "data/labels/ordinal_dictionary.json",
+      "bytes": 7222,
+      "md5": "71f320706cfc2b5cccfa624e4a54ab7c"
+    },
+    {
+      "path": "data/labels/README.md",
+      "bytes": 3407,
+      "md5": "6ba0792b803f97a5fbf73e81579f1ef3"
+    },
+    {
+      "path": "data/labels/RELEASE_NOTES.md",
+      "bytes": 16817,
+      "md5": "c27dbc61b6a9a2759427ae370264930d"
+    },
+    {
+      "path": "data/labels/user_device_info.json",
+      "bytes": 6354810,
+      "md5": "847cac2ec04161e5f68b23ddf3f3b5d8"
+    },
+    {
+      "path": "data/labels/validity_config.json",
+      "bytes": 1090,
+      "md5": "53672d7396a0d57f0e338cfd69ed66b9"
+    },
+    {
+      "path": "data/processed/daily_labels_lookup.parquet",
+      "bytes": 10657813,
+      "md5": "60edd041bfb6f7ec1b0efbf7c64600db"
+    },
+    {
+      "path": "data/processed/daily_labels_lookup_full_history.parquet",
+      "bytes": 10635736,
+      "md5": "c7689a738aeb322d70f239bd08dd374f"
+    },
+    {
+      "path": "data/processed/normalization_stats.json",
+      "bytes": 677,
+      "md5": "b24664527fb5c03756bbfb19169cfc68"
+    },
+    {
+      "path": "data/processed/normalization_stats_hourly.json",
+      "bytes": 672,
+      "md5": "1a54ff618f265fe7c83fc6ecc7f011c1"
+    },
+    {
+      "path": "data/processed/weekly_labels_lookup_stride7_full_history.parquet",
+      "bytes": 3419005,
+      "md5": "c98b1285fac4f7c0d2890baa9af2b0bb"
+    },
+    {
+      "path": "data/processed/window_index_w7_s7_d5.parquet",
+      "bytes": 4771599,
+      "md5": "1af90a88ed318c044793b7384745a818"
+    },
+    {
+      "path": "data/splits/sharable_users_seed42_2026.json",
+      "bytes": 513830,
+      "md5": "3cd1a2ab82a266d4d562f73c77f26638"
+    }
+  ]
+}
