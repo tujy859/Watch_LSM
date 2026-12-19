@@ -145,7 +145,7 @@ def put(r, dest, n, do_md5=False):
             raise ValueError("unsafe temporary path")
         if temp.exists() and (temp.stat().st_nlink != 1 or temp.stat().st_size > n):
             raise ValueError("invalid partial file")
-        with temp.open("r+b" if temp.exists() else "xb") as f:
+        with temp.open("r+b" if temp.exists() else "x+b") as f:
             if not (temp.stat().st_file_attributes & 2048):
                 raise ValueError("uncompressed")
             while prefix := f.read(2**20):
