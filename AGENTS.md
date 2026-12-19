@@ -9,9 +9,11 @@
 
 ## 一、当前动态工作交接看板 (Active Handover & Task State)
 
-*最后更新时间：2026-12-19（Asia/Shanghai，OpenMHC 整理，研究继续暂停）*
+*最后更新时间：2026-12-19（Asia/Shanghai，OpenMHC 双机传输准备，研究继续暂停）*
 
-> **当前工作**：仅整理和验证 OpenMHC Full。已快进至 0f9aebb，原展开目录通过同盘改名迁入 datasets/openmhc/data，保留 NTFS 压缩。45 项元数据、官方划分 7136/1189/3569 及 7 张 Parquet 表已通过。daily_hf 与 minute_trajectory 正在断点续解，进度及复读结果见本机 .local/openmhc-audit。下一步确认全部格式、参与者和 SHA-256 验证结果后评估重复项，保留原始下载。参见 [双机说明](docs/openmhc.md)。开发机以小样本为主，另一台存全量，OpenMHC 两机都保留全量。其他数据按需恢复，不自动补齐 PulseDB。
+> **接收机准备（12月19日）**：已从 Git 快进到 `815de7b`，收到脚本、文档与 67 项发布清单。接收机尚无 `datasets/openmhc/`，未确认下载机的共享路径或访问权限，未修改系统共享、传输数据或解压。[局域网步骤](docs/openmhc.md#windows-局域网传输)仅针对约 40.95 GB 的标准包（含随包清单共 68 个文件）。下一步由下载机核验或整理 `datasets/openmhc/full`，提供临时只读共享路径后测试访问。接收机文件系统为 NTFS，项目 venv 有 h5py，完整验收前还需 pyarrow。下载机的解压状态见下条，不能据此推断接收机数据就绪。
+
+> **下载机记录（12月19日，815de7b）**：仅整理和验证 OpenMHC Full。已快进至 0f9aebb，原展开目录通过同盘改名迁入 datasets/openmhc/data，保留 NTFS 压缩。45 项元数据、官方划分 7136/1189/3569 及 7 张 Parquet 表已通过。daily_hf 与 minute_trajectory 正在断点续解，进度及复读结果见下载机 .local/openmhc-audit。下一步确认全部格式、参与者和 SHA-256 验证结果后评估重复项，保留原始下载。参见 [双机说明](docs/openmhc.md)。开发机以小样本为主，另一台存全量，OpenMHC 两机都保留全量。其他数据按需恢复，不自动补齐 PulseDB。
 
 > **研究暂停指令（11月6日收尾）**：用户认为当前方向跑偏，要求先收尾。**停止继续扩展研究、实验与诊断，不自动执行此前建议或恢复任何队列；后续方向等待用户重新确定。** 已完成[收尾记录](docs/session_closeout_2026-11-06.md)，只读进程核查未发现Python/Pythonw或WSL运行进程；无须终止任务。历史结果、代码、数据及本机产物保留。下方旧授权和待办均为历史上下文，不构成当前继续执行的授权。
 
