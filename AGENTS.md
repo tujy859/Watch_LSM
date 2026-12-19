@@ -9,7 +9,9 @@
 
 ## 一、当前动态工作交接看板 (Active Handover & Task State)
 
-*最后更新时间：2026-12-19（Asia/Shanghai，OpenMHC 双机试读通过，研究继续暂停）*
+*最后更新时间：2026-12-19（Asia/Shanghai，OpenMHC 下载机续解与清理范围复核，研究继续暂停）*
+
+> **下载机复核（12月19日 22:25）**：正式分片 daily_hf 481/626、minute_trajectory 456/1051，尚在用 `--from-downloads` 读取分卷，勿移动或删除下载源。HDF5 全部参与者与首尾日抽读、两组小时级数据、元数据、Parquet 与官方划分已核验。后台在各组解压后核验 Arrow，最后复读五组 SHA-256。下一步查看下载机 `.local/openmhc-audit/final.log` 的 SUCCESS 与错误日志。已比对 Downloads 中 66 个文件（含手工合并与展开副本），候选明细仅在本机 `.local/openmhc-audit/downloads-review.json`。本次未删除。验收后按清单复查再决定清理，保留 `datasets/openmhc/full` 和 `data`，不改动现有共享。
 
 > **双机试读通过（12月19日）**：用户要求先验证[局域网试读小清单](docs/openmhc.md#windows-局域网传输)。首次自动认证错误 86 已通过接收机 Windows 交互登录解决。接收机在桌面会话中建立临时只读映射，读取 `openmhc.json` 共 196,956 字节，SHA-256 与仓库固定值一致，67/67 条路径、大小及 MD5 清单字段一致。接收机未复制或复读实际归档。按用户要求保留非持久映射，两机继续用各自的 Git 工作区、venv 与本机数据开发，不自动同步全量、不把共享盘当开发目录。使用结束后先断开接收机映射，再按下条关闭共享。
 
