@@ -9,7 +9,23 @@
 
 ## 一、当前动态工作交接看板 (Active Handover & Task State)
 
-*最后更新时间：2026-12-20（Asia/Shanghai，永久共享与 PulseDB 单文件修复完成，研究继续暂停）*
+> **2026-12-22 OpenMHC 三赛道全部复现任务收尾（无后台训练/评测进程，按论文正式 `B=1,000` 口径完成统一审计与图表更新）**：接续 12 月 21 日暂停断点，已完成全部剩余模型训练、评测、官方 `B=1,000`（`seed=42`）受试者聚类自助法计分、零泄漏独立审计及 5 组 300-DPI 图表重绘与视觉验收，详见 [OpenMHC 三赛道完整复现报告](docs/openmhc_tsfm_reproduction.md) 与 [`docs/results/openmhc_repro/`](docs/results/openmhc_repro/)。全部 23 组本机评测运行回退率均为 **`0.0%`**，未改动原 `.venv`、`datasets/openmhc/data/`、PulseDB 数据或两机共享配置。
+> - **Track 2B（827 人 / 43,563 窗，10 本地 + 4 HF 参考，14 模型池 `B=1,000`）**：`Chronos-2` LoRA 从 `checkpoint-250` 无缝续训至 Step 400（`eval_loss` 单调由 `1.4605` 降至 **`1.3576`**，CPU fp32 合并最大相对差 `7.63e-5`），全测试集评测取得 Skill **`+0.4136`** [0.3939, 0.4380]、平均排位 `5.000`、最差亚组 $S_{\text{worst}} = +0.4020$（Activity `+0.3044` / Physiology `+0.2756` / Sleep `+0.6702` / Workout `+0.2885`），高于同 `ctx=336` 零样本（`+0.3325`）、官方微调（`+0.3663`）与 `ctx=8192` 官方锚点（`+0.3757`），并与此前全量自训 `DLinear`（`+0.3704`）、`SegRNN`（`+0.3385`）、`MixLinear`（`+0.2987`）一并归档。
+> - **Track 2A（全量 1,777 人 + 无偏 120 人匹配双池，`B=1,000`）**：官方 `dlinear_imp_official` 全量 1,777 人（88,081 天 / 7.84 亿点 / 47,943 行）评测完成（Skill **`-0.0586`** [-0.0795, -0.0375]，与 HF 基质 `corr = 1.00000000`、`median_abs_diff = 1.57e-8`）；实现零近似掩码 token 剪枝 + 观测长度分桶（fp32 最大差 `2.56e-5`，提速 3.59×）并修复无 `jsonargparse` 检查点加载，在 120 人无偏匹配队列（5,074 天 / 3,054 行）上官方 `lsm2_official` 取得 **`+0.6201`**（与同队列 HF 基质 `+0.6203` 相关性 `0.99999845`），本机受控 300 步 `lsm2_retrained`（0.03% 论文步数预算，`val_loss` `0.8500 → 0.6341`）整体 `-0.6646` 但在 `signal_slice` 跨通道缺失已得 `+0.2879`。
+> - **Track 1（全部 1,762 测试受试者 / 32 任务 / 30,999 行，7 本地 + 4 HF 参考，11 模型池 `B=1,000`）**：利用零近似剪枝（fp32 最大差 `1.19e-7`，实测 `10.5 days/s`），官方 `lsm2_official (k<=5d/人)` 仅用全历史 1.8% 天数（18,352 / 1,014,755 天）即达 **`+0.1569`** [0.1321, 0.1802]（恢复全历史 `+0.1647` 的 **95.2%**，`corr = 0.9966`，$S_{\text{worst}} = +0.1390$），显著优于 XGBoost（`+0.1230`）与 MultiRocket（`+0.0789`）；本机 300 步 `lsm2_retrained (k<=5d)` 为 `-0.0554`；三组 `Chronos-2 (ctx=336)` 冻结探针（`chronos2_lora_retrained` `-0.0801`、`chronos2_official_ft` `-0.0904`、`chronos2_zeroshot` `-0.0904`）均弱于含人口学 `Linear` 基线，与论文表 2 一致。
+> - **边界与环境说明**：WBM（需 CUDA `mamba-ssm`）与 Toto（33 A100 GPU-h）仍不适用于本机；全部训练权重与 per-user 中间产物保留在 `.local/openmhc-repro/`（已忽略不入 Git），本轮成果已提交至 `main`。
+
+*最后更新时间：2026-12-22（Asia/Shanghai，OpenMHC 三赛道复现与 `B=1,000` 审计全部完成，无后台进程）*
+
+> **2026-12-22 两机共享收尾**：用户截图显示两台电脑的 WLAN 地址绑定已启用，IP、MAC 与笔记本及邻居记录一致，未测试重新租约。笔记本 OpenMHC 临时只读共享在连接数为 0 时已关闭，专用 WLAN 入站放行已撤销，原标记已归档。保留当前远程管理员限制和 Tailscale 的动态 SMB 入站拦截（未持久化）。下方临时共享保留及待关停记录已过期，无须再运行旧关停脚本。永久共享映射正常，中转目录可访问。OpenMHC 正式包文件数、总字节数和清单 SHA-256 复核通过。
+
+> **2026-12-22 两机副本清理完成**：已按用户授权删除 OpenMHC 下载清单 66 个重复文件（70,138,119,301 字节），以及 PulseDB 笔记本下载件、工作站中转件和旧损坏备份三份（各 366,683,085 字节）。共 69 个文件，71,238,168,556 字节。下方副本保留及待清理记录已过期。OpenMHC 正式包 68 文件复读校验通过，删除后核对包文件信息及五组展开清单文件存在性。工作站 PulseDB 正式件删除前逐窗核验、删除后复读 SHA-256 均通过。笔记本证据在 `.local/openmhc-audit/cleanup-20261222/`。保留校验日志、目录、模型及检查点。未改网络和共享。
+
+> **2026-12-21 OpenMHC 复现阶段性收尾（历史快照，已被上方 2026-12-22 完成记录替代）**：已完成 OpenMHC 论文下载与深度解析（[OPENMHC_ANALYSIS.md](papers/analyses/OPENMHC_ANALYSIS.md)、[openmhc_2607.16235v4.pdf](papers/openmhc_2607.16235v4.pdf)）、独立实验环境 `.local/openmhc-venv`（PyTorch `2.9.1+xpu` Intel Arc 可用，原 `.venv` 未改动）、全部 9 条可复用脚本以及三大赛道阶段复现与审计，详见 [OpenMHC 复现与交接报告](docs/openmhc_tsfm_reproduction.md) 及 [`docs/results/openmhc_repro/`](docs/results/openmhc_repro/)。
+> - **已完成全量测试集复现（均 0.0% fallback，与官方 HF 基质高度一致）**：Track 2B（827 人 / 43,563 窗）完成 `Seasonal Naive`（`corr=1.000000`）、官方发布权重 `DLinear`/`SegRNN`/`MixLinear`（`corr>=0.999999997`）、**本机全量 596,047 窗 30 epoch 从头自训** `DLinear`（Skill **`+0.3704`**, $S_{\text{worst}} +0.3563$）、`SegRNN`（`+0.3385`）、`MixLinear`（`+0.2987`），以及 `Chronos-2` `ctx=336` 零样本（`+0.3325`）与官方微调版（**`+0.3663`**，Workout `+0.2502`）及 5 人 `ctx=8192` 探针（`corr>=0.9999991`）；Track 2A（1,777 人 / 88,081 天 / 6 场景）完成 `LOCF`、`Linear`（**`+0.2147`**，对齐论文表 3 `+0.215`）、`Mean`（`-1.1843`）；Track 1（1,762 人 / 32 任务）完成低内存 `Linear`（`corr=1.000000`）与 `MultiRocket`（**`+0.0789`**，对齐论文表 2 `+0.081`）。
+> - **已暂停事项与续跑锚点（均已于 2026-12-22 续跑完成）**：`Chronos-2` LoRA 本机微调（`r=16, lr=4.65e-5, bs=760`, XPU bf16）于 Step 265 暂停，`eval_loss` 单调降至 Step 250 `1.3603`，检查点完好保留于 `.local/openmhc-repro/trained_releases/chronos2_lora_retrained/trainer_work/checkpoint-250`；LSM-2 预训练、Track 2A 神经填补与 Track 1 基础模型表征评测脚本均已就绪，续跑命令见报告第 5 节。WBM（需 CUDA `mamba-ssm`）与 Toto（33 A100 GPU-h）不适用于本机。本轮未改动原 `.venv`、`datasets/openmhc/data/` 或 PulseDB 文件。
+
+> **12月20日交接已补齐**：见 [PulseDB 数据及 OpenMHC 复现交接](docs/session_handover_2026-12-20.md)。PulseDB 单文件修复已验收，后续只按任务补差；OpenMHC 笔记本 Full 已就绪，建议下一会话先跑小时级 Seasonal Naive，再训练 DLinear。本轮未启动训练、下载、同步或清理。
 
 > **双机传输与修复完成（12月20日 17:48，下方待登录、待修复均为历史状态）**：工作站已配置独立的永久加密 SMB 共享，笔记本已验证持久映射、Windows 凭据登记及局域网读写。仅用于文件中转，项目、环境、正式数据和训练仍各自本地管理。防火墙限定本次两机 WLAN 地址，地址或网络类型改变时需复核，未重启测试。旧 OpenMHC 临时共享仍独立保留。
 

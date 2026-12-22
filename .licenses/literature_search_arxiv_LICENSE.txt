@@ -1,0 +1,2 @@
+arXiv API Terms of Use notice recorded on 2026-12-20T20:05:36.9095930+08:00.
+Users must review https://info.arxiv.org/help/api/index.html and verify the license of each paper retrieved via literature-search-arxiv (e.g., arXiv:2607.16235v4).

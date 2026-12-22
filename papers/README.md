@@ -61,8 +61,9 @@
 
 ## 本地已有调研资料
 
+- [OpenMHC (NeurIPS 2026 / arXiv:2607.16235v4) 深度解析](analyses/OPENMHC_ANALYSIS.md)：含 19 通道分钟/小时级派生数据集、Track 1（32 项预测）/ Track 2A（6 场景插补）/ Track 2B（24h 多变量预测）协议、LSM-2 / WBM / Chronos-2 / Toto / PyPOTS 架构与训练超参及本机复现边界；PDF 原文见 [openmhc_2607.16235v4.pdf](openmhc_2607.16235v4.pdf)，全文文本见 [openmhc_raw.txt](analyses/openmhc_raw.txt)。
 - [历史全景调研](PHYSIOLOGICAL_FOUNDATION_MODELS_SURVEY.md)：提供早期研究背景，技术事实与数值在采用前需复核。
-- [逐篇解析](analyses/)：当前含 SensorFM、PaPaGei、Pulse-PPG、Samsung xMAE/HiMAE、SleepFM、MOMENT、LIMU-BERT、Mantis 共 8 份 Markdown 分析。
+- [逐篇解析](analyses/)：当前含 OpenMHC、SensorFM、PaPaGei、Pulse-PPG、Samsung xMAE/HiMAE、SleepFM、MOMENT、LIMU-BERT、Mantis 共 9 份 Markdown 分析。
 - 本目录的 PDF 与 `analyses/*_raw.txt`：已有论文原文与提取文本，引用时核对论文版本。
 - [展示材料](WEARABLE_FOUNDATION_MODELS_PPT.md) 与 [HTML 展示页](presentation/index.html)：历史汇报产物，不能替代实验证据。
 - `scripts/search_arxiv_title.py`、`scripts/fetch_paper_meta.py`、`scripts/parse_papers.py`：已有检索与解析辅助脚本。

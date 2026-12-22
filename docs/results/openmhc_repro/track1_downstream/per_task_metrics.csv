@@ -1,0 +1,353 @@
+method,task,task_type,domain,metric_value
+chronos2_lora_retrained,Atrial fibrillation (Afib),binary,Medical conditions,0.0374766033382965
+chronos2_official_ft,Atrial fibrillation (Afib),binary,Medical conditions,0.04910112038257319
+chronos2_zeroshot,Atrial fibrillation (Afib),binary,Medical conditions,0.05026710595383066
+linear,Atrial fibrillation (Afib),binary,Medical conditions,0.09884145653620335
+lsm2_official,Atrial fibrillation (Afib),binary,Medical conditions,0.036344370773401136
+lsm2_retrained,Atrial fibrillation (Afib),binary,Medical conditions,0.041297952971708796
+multirocket,Atrial fibrillation (Afib),binary,Medical conditions,0.02980384993086671
+hfref_xgboost,Atrial fibrillation (Afib),binary,Medical conditions,0.028196245490884064
+hfref_lsm2,Atrial fibrillation (Afib),binary,Medical conditions,0.03692577832627508
+hfref_chronos2,Atrial fibrillation (Afib),binary,Medical conditions,0.024857829203431936
+hfref_multirocket,Atrial fibrillation (Afib),binary,Medical conditions,0.030182800137606547
+chronos2_lora_retrained,BMI_categories,ordinal,Body metrics and biomarkers,0.0535659639104511
+chronos2_official_ft,BMI_categories,ordinal,Body metrics and biomarkers,0.02603434177037789
+chronos2_zeroshot,BMI_categories,ordinal,Body metrics and biomarkers,0.008517892864792986
+linear,BMI_categories,ordinal,Body metrics and biomarkers,0.33762817482346685
+lsm2_official,BMI_categories,ordinal,Body metrics and biomarkers,0.5447702375787999
+lsm2_retrained,BMI_categories,ordinal,Body metrics and biomarkers,0.16754629120994025
+multirocket,BMI_categories,ordinal,Body metrics and biomarkers,0.3829019785427388
+hfref_xgboost,BMI_categories,ordinal,Body metrics and biomarkers,0.4590325086917697
+hfref_lsm2,BMI_categories,ordinal,Body metrics and biomarkers,0.556005528966913
+hfref_chronos2,BMI_categories,ordinal,Body metrics and biomarkers,0.06897557428580936
+hfref_multirocket,BMI_categories,ordinal,Body metrics and biomarkers,0.3854504349459662
+chronos2_lora_retrained,BMI_values,regression,Body metrics and biomarkers,0.16665421735321617
+chronos2_official_ft,BMI_values,regression,Body metrics and biomarkers,0.1400801597125244
+chronos2_zeroshot,BMI_values,regression,Body metrics and biomarkers,0.13631728657502085
+linear,BMI_values,regression,Body metrics and biomarkers,0.3168935329327205
+lsm2_official,BMI_values,regression,Body metrics and biomarkers,0.6993897163446079
+lsm2_retrained,BMI_values,regression,Body metrics and biomarkers,0.2751781530620948
+multirocket,BMI_values,regression,Body metrics and biomarkers,0.5133072776468229
+hfref_xgboost,BMI_values,regression,Body metrics and biomarkers,0.6182014740351927
+hfref_lsm2,BMI_values,regression,Body metrics and biomarkers,0.7064321424163726
+hfref_chronos2,BMI_values,regression,Body metrics and biomarkers,0.11718351361101909
+hfref_multirocket,BMI_values,regression,Body metrics and biomarkers,0.5106840469319474
+chronos2_lora_retrained,BiologicalSex,binary,Demographics,0.8618505314498042
+chronos2_official_ft,BiologicalSex,binary,Demographics,0.8568860980632227
+chronos2_zeroshot,BiologicalSex,binary,Demographics,0.8584349058104592
+linear,BiologicalSex,binary,Demographics,0.8764828731137453
+lsm2_official,BiologicalSex,binary,Demographics,0.9308452752783285
+lsm2_retrained,BiologicalSex,binary,Demographics,0.8592948938719364
+multirocket,BiologicalSex,binary,Demographics,0.911505049391748
+hfref_xgboost,BiologicalSex,binary,Demographics,0.9399335478802553
+hfref_lsm2,BiologicalSex,binary,Demographics,0.9309820828027942
+hfref_chronos2,BiologicalSex,binary,Demographics,0.8830735537846952
+hfref_multirocket,BiologicalSex,binary,Demographics,0.9179994766313412
+chronos2_lora_retrained,CAD,binary,Medical conditions,0.05097354390308506
+chronos2_official_ft,CAD,binary,Medical conditions,0.051451651546008614
+chronos2_zeroshot,CAD,binary,Medical conditions,0.050524199078493814
+linear,CAD,binary,Medical conditions,0.13670586236776272
+lsm2_official,CAD,binary,Medical conditions,0.10908807248546126
+lsm2_retrained,CAD,binary,Medical conditions,0.053437166424599614
+multirocket,CAD,binary,Medical conditions,0.07458408162768382
+hfref_xgboost,CAD,binary,Medical conditions,0.07202636041671617
+hfref_lsm2,CAD,binary,Medical conditions,0.11588922443875438
+hfref_chronos2,CAD,binary,Medical conditions,0.059003961765920376
+hfref_multirocket,CAD,binary,Medical conditions,0.0720733913155025
+chronos2_lora_retrained,Cerebrovascular Disease,binary,Medical conditions,0.020752939449690366
+chronos2_official_ft,Cerebrovascular Disease,binary,Medical conditions,0.019336780888408733
+chronos2_zeroshot,Cerebrovascular Disease,binary,Medical conditions,0.019061743091991712
+linear,Cerebrovascular Disease,binary,Medical conditions,0.0645935562151545
+lsm2_official,Cerebrovascular Disease,binary,Medical conditions,0.03464841618661174
+lsm2_retrained,Cerebrovascular Disease,binary,Medical conditions,0.02975004940170023
+multirocket,Cerebrovascular Disease,binary,Medical conditions,0.027661883413600097
+hfref_xgboost,Cerebrovascular Disease,binary,Medical conditions,0.03178691302734926
+hfref_lsm2,Cerebrovascular Disease,binary,Medical conditions,0.04220325237093869
+hfref_chronos2,Cerebrovascular Disease,binary,Medical conditions,0.028441146919640947
+hfref_multirocket,Cerebrovascular Disease,binary,Medical conditions,0.02677371546760443
+chronos2_lora_retrained,Congenital Heart,binary,Medical conditions,0.0120747631400564
+chronos2_official_ft,Congenital Heart,binary,Medical conditions,0.013235395100111402
+chronos2_zeroshot,Congenital Heart,binary,Medical conditions,0.01345858817378609
+linear,Congenital Heart,binary,Medical conditions,0.01685777736033245
+lsm2_official,Congenital Heart,binary,Medical conditions,0.01931506921726933
+lsm2_retrained,Congenital Heart,binary,Medical conditions,0.022892878005784434
+multirocket,Congenital Heart,binary,Medical conditions,0.01263942069011914
+hfref_xgboost,Congenital Heart,binary,Medical conditions,0.017063948648790683
+hfref_lsm2,Congenital Heart,binary,Medical conditions,0.01568219448835062
+hfref_chronos2,Congenital Heart,binary,Medical conditions,0.02422754451429121
+hfref_multirocket,Congenital Heart,binary,Medical conditions,0.011978737644787407
+chronos2_lora_retrained,Diabetes,binary,Medical conditions,0.08518145891577311
+chronos2_official_ft,Diabetes,binary,Medical conditions,0.07875573107489853
+chronos2_zeroshot,Diabetes,binary,Medical conditions,0.07896096951828335
+linear,Diabetes,binary,Medical conditions,0.1270296822725442
+lsm2_official,Diabetes,binary,Medical conditions,0.12077174537693891
+lsm2_retrained,Diabetes,binary,Medical conditions,0.08526625177701896
+multirocket,Diabetes,binary,Medical conditions,0.10313666385374676
+hfref_xgboost,Diabetes,binary,Medical conditions,0.0880502591364094
+hfref_lsm2,Diabetes,binary,Medical conditions,0.13693286163651697
+hfref_chronos2,Diabetes,binary,Medical conditions,0.09458708678702676
+hfref_multirocket,Diabetes,binary,Medical conditions,0.09492590770926701
+chronos2_lora_retrained,GoSleepTime_categories,ordinal,Sleep and lifestyle,0.057225278017022596
+chronos2_official_ft,GoSleepTime_categories,ordinal,Sleep and lifestyle,0.055979928210588836
+chronos2_zeroshot,GoSleepTime_categories,ordinal,Sleep and lifestyle,0.03528469748154883
+linear,GoSleepTime_categories,ordinal,Sleep and lifestyle,0.09996674895062918
+lsm2_official,GoSleepTime_categories,ordinal,Sleep and lifestyle,0.22004482106562961
+lsm2_retrained,GoSleepTime_categories,ordinal,Sleep and lifestyle,0.14416484965490528
+multirocket,GoSleepTime_categories,ordinal,Sleep and lifestyle,0.17846021998070072
+hfref_xgboost,GoSleepTime_categories,ordinal,Sleep and lifestyle,0.21826270592754926
+hfref_lsm2,GoSleepTime_categories,ordinal,Sleep and lifestyle,0.21024613870872688
+hfref_chronos2,GoSleepTime_categories,ordinal,Sleep and lifestyle,0.09790950784038122
+hfref_multirocket,GoSleepTime_categories,ordinal,Sleep and lifestyle,0.19210075820870254
+chronos2_lora_retrained,Hdl,regression,Body metrics and biomarkers,0.06437499878461617
+chronos2_official_ft,Hdl,regression,Body metrics and biomarkers,0.06412571925471355
+chronos2_zeroshot,Hdl,regression,Body metrics and biomarkers,0.06873181269464868
+linear,Hdl,regression,Body metrics and biomarkers,0.1383188497301926
+lsm2_official,Hdl,regression,Body metrics and biomarkers,0.08127843670377399
+lsm2_retrained,Hdl,regression,Body metrics and biomarkers,-0.010359417695017914
+multirocket,Hdl,regression,Body metrics and biomarkers,0.12836066372099786
+hfref_xgboost,Hdl,regression,Body metrics and biomarkers,0.06564052439840651
+hfref_lsm2,Hdl,regression,Body metrics and biomarkers,0.06492075918353235
+hfref_chronos2,Hdl,regression,Body metrics and biomarkers,0.0545203503492504
+hfref_multirocket,Hdl,regression,Body metrics and biomarkers,0.11890410816595853
+chronos2_lora_retrained,Heart Failure or CHF,binary,Medical conditions,0.024730675907159827
+chronos2_official_ft,Heart Failure or CHF,binary,Medical conditions,0.0066132779699737965
+chronos2_zeroshot,Heart Failure or CHF,binary,Medical conditions,0.006417607133594738
+linear,Heart Failure or CHF,binary,Medical conditions,0.03499136735034303
+lsm2_official,Heart Failure or CHF,binary,Medical conditions,0.0853938136764083
+lsm2_retrained,Heart Failure or CHF,binary,Medical conditions,0.05793870460672457
+multirocket,Heart Failure or CHF,binary,Medical conditions,0.014704548801312889
+hfref_xgboost,Heart Failure or CHF,binary,Medical conditions,0.0177643391470258
+hfref_lsm2,Heart Failure or CHF,binary,Medical conditions,0.08762494036577384
+hfref_chronos2,Heart Failure or CHF,binary,Medical conditions,0.016068051877659584
+hfref_multirocket,Heart Failure or CHF,binary,Medical conditions,0.012338753634068222
+chronos2_lora_retrained,Hypertension,binary,Medical conditions,0.3673964197191013
+chronos2_official_ft,Hypertension,binary,Medical conditions,0.34722353202537004
+chronos2_zeroshot,Hypertension,binary,Medical conditions,0.345531399050678
+linear,Hypertension,binary,Medical conditions,0.5778909185144057
+lsm2_official,Hypertension,binary,Medical conditions,0.45442988250855076
+lsm2_retrained,Hypertension,binary,Medical conditions,0.3785705267414856
+multirocket,Hypertension,binary,Medical conditions,0.43897789071496096
+hfref_xgboost,Hypertension,binary,Medical conditions,0.5043354000754554
+hfref_lsm2,Hypertension,binary,Medical conditions,0.45063766655786497
+hfref_chronos2,Hypertension,binary,Medical conditions,0.39093856891753465
+hfref_multirocket,Hypertension,binary,Medical conditions,0.43271065023129385
+chronos2_lora_retrained,Ldl,regression,Body metrics and biomarkers,-0.06569175100376157
+chronos2_official_ft,Ldl,regression,Body metrics and biomarkers,-0.04104760422605591
+chronos2_zeroshot,Ldl,regression,Body metrics and biomarkers,-0.04399620797615622
+linear,Ldl,regression,Body metrics and biomarkers,0.02251342486013974
+lsm2_official,Ldl,regression,Body metrics and biomarkers,-0.06262242634202364
+lsm2_retrained,Ldl,regression,Body metrics and biomarkers,-0.04122887318944257
+multirocket,Ldl,regression,Body metrics and biomarkers,-0.03358409711398602
+hfref_xgboost,Ldl,regression,Body metrics and biomarkers,0.027123589315624086
+hfref_lsm2,Ldl,regression,Body metrics and biomarkers,-0.041026910900377356
+hfref_chronos2,Ldl,regression,Body metrics and biomarkers,-0.03203315283290742
+hfref_multirocket,Ldl,regression,Body metrics and biomarkers,-0.026855001820242252
+chronos2_lora_retrained,PH,binary,Medical conditions,0.02007036563135267
+chronos2_official_ft,PH,binary,Medical conditions,0.023334126567349567
+chronos2_zeroshot,PH,binary,Medical conditions,0.022494074820510468
+linear,PH,binary,Medical conditions,0.019172217537050673
+lsm2_official,PH,binary,Medical conditions,0.026656377276477405
+lsm2_retrained,PH,binary,Medical conditions,0.009843408379821228
+multirocket,PH,binary,Medical conditions,0.2464434995559609
+hfref_xgboost,PH,binary,Medical conditions,0.10461186053323035
+hfref_lsm2,PH,binary,Medical conditions,0.03469862038172222
+hfref_chronos2,PH,binary,Medical conditions,0.01996167180558306
+hfref_multirocket,PH,binary,Medical conditions,0.15147881196215662
+chronos2_lora_retrained,Peripheral/Systemic Vascular Disease,binary,Medical conditions,0.009191731210064114
+chronos2_official_ft,Peripheral/Systemic Vascular Disease,binary,Medical conditions,0.007353001473466847
+chronos2_zeroshot,Peripheral/Systemic Vascular Disease,binary,Medical conditions,0.005799959442398861
+linear,Peripheral/Systemic Vascular Disease,binary,Medical conditions,0.034919012836837515
+lsm2_official,Peripheral/Systemic Vascular Disease,binary,Medical conditions,0.009483888482388014
+lsm2_retrained,Peripheral/Systemic Vascular Disease,binary,Medical conditions,0.006428575691123428
+multirocket,Peripheral/Systemic Vascular Disease,binary,Medical conditions,0.007580502518086396
+hfref_xgboost,Peripheral/Systemic Vascular Disease,binary,Medical conditions,0.005432607747746454
+hfref_lsm2,Peripheral/Systemic Vascular Disease,binary,Medical conditions,0.009648251481236492
+hfref_chronos2,Peripheral/Systemic Vascular Disease,binary,Medical conditions,0.007112020728800905
+hfref_multirocket,Peripheral/Systemic Vascular Disease,binary,Medical conditions,0.007467839732953507
+chronos2_lora_retrained,SystolicBloodPressure,regression,Body metrics and biomarkers,0.016878000282832706
+chronos2_official_ft,SystolicBloodPressure,regression,Body metrics and biomarkers,0.043945823126906314
+chronos2_zeroshot,SystolicBloodPressure,regression,Body metrics and biomarkers,0.0513134718079955
+linear,SystolicBloodPressure,regression,Body metrics and biomarkers,0.1637451507563552
+lsm2_official,SystolicBloodPressure,regression,Body metrics and biomarkers,0.2410188524603446
+lsm2_retrained,SystolicBloodPressure,regression,Body metrics and biomarkers,0.07718737188522673
+multirocket,SystolicBloodPressure,regression,Body metrics and biomarkers,0.17082054951806547
+hfref_xgboost,SystolicBloodPressure,regression,Body metrics and biomarkers,0.11765980576846002
+hfref_lsm2,SystolicBloodPressure,regression,Body metrics and biomarkers,0.2551621031192436
+hfref_chronos2,SystolicBloodPressure,regression,Body metrics and biomarkers,0.06120971669182895
+hfref_multirocket,SystolicBloodPressure,regression,Body metrics and biomarkers,0.1458054214909188
+chronos2_lora_retrained,TotalCholesterol,regression,Body metrics and biomarkers,0.03679818622167763
+chronos2_official_ft,TotalCholesterol,regression,Body metrics and biomarkers,0.04221741727927841
+chronos2_zeroshot,TotalCholesterol,regression,Body metrics and biomarkers,0.04850401400490045
+linear,TotalCholesterol,regression,Body metrics and biomarkers,0.013922369844000748
+lsm2_official,TotalCholesterol,regression,Body metrics and biomarkers,0.13793817873276315
+lsm2_retrained,TotalCholesterol,regression,Body metrics and biomarkers,0.02772465779899802
+multirocket,TotalCholesterol,regression,Body metrics and biomarkers,0.10128277934893914
+hfref_xgboost,TotalCholesterol,regression,Body metrics and biomarkers,0.06827549715880765
+hfref_lsm2,TotalCholesterol,regression,Body metrics and biomarkers,0.161648501014923
+hfref_chronos2,TotalCholesterol,regression,Body metrics and biomarkers,0.04760546103120278
+hfref_multirocket,TotalCholesterol,regression,Body metrics and biomarkers,0.10718672425898645
+chronos2_lora_retrained,WakeUpTime_categories,ordinal,Sleep and lifestyle,0.06049106350234301
+chronos2_official_ft,WakeUpTime_categories,ordinal,Sleep and lifestyle,0.05695175362040872
+chronos2_zeroshot,WakeUpTime_categories,ordinal,Sleep and lifestyle,0.07338508526403076
+linear,WakeUpTime_categories,ordinal,Sleep and lifestyle,0.12627606533612634
+lsm2_official,WakeUpTime_categories,ordinal,Sleep and lifestyle,0.20195829149345312
+lsm2_retrained,WakeUpTime_categories,ordinal,Sleep and lifestyle,0.1166848830365379
+multirocket,WakeUpTime_categories,ordinal,Sleep and lifestyle,0.18037237424032715
+hfref_xgboost,WakeUpTime_categories,ordinal,Sleep and lifestyle,0.15963155848671207
+hfref_lsm2,WakeUpTime_categories,ordinal,Sleep and lifestyle,0.2130736982365562
+hfref_chronos2,WakeUpTime_categories,ordinal,Sleep and lifestyle,0.09937482737438941
+hfref_multirocket,WakeUpTime_categories,ordinal,Sleep and lifestyle,0.19504376722701777
+chronos2_lora_retrained,WeightKilograms,regression,Body metrics and biomarkers,0.1322744156461061
+chronos2_official_ft,WeightKilograms,regression,Body metrics and biomarkers,0.11307067149593786
+chronos2_zeroshot,WeightKilograms,regression,Body metrics and biomarkers,0.10710569537715275
+linear,WeightKilograms,regression,Body metrics and biomarkers,0.33931362383869557
+lsm2_official,WeightKilograms,regression,Body metrics and biomarkers,0.7652469123480058
+lsm2_retrained,WeightKilograms,regression,Body metrics and biomarkers,0.2626441408009952
+multirocket,WeightKilograms,regression,Body metrics and biomarkers,0.5494238845511115
+hfref_xgboost,WeightKilograms,regression,Body metrics and biomarkers,0.6572312158260898
+hfref_lsm2,WeightKilograms,regression,Body metrics and biomarkers,0.7702642924955904
+hfref_chronos2,WeightKilograms,regression,Body metrics and biomarkers,0.0872258643357462
+hfref_multirocket,WeightKilograms,regression,Body metrics and biomarkers,0.5492593143459976
+chronos2_lora_retrained,age,regression,Demographics,0.32216640864472645
+chronos2_official_ft,age,regression,Demographics,0.328385048877176
+chronos2_zeroshot,age,regression,Demographics,0.32589672689840776
+linear,age,regression,Demographics,0.28420845743025336
+lsm2_official,age,regression,Demographics,0.5414801589127678
+lsm2_retrained,age,regression,Demographics,0.32474571859183854
+multirocket,age,regression,Demographics,0.43765960285430294
+hfref_xgboost,age,regression,Demographics,0.587408869978475
+hfref_lsm2,age,regression,Demographics,0.5559562215844637
+hfref_chronos2,age,regression,Demographics,0.3979358228273069
+hfref_multirocket,age,regression,Demographics,0.43651357102667177
+chronos2_lora_retrained,blood_pressure_categories,ordinal,Body metrics and biomarkers,0.012275904880233446
+chronos2_official_ft,blood_pressure_categories,ordinal,Body metrics and biomarkers,0.030483988360201497
+chronos2_zeroshot,blood_pressure_categories,ordinal,Body metrics and biomarkers,0.04522560904228945
+linear,blood_pressure_categories,ordinal,Body metrics and biomarkers,0.090869634915282
+lsm2_official,blood_pressure_categories,ordinal,Body metrics and biomarkers,0.18516940836530615
+lsm2_retrained,blood_pressure_categories,ordinal,Body metrics and biomarkers,0.0593213160964523
+multirocket,blood_pressure_categories,ordinal,Body metrics and biomarkers,0.07675886030784451
+hfref_xgboost,blood_pressure_categories,ordinal,Body metrics and biomarkers,0.17761253398211352
+hfref_lsm2,blood_pressure_categories,ordinal,Body metrics and biomarkers,0.16340957939938694
+hfref_chronos2,blood_pressure_categories,ordinal,Body metrics and biomarkers,0.0799186051970815
+hfref_multirocket,blood_pressure_categories,ordinal,Body metrics and biomarkers,0.06883294233172654
+chronos2_lora_retrained,cardiovascular_disease,binary,Medical conditions,0.15990470508160393
+chronos2_official_ft,cardiovascular_disease,binary,Medical conditions,0.16273862119270788
+chronos2_zeroshot,cardiovascular_disease,binary,Medical conditions,0.16124983694155104
+linear,cardiovascular_disease,binary,Medical conditions,0.3666485394848672
+lsm2_official,cardiovascular_disease,binary,Medical conditions,0.27099707717752475
+lsm2_retrained,cardiovascular_disease,binary,Medical conditions,0.20144673685695713
+multirocket,cardiovascular_disease,binary,Medical conditions,0.22823873907423198
+hfref_xgboost,cardiovascular_disease,binary,Medical conditions,0.3057590245925479
+hfref_lsm2,cardiovascular_disease,binary,Medical conditions,0.2699235812549323
+hfref_chronos2,cardiovascular_disease,binary,Medical conditions,0.19655955364852296
+hfref_multirocket,cardiovascular_disease,binary,Medical conditions,0.23101930913681912
+chronos2_lora_retrained,feel_worthwhile1,ordinal,Mental well-being,0.10027241891554528
+chronos2_official_ft,feel_worthwhile1,ordinal,Mental well-being,0.08027582633788233
+chronos2_zeroshot,feel_worthwhile1,ordinal,Mental well-being,0.1031328447956319
+linear,feel_worthwhile1,ordinal,Mental well-being,0.13707206203298472
+lsm2_official,feel_worthwhile1,ordinal,Mental well-being,0.15262885901201284
+lsm2_retrained,feel_worthwhile1,ordinal,Mental well-being,0.0945196828737932
+multirocket,feel_worthwhile1,ordinal,Mental well-being,0.1550266741806373
+hfref_xgboost,feel_worthwhile1,ordinal,Mental well-being,0.07453317602098442
+hfref_lsm2,feel_worthwhile1,ordinal,Mental well-being,0.13453774701677412
+hfref_chronos2,feel_worthwhile1,ordinal,Mental well-being,0.09337806384299852
+hfref_multirocket,feel_worthwhile1,ordinal,Mental well-being,0.15132211057000033
+chronos2_lora_retrained,feel_worthwhile2,ordinal,Mental well-being,0.047026704558304266
+chronos2_official_ft,feel_worthwhile2,ordinal,Mental well-being,0.03617676468010411
+chronos2_zeroshot,feel_worthwhile2,ordinal,Mental well-being,0.04253796699748791
+linear,feel_worthwhile2,ordinal,Mental well-being,0.14425418440061377
+lsm2_official,feel_worthwhile2,ordinal,Mental well-being,0.13488096330413146
+lsm2_retrained,feel_worthwhile2,ordinal,Mental well-being,0.06572462019063197
+multirocket,feel_worthwhile2,ordinal,Mental well-being,0.14267622222414444
+hfref_xgboost,feel_worthwhile2,ordinal,Mental well-being,0.0043972417882103265
+hfref_lsm2,feel_worthwhile2,ordinal,Mental well-being,0.1382675549343071
+hfref_chronos2,feel_worthwhile2,ordinal,Mental well-being,0.06898710179067602
+hfref_multirocket,feel_worthwhile2,ordinal,Mental well-being,0.13359710489301024
+chronos2_lora_retrained,feel_worthwhile3,ordinal,Mental well-being,0.10762047272214581
+chronos2_official_ft,feel_worthwhile3,ordinal,Mental well-being,0.0744516434282042
+chronos2_zeroshot,feel_worthwhile3,ordinal,Mental well-being,0.08477354505526247
+linear,feel_worthwhile3,ordinal,Mental well-being,0.0876044993768299
+lsm2_official,feel_worthwhile3,ordinal,Mental well-being,0.1088929362182286
+lsm2_retrained,feel_worthwhile3,ordinal,Mental well-being,0.12344065915773528
+multirocket,feel_worthwhile3,ordinal,Mental well-being,0.15880203603659981
+hfref_xgboost,feel_worthwhile3,ordinal,Mental well-being,0.08429429854511716
+hfref_lsm2,feel_worthwhile3,ordinal,Mental well-being,0.15454884856408113
+hfref_chronos2,feel_worthwhile3,ordinal,Mental well-being,0.11126774105871351
+hfref_multirocket,feel_worthwhile3,ordinal,Mental well-being,0.14271480115948665
+chronos2_lora_retrained,feel_worthwhile4,ordinal,Mental well-being,0.02618802543934684
+chronos2_official_ft,feel_worthwhile4,ordinal,Mental well-being,0.036023727224704594
+chronos2_zeroshot,feel_worthwhile4,ordinal,Mental well-being,0.016707442312335452
+linear,feel_worthwhile4,ordinal,Mental well-being,0.05614881286694329
+lsm2_official,feel_worthwhile4,ordinal,Mental well-being,0.15039597906794178
+lsm2_retrained,feel_worthwhile4,ordinal,Mental well-being,0.12395935125799118
+multirocket,feel_worthwhile4,ordinal,Mental well-being,0.12897907297511635
+hfref_xgboost,feel_worthwhile4,ordinal,Mental well-being,0.06161764082636656
+hfref_lsm2,feel_worthwhile4,ordinal,Mental well-being,0.11468804580354686
+hfref_chronos2,feel_worthwhile4,ordinal,Mental well-being,0.11700391416173295
+hfref_multirocket,feel_worthwhile4,ordinal,Mental well-being,0.13412374319652243
+chronos2_lora_retrained,framingham_risk,regression,Medical conditions,-0.0896609456560642
+chronos2_official_ft,framingham_risk,regression,Medical conditions,-0.009351370890859467
+chronos2_zeroshot,framingham_risk,regression,Medical conditions,-0.023627220880421573
+linear,framingham_risk,regression,Medical conditions,0.1805243164455188
+lsm2_official,framingham_risk,regression,Medical conditions,0.3179402394931301
+lsm2_retrained,framingham_risk,regression,Medical conditions,0.1876021007669083
+multirocket,framingham_risk,regression,Medical conditions,0.24110464334639392
+hfref_xgboost,framingham_risk,regression,Medical conditions,0.327436263370106
+hfref_lsm2,framingham_risk,regression,Medical conditions,0.3269106084601028
+hfref_chronos2,framingham_risk,regression,Medical conditions,0.049384185465464636
+hfref_multirocket,framingham_risk,regression,Medical conditions,0.24885613948739993
+chronos2_lora_retrained,satisfiedwith_life,ordinal,Mental well-being,0.11158814046628818
+chronos2_official_ft,satisfiedwith_life,ordinal,Mental well-being,0.0793525244772888
+chronos2_zeroshot,satisfiedwith_life,ordinal,Mental well-being,0.06848610194759353
+linear,satisfiedwith_life,ordinal,Mental well-being,0.20731111565587101
+lsm2_official,satisfiedwith_life,ordinal,Mental well-being,0.1631793915235893
+lsm2_retrained,satisfiedwith_life,ordinal,Mental well-being,0.1049834477156294
+multirocket,satisfiedwith_life,ordinal,Mental well-being,0.1474901947682823
+hfref_xgboost,satisfiedwith_life,ordinal,Mental well-being,0.11915146868176651
+hfref_lsm2,satisfiedwith_life,ordinal,Mental well-being,0.16792144835900502
+hfref_chronos2,satisfiedwith_life,ordinal,Mental well-being,0.12117451947851055
+hfref_multirocket,satisfiedwith_life,ordinal,Mental well-being,0.1479780997379646
+chronos2_lora_retrained,sleep_diagnosis1,binary,Medical conditions,0.2526789879881417
+chronos2_official_ft,sleep_diagnosis1,binary,Medical conditions,0.24249438923650368
+chronos2_zeroshot,sleep_diagnosis1,binary,Medical conditions,0.24020309370280846
+linear,sleep_diagnosis1,binary,Medical conditions,0.2688951565180141
+lsm2_official,sleep_diagnosis1,binary,Medical conditions,0.34843767042035534
+lsm2_retrained,sleep_diagnosis1,binary,Medical conditions,0.24956399113862326
+multirocket,sleep_diagnosis1,binary,Medical conditions,0.24272145271878243
+hfref_xgboost,sleep_diagnosis1,binary,Medical conditions,0.2823145989988408
+hfref_lsm2,sleep_diagnosis1,binary,Medical conditions,0.3428075731679944
+hfref_chronos2,sleep_diagnosis1,binary,Medical conditions,0.23710223946874742
+hfref_multirocket,sleep_diagnosis1,binary,Medical conditions,0.24612508175229952
+chronos2_lora_retrained,sleep_time_categories,ordinal,Sleep and lifestyle,0.05154063720525848
+chronos2_official_ft,sleep_time_categories,ordinal,Sleep and lifestyle,0.058263297318956186
+chronos2_zeroshot,sleep_time_categories,ordinal,Sleep and lifestyle,0.05355993597556963
+linear,sleep_time_categories,ordinal,Sleep and lifestyle,0.05856447667171383
+lsm2_official,sleep_time_categories,ordinal,Sleep and lifestyle,0.04541539374685466
+lsm2_retrained,sleep_time_categories,ordinal,Sleep and lifestyle,0.039038133527911634
+multirocket,sleep_time_categories,ordinal,Sleep and lifestyle,0.028651928669149007
+hfref_xgboost,sleep_time_categories,ordinal,Sleep and lifestyle,0.029438148162582056
+hfref_lsm2,sleep_time_categories,ordinal,Sleep and lifestyle,0.07164195413197505
+hfref_chronos2,sleep_time_categories,ordinal,Sleep and lifestyle,0.0812414600346798
+hfref_multirocket,sleep_time_categories,ordinal,Sleep and lifestyle,0.02477532028484275
+chronos2_lora_retrained,vigorous_act,regression,Sleep and lifestyle,0.05465830672185523
+chronos2_official_ft,vigorous_act,regression,Sleep and lifestyle,0.04486070907042283
+chronos2_zeroshot,vigorous_act,regression,Sleep and lifestyle,0.045033726803691665
+linear,vigorous_act,regression,Sleep and lifestyle,0.2136061655946797
+lsm2_official,vigorous_act,regression,Sleep and lifestyle,0.21004840627597132
+lsm2_retrained,vigorous_act,regression,Sleep and lifestyle,0.1773067127587461
+multirocket,vigorous_act,regression,Sleep and lifestyle,0.22851835450131708
+hfref_xgboost,vigorous_act,regression,Sleep and lifestyle,0.1518320090574612
+hfref_lsm2,vigorous_act,regression,Sleep and lifestyle,0.22090890555105736
+hfref_chronos2,vigorous_act,regression,Sleep and lifestyle,0.10058282782129635
+hfref_multirocket,vigorous_act,regression,Sleep and lifestyle,0.22497756059525897
+chronos2_lora_retrained,work,binary,Sleep and lifestyle,0.8863313864665237
+chronos2_official_ft,work,binary,Sleep and lifestyle,0.8767767793015957
+chronos2_zeroshot,work,binary,Sleep and lifestyle,0.8751690170159915
+linear,work,binary,Sleep and lifestyle,0.8711684578266568
+lsm2_official,work,binary,Sleep and lifestyle,0.9166845117800273
+lsm2_retrained,work,binary,Sleep and lifestyle,0.8484449604116551
+multirocket,work,binary,Sleep and lifestyle,0.8932828636347263
+hfref_xgboost,work,binary,Sleep and lifestyle,0.899382813595053
+hfref_lsm2,work,binary,Sleep and lifestyle,0.9213079659108127
+hfref_chronos2,work,binary,Sleep and lifestyle,0.8929840114820138
+hfref_multirocket,work,binary,Sleep and lifestyle,0.8934127687725142

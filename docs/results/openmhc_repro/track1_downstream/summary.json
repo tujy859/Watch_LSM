@@ -1,0 +1,290 @@
+{
+  "n_models_local": 7,
+  "n_models_with_hfref": 11,
+  "n_tasks_aligned": 32,
+  "n_boot": 1000,
+  "split_provenance": {
+    "split_file": "C:\\Coding\\Work\\Watch_LSM\\datasets\\openmhc\\data\\splits\\sharable_users_seed42_2026.json",
+    "split_sha256": "66dd5443ddb22c5278ad7fd25a0427b35c8d5ecc770bf9af4257d5a729248c35"
+  },
+  "local_overall_skill": [
+    {
+      "method": "lsm2_official",
+      "scope": "Overall",
+      "point": 0.15685449041625085,
+      "mean": 0.15550177383764222,
+      "se": 0.012147383708939372,
+      "ci_lo": 0.13207893234859308,
+      "ci_hi": 0.18015796275822163,
+      "n_boot": 1000,
+      "n_tasks": 32
+    },
+    {
+      "method": "multirocket",
+      "scope": "Overall",
+      "point": 0.07888134933700794,
+      "mean": 0.07807152930217368,
+      "se": 0.013165920440276443,
+      "ci_lo": 0.05145838282239522,
+      "ci_hi": 0.10345875355440148,
+      "n_boot": 1000,
+      "n_tasks": 32
+    },
+    {
+      "method": "linear",
+      "scope": "Overall",
+      "point": 0.0,
+      "mean": 0.0,
+      "se": 0.0,
+      "ci_lo": 0.0,
+      "ci_hi": 0.0,
+      "n_boot": 1000,
+      "n_tasks": 32
+    },
+    {
+      "method": "lsm2_retrained",
+      "scope": "Overall",
+      "point": -0.05539840291188987,
+      "mean": -0.05809162162457255,
+      "se": 0.014200996597292502,
+      "ci_lo": -0.08791285861391449,
+      "ci_hi": -0.032761778419008486,
+      "n_boot": 1000,
+      "n_tasks": 32
+    },
+    {
+      "method": "chronos2_lora_retrained",
+      "scope": "Overall",
+      "point": -0.08013892522193192,
+      "mean": -0.08307086723037962,
+      "se": 0.015132068271878242,
+      "ci_lo": -0.11259963388944443,
+      "ci_hi": -0.050829408741861454,
+      "n_boot": 1000,
+      "n_tasks": 32
+    },
+    {
+      "method": "chronos2_official_ft",
+      "scope": "Overall",
+      "point": -0.09039069332400947,
+      "mean": -0.09403542701528975,
+      "se": 0.015155041463495706,
+      "ci_lo": -0.12441848052811716,
+      "ci_hi": -0.06407738325555534,
+      "n_boot": 1000,
+      "n_tasks": 32
+    },
+    {
+      "method": "chronos2_zeroshot",
+      "scope": "Overall",
+      "point": -0.09043266479486456,
+      "mean": -0.0940333961114168,
+      "se": 0.01519309592617609,
+      "ci_lo": -0.12479901247344549,
+      "ci_hi": -0.06413656189657255,
+      "n_boot": 1000,
+      "n_tasks": 32
+    }
+  ],
+  "local_overall_rank": [
+    {
+      "method": "lsm2_official",
+      "scope": "Overall",
+      "point": 3.1950000000000003,
+      "mean": 3.39609196969697,
+      "se": 0.30122900504560857,
+      "ci_lo": 2.8215000000000003,
+      "ci_hi": 4.020041666666667,
+      "n_boot": 1000
+    },
+    {
+      "method": "multirocket",
+      "scope": "Overall",
+      "point": 4.388333333333334,
+      "mean": 4.6668478787878795,
+      "se": 0.3062079251149923,
+      "ci_lo": 4.038291666666667,
+      "ci_hi": 5.271708333333333,
+      "n_boot": 1000
+    },
+    {
+      "method": "linear",
+      "scope": "Overall",
+      "point": 5.513333333333333,
+      "mean": 5.7551674242424244,
+      "se": 0.3500136989215598,
+      "ci_lo": 5.069958333333334,
+      "ci_hi": 6.490083333333334,
+      "n_boot": 1000
+    },
+    {
+      "method": "lsm2_retrained",
+      "scope": "Overall",
+      "point": 7.508333333333333,
+      "mean": 7.445582878787878,
+      "se": 0.4333960307661249,
+      "ci_lo": 6.591666666666666,
+      "ci_hi": 8.275083333333333,
+      "n_boot": 1000
+    },
+    {
+      "method": "chronos2_lora_retrained",
+      "scope": "Overall",
+      "point": 8.515,
+      "mean": 8.141987727272728,
+      "se": 0.3383651211453539,
+      "ci_lo": 7.494958333333334,
+      "ci_hi": 8.803583333333332,
+      "n_boot": 1000
+    },
+    {
+      "method": "chronos2_zeroshot",
+      "scope": "Overall",
+      "point": 8.958333333333334,
+      "mean": 8.796884772727271,
+      "se": 0.2857996098705635,
+      "ci_lo": 8.161625,
+      "ci_hi": 9.330166666666669,
+      "n_boot": 1000
+    },
+    {
+      "method": "chronos2_official_ft",
+      "scope": "Overall",
+      "point": 9.043333333333333,
+      "mean": 8.693567196969695,
+      "se": 0.2762775853017698,
+      "ci_lo": 8.139916666666668,
+      "ci_hi": 9.228416666666666,
+      "n_boot": 1000
+    }
+  ],
+  "run_metadata": {
+    "chronos2_lora_retrained": {
+      "n_users": 1762,
+      "n_tasks": 32,
+      "fallback_rate": 0.0,
+      "window_hours": 336,
+      "max_days_per_user": null,
+      "elapsed_sec": 1074.55,
+      "parity_vs_hf_ref": {
+        "ref_parquet": "C:\\Coding\\Work\\Watch_LSM\\.local\\openmhc-repro\\hf_leaderboard_ref\\downstream\\chronos2.parquet",
+        "n_rows_repro": 30999,
+        "n_rows_ref": 30999,
+        "n_rows_joined": 30999,
+        "y_true_max_abs_diff": 7.416992190201199e-06,
+        "pred_max_abs_diff": 122.37219619750977,
+        "pred_mean_abs_diff": 1.3363911029651223,
+        "pred_median_abs_diff": 0.0932536507695742,
+        "pred_pearson_corr": 0.9835435330604665
+      }
+    },
+    "chronos2_official_ft": {
+      "n_users": 1762,
+      "n_tasks": 32,
+      "fallback_rate": 0.0,
+      "window_hours": 336,
+      "max_days_per_user": null,
+      "elapsed_sec": 1077.43,
+      "parity_vs_hf_ref": {
+        "ref_parquet": "C:\\Coding\\Work\\Watch_LSM\\.local\\openmhc-repro\\hf_leaderboard_ref\\downstream\\chronos2.parquet",
+        "n_rows_repro": 30999,
+        "n_rows_ref": 30999,
+        "n_rows_joined": 30999,
+        "y_true_max_abs_diff": 7.416992190201199e-06,
+        "pred_max_abs_diff": 122.68789672851562,
+        "pred_mean_abs_diff": 1.2818521754859407,
+        "pred_median_abs_diff": 0.08421226742223614,
+        "pred_pearson_corr": 0.9842277735204198
+      }
+    },
+    "chronos2_zeroshot": {
+      "n_users": 1762,
+      "n_tasks": 32,
+      "fallback_rate": 0.0,
+      "window_hours": 336,
+      "max_days_per_user": null,
+      "elapsed_sec": 1084.99,
+      "parity_vs_hf_ref": {
+        "ref_parquet": "C:\\Coding\\Work\\Watch_LSM\\.local\\openmhc-repro\\hf_leaderboard_ref\\downstream\\chronos2.parquet",
+        "n_rows_repro": 30999,
+        "n_rows_ref": 30999,
+        "n_rows_joined": 30999,
+        "y_true_max_abs_diff": 7.416992190201199e-06,
+        "pred_max_abs_diff": 126.81332397460938,
+        "pred_mean_abs_diff": 1.288957062919857,
+        "pred_median_abs_diff": 0.08495330810546875,
+        "pred_pearson_corr": 0.984183848414156
+      }
+    },
+    "linear": {
+      "n_users": 1762,
+      "n_tasks": 32,
+      "fallback_rate": 0.0,
+      "window_hours": null,
+      "max_days_per_user": null,
+      "elapsed_sec": 94.18,
+      "parity_vs_hf_ref": {
+        "ref_parquet": "C:\\Coding\\Work\\Watch_LSM\\.local\\openmhc-repro\\hf_leaderboard_ref\\downstream\\linear.parquet",
+        "n_rows_repro": 30999,
+        "n_rows_ref": 30999,
+        "n_rows_joined": 30999,
+        "y_true_max_abs_diff": 7.416992190201199e-06,
+        "pred_max_abs_diff": 0.0003636599954531805,
+        "pred_mean_abs_diff": 4.10707753007566e-07,
+        "pred_median_abs_diff": 0.0,
+        "pred_pearson_corr": 0.9999999999999931
+      }
+    },
+    "lsm2_official": {
+      "n_users": 1762,
+      "n_tasks": 32,
+      "fallback_rate": 0.0,
+      "window_hours": null,
+      "max_days_per_user": 5,
+      "elapsed_sec": 1785.63,
+      "parity_vs_hf_ref": {
+        "ref_parquet": "C:\\Coding\\Work\\Watch_LSM\\.local\\openmhc-repro\\hf_leaderboard_ref\\downstream\\lsm2.parquet",
+        "n_rows_repro": 30999,
+        "n_rows_ref": 30999,
+        "n_rows_joined": 30999,
+        "y_true_max_abs_diff": 7.416992190201199e-06,
+        "pred_max_abs_diff": 55.894996643066406,
+        "pred_mean_abs_diff": 0.5604893247030823,
+        "pred_median_abs_diff": 0.019427735831954923,
+        "pred_pearson_corr": 0.9966151798364432
+      }
+    },
+    "lsm2_retrained": {
+      "n_users": 1762,
+      "n_tasks": 32,
+      "fallback_rate": 0.0,
+      "window_hours": null,
+      "max_days_per_user": 5,
+      "elapsed_sec": 1784.63,
+      "parity_vs_hf_ref": {
+        "ref_parquet": "C:\\Coding\\Work\\Watch_LSM\\.local\\openmhc-repro\\hf_leaderboard_ref\\downstream\\lsm2.parquet",
+        "n_rows_repro": 30999,
+        "n_rows_ref": 30999,
+        "n_rows_joined": 30999,
+        "y_true_max_abs_diff": 7.416992190201199e-06,
+        "pred_max_abs_diff": 156.81686782836914,
+        "pred_mean_abs_diff": 2.3854828955943117,
+        "pred_median_abs_diff": 0.1902931371908339,
+        "pred_pearson_corr": 0.9634719558975087
+      }
+    },
+    "multirocket": {
+      "n_users": 1762,
+      "n_tasks": 32,
+      "fallback_rate": 0.0,
+      "window_hours": null,
+      "max_days_per_user": null,
+      "elapsed_sec": 1759.0,
+      "parity_vs_hf_ref": {
+        "n_rows_joined": 30999,
+        "pred_pearson_corr": 0.99867359,
+        "pred_median_abs_diff": 0.01639
+      }
+    }
+  }
+}
