@@ -327,6 +327,12 @@ class FeatureBank:
         self.off_no_arima_cc_cols = [
             c for c in self.off_cols if c not in set(self.off_sparse_arima_cc)
         ]
+        self.off_day_count_cols = [
+            c for c in self.off_cols if c.startswith("sp_stat_N_")
+        ]
+        self.off_no_arima_cc_no_n_cols = [
+            c for c in self.off_no_arima_cc_cols if c not in set(self.off_day_count_cols)
+        ]
         self.off_redundant_stat = [
             c for c in self.off_cols
             if c.startswith(("sp_stat_VAR_", "sp_stat_POWER_", "sp_stat_N_"))
@@ -342,18 +348,22 @@ class FeatureBank:
         self.X_all = np.where(np.isinf(X_raw), np.nan, X_raw).astype(np.float32)
         self.demo_lookup = build_clean_demo_lookup(data_dir)
         logger.info(
-            "FeatureBank ready: %d users | off=%d (no_arima_cc=%d, core=%d, arima_cc=%d) | M1=%d, M2=%d, M3=%d",
+            "FeatureBank ready: %d users | off=%d (no_arima_cc=%d, no_n=%d, core=%d, arima_cc=%d, sp_stat_N=%d) | M1=%d, M2=%d, M3=%d",
             len(self.user_ids),
             len(self.off_cols),
             len(self.off_no_arima_cc_cols),
+            len(self.off_no_arima_cc_no_n_cols),
             len(self.off_core_cols),
             len(self.off_sparse_arima_cc),
+            len(self.off_day_count_cols),
             len(self.m1_cols),
             len(self.m2_cols),
             len(self.m3_cols),
         )
 
     def get_columns(self, feature_set: str) -> list[str]:
+        if feature_set == "none":
+            return []
         if feature_set == "official_495":
             return list(self.off_cols)
         if feature_set == "official_no_arima_cc":
@@ -366,6 +376,8 @@ class FeatureBank:
             return list(self.off_no_arima_cc_cols) + list(self.m1_cols) + list(self.m2_cols)
         if feature_set == "v2_full":
             return list(self.off_no_arima_cc_cols) + list(self.m1_cols) + list(self.m2_cols) + list(self.m3_cols)
+        if feature_set == "v2_full_no_n":
+            return list(self.off_no_arima_cc_no_n_cols) + list(self.m1_cols) + list(self.m2_cols) + list(self.m3_cols)
         if feature_set == "v2_plus_all_off":
             return list(self.off_cols) + list(self.m1_cols) + list(self.m2_cols) + list(self.m3_cols)
         raise ValueError(f"Unknown feature_set: {feature_set!r}")
@@ -379,13 +391,16 @@ class FeatureBank:
         with_demographics: bool = False,
     ) -> np.ndarray:
         cols = self.get_columns(feature_set)
-        c_idx = [self.col_to_idx[c] for c in cols]
-        r_idx = [self.user_index[str(u)] for u in user_ids]
-        X = self.X_all[np.ix_(r_idx, c_idx)]
+        if cols:
+            c_idx = [self.col_to_idx[c] for c in cols]
+            r_idx = [self.user_index[str(u)] for u in user_ids]
+            X = self.X_all[np.ix_(r_idx, c_idx)]
+        else:
+            X = np.empty((len(user_ids), 0), dtype=np.float32)
         if with_demographics:
             D = extract_demo_matrix(user_ids, task_name, self.demo_lookup)
             if D.shape[1] > 0:
-                X = np.hstack([X, D])
+                X = np.hstack([X, D]) if X.shape[1] > 0 else D
         return X
 
 
@@ -439,6 +454,8 @@ def _score_oof(y_true: np.ndarray, y_pred: np.ndarray, task_type: str) -> float:
 
 def _prune_train_columns(X_tr: np.ndarray, max_nan_frac: float | None = None) -> np.ndarray:
     """Return boolean keep-mask computed strictly on X_train (drops all-NaN/constant/high-NaN)."""
+    if X_tr.shape[1] == 0:
+        return np.zeros(0, dtype=bool)
     nan_frac = np.isnan(X_tr).mean(axis=0)
     keep = nan_frac < 1.0
     if max_nan_frac is not None:
@@ -543,7 +560,8 @@ class TunedCVXGBMethod:
         with_demographics: bool = False,
         max_nan_frac: float | None = None,
         lsm2_embeddings: dict[str, np.ndarray] | None = None,
-        lsm2_pca_dim: int = 50,
+        lsm2_pca_dim: int | None = 50,
+        add_dense_colsample: bool = False,
         n_splits: int = 5,
         seed: int = 42,
     ) -> None:
@@ -554,6 +572,7 @@ class TunedCVXGBMethod:
         self._max_nan_frac = max_nan_frac
         self._lsm2 = lsm2_embeddings
         self._lsm2_pca_dim = lsm2_pca_dim
+        self._add_dense_colsample = add_dense_colsample
         self._n_splits = n_splits
         self.seed = seed
         self._ctx = None
@@ -578,6 +597,8 @@ class TunedCVXGBMethod:
         return X_tab, X_lsm
 
     def _fit_lsm_transform(self, X_lsm_tr: np.ndarray, X_lsm_va: np.ndarray):
+        if self._lsm2_pca_dim is None:
+            return "raw", X_lsm_tr.astype(np.float32), X_lsm_va.astype(np.float32)
         scaler = RobustStandardScaler(clip_value=10.0)
         Z_tr = scaler.fit_transform(X_lsm_tr)
         Z_va = scaler.transform(X_lsm_va)
@@ -587,14 +608,49 @@ class TunedCVXGBMethod:
 
     @staticmethod
     def _apply_lsm_transform(pair, X_lsm: np.ndarray) -> np.ndarray:
+        if pair == "raw":
+            return X_lsm.astype(np.float32)
         scaler, pca = pair
         return pca.transform(scaler.transform(X_lsm)).astype(np.float32)
+
+    @staticmethod
+    def _combine_features(X_tab: np.ndarray, Z_lsm: np.ndarray | None) -> np.ndarray:
+        if Z_lsm is None:
+            return X_tab
+        if X_tab.shape[1] == 0:
+            return Z_lsm
+        return np.hstack([X_tab, Z_lsm])
+
+    def _get_candidates(self, task_type: str) -> list[dict]:
+        if task_type == "regression":
+            cands = list(_REG_CANDIDATES)
+            if self._add_dense_colsample:
+                cands.extend([
+                    {"name": "d2_sreg_c08", "max_depth": 2, "min_child_weight": 15, "colsample_bytree": 0.80, "reg_lambda": 10.0, "reg_alpha": 1.0, "subsample": 0.8},
+                    {"name": "d3_bal_c08", "max_depth": 3, "min_child_weight": 10, "colsample_bytree": 0.80, "reg_lambda": 5.0, "reg_alpha": 0.5, "subsample": 0.8},
+                ])
+            return cands
+        if task_type == "binary":
+            cands = list(_BIN_CANDIDATES)
+            if self._add_dense_colsample:
+                cands.extend([
+                    {"name": "d2_sreg_c08", "max_depth": 2, "min_child_weight": 10, "colsample_bytree": 0.80, "reg_lambda": 10.0, "reg_alpha": 1.0, "subsample": 0.8, "spw": "none"},
+                    {"name": "d3_bal_c08", "max_depth": 3, "min_child_weight": 10, "colsample_bytree": 0.80, "reg_lambda": 5.0, "reg_alpha": 0.5, "subsample": 0.8, "spw": "none"},
+                ])
+            return cands
+        cands = list(_ORD_CANDIDATES)
+        if self._add_dense_colsample:
+            cands.extend([
+                {"name": "d2_sreg_bal_c08", "max_depth": 2, "min_child_weight": 15, "colsample_bytree": 0.80, "reg_lambda": 10.0, "reg_alpha": 1.0, "subsample": 0.8, "balanced": True},
+                {"name": "d3_bal_unb_c08", "max_depth": 3, "min_child_weight": 15, "colsample_bytree": 0.80, "reg_lambda": 8.0, "reg_alpha": 0.5, "subsample": 0.8, "balanced": False},
+            ])
+        return cands
 
     def fit(self, data, labels, task_type) -> None:
         self._ttype = task_type
         X_tab_full, X_lsm_full = self._raw_features(self._ctx.user_ids)
         self._keep_mask = _prune_train_columns(X_tab_full, max_nan_frac=self._max_nan_frac)
-        X_tab = X_tab_full[:, self._keep_mask]
+        X_tab = X_tab_full[:, self._keep_mask] if X_tab_full.shape[1] > 0 else X_tab_full
         y = labels.astype(int) if task_type in ("binary", "multiclass", "ordinal") else labels.astype(np.float32)
         folds = _make_folds(y, task_type, n_splits=self._n_splits, seed=self.seed)
 
@@ -603,8 +659,8 @@ class TunedCVXGBMethod:
         for tr_i, va_i in folds:
             if X_lsm_full is not None:
                 tfm, Z_tr, Z_va = self._fit_lsm_transform(X_lsm_full[tr_i], X_lsm_full[va_i])
-                X_tr = np.hstack([X_tab[tr_i], Z_tr])
-                X_va = np.hstack([X_tab[va_i], Z_va])
+                X_tr = self._combine_features(X_tab[tr_i], Z_tr)
+                X_va = self._combine_features(X_tab[va_i], Z_va)
             else:
                 tfm = None
                 X_tr = X_tab[tr_i]
@@ -616,11 +672,12 @@ class TunedCVXGBMethod:
         best_oof = None
         best_cfg_name = ""
         best_avg_trees = 0.0
+        cands = self._get_candidates(task_type)
 
         if task_type == "regression":
             def _fit_reg(args_t):
                 c_idx, f_idx = args_t
-                cand = _REG_CANDIDATES[c_idx]
+                cand = cands[c_idx]
                 tr_i, va_i, X_tr, X_va, tfm = fold_data[f_idx]
                 clf = XGBRegressor(
                     n_estimators=800,
@@ -644,13 +701,13 @@ class TunedCVXGBMethod:
                 nt = int(getattr(clf, "best_iteration", 0) or 0) + 1
                 return c_idx, f_idx, clf, pred_va, nt
 
-            jobs = [(ci, fi) for ci in range(len(_REG_CANDIDATES)) for fi in range(len(fold_data))]
+            jobs = [(ci, fi) for ci in range(len(cands)) for fi in range(len(fold_data))]
             res_map: dict[tuple[int, int], tuple] = {}
             with ThreadPoolExecutor(max_workers=12) as ex:
                 for ci, fi, clf, pred_va, nt in ex.map(_fit_reg, jobs):
                     res_map[(ci, fi)] = (clf, pred_va, nt)
 
-            for ci, cand in enumerate(_REG_CANDIDATES):
+            for ci, cand in enumerate(cands):
                 oof = np.zeros(len(y), dtype=np.float64)
                 models, tfms, n_trees = [], [], []
                 for fi, (_, va_i, _, _, tfm) in enumerate(fold_data):
@@ -674,7 +731,7 @@ class TunedCVXGBMethod:
 
             def _fit_bin(args_t):
                 c_idx, f_idx = args_t
-                cand = _BIN_CANDIDATES[c_idx]
+                cand = cands[c_idx]
                 tr_i, va_i, X_tr, X_va, tfm = fold_data[f_idx]
                 if len(np.unique(y[tr_i])) < 2:
                     return c_idx, f_idx, None, np.full(len(va_i), float(y[tr_i].mean())), 0
@@ -706,13 +763,13 @@ class TunedCVXGBMethod:
                 nt = (int(bi) + 1) if bi is not None else 80
                 return c_idx, f_idx, clf, pred_va, nt
 
-            jobs = [(ci, fi) for ci in range(len(_BIN_CANDIDATES)) for fi in range(len(fold_data))]
+            jobs = [(ci, fi) for ci in range(len(cands)) for fi in range(len(fold_data))]
             res_map = {}
             with ThreadPoolExecutor(max_workers=12) as ex:
                 for ci, fi, clf, pred_va, nt in ex.map(_fit_bin, jobs):
                     res_map[(ci, fi)] = (clf, pred_va, nt)
 
-            for ci, cand in enumerate(_BIN_CANDIDATES):
+            for ci, cand in enumerate(cands):
                 oof = np.zeros(len(y), dtype=np.float64)
                 models, tfms, n_trees = [], [], []
                 for fi, (_, va_i, _, _, tfm) in enumerate(fold_data):
@@ -737,7 +794,7 @@ class TunedCVXGBMethod:
 
             def _fit_ord(args_t):
                 c_idx, f_idx, k_i = args_t
-                cand = _ORD_CANDIDATES[c_idx]
+                cand = cands[c_idx]
                 tr_i, va_i, X_tr, X_va, tfm = fold_data[f_idx]
                 by_tr = (y[tr_i] > levels[k_i]).astype(int)
                 by_va = (y[va_i] > levels[k_i]).astype(int)
@@ -788,7 +845,7 @@ class TunedCVXGBMethod:
 
             jobs = [
                 (ci, fi, ki)
-                for ci in range(len(_ORD_CANDIDATES))
+                for ci in range(len(cands))
                 for fi in range(len(fold_data))
                 for ki in range(n_thresh)
             ]
@@ -797,7 +854,7 @@ class TunedCVXGBMethod:
                 for ci, fi, ki, clf, pred_va, nt in ex.map(_fit_ord, jobs):
                     ord_map[(ci, fi, ki)] = (clf, pred_va, nt)
 
-            for ci, cand in enumerate(_ORD_CANDIDATES):
+            for ci, cand in enumerate(cands):
                 oof_thresh = np.zeros((len(y), n_thresh), dtype=np.float64)
                 models_by_fold, tfms, n_trees = [], [], []
                 for fi, (_, va_i, _, _, tfm) in enumerate(fold_data):
@@ -828,10 +885,15 @@ class TunedCVXGBMethod:
 
         self._models, self._lsm2_pcas = best_pack
         self.last_oof_pred = best_oof
+        lsm_dim = (
+            (int(X_lsm_full.shape[1]) if self._lsm2_pca_dim is None else min(self._lsm2_pca_dim, int(X_lsm_full.shape[1])))
+            if X_lsm_full is not None
+            else 0
+        )
         self.task_diagnostics[str(self._ctx.task)] = {
             "task_type": task_type,
             "n_train": int(len(y)),
-            "n_features_kept": int(self._keep_mask.sum()) + (self._lsm2_pca_dim if X_lsm_full is not None else 0),
+            "n_features_kept": int(self._keep_mask.sum()) + lsm_dim,
             "selected_cfg": best_cfg_name,
             "oof_metric": round(float(best_score), 5),
             "avg_best_trees": round(best_avg_trees, 1),
@@ -839,20 +901,22 @@ class TunedCVXGBMethod:
 
     def predict(self, data) -> np.ndarray:
         X_tab_full, X_lsm_full = self._raw_features(self._ctx.user_ids)
-        X_tab = X_tab_full[:, self._keep_mask]
+        X_tab = X_tab_full[:, self._keep_mask] if X_tab_full.shape[1] > 0 else X_tab_full
         n = len(X_tab)
 
         if self._ttype == "regression":
             preds = np.zeros(n, dtype=np.float64)
             for clf, tfm in zip(self._models, self._lsm2_pcas):
-                X = np.hstack([X_tab, self._apply_lsm_transform(tfm, X_lsm_full)]) if tfm is not None else X_tab
+                Z = self._apply_lsm_transform(tfm, X_lsm_full) if tfm is not None else None
+                X = self._combine_features(X_tab, Z)
                 preds += clf.predict(X)
             return preds / len(self._models)
 
         if self._ttype == "binary":
             preds = np.zeros(n, dtype=np.float64)
             for clf, tfm in zip(self._models, self._lsm2_pcas):
-                X = np.hstack([X_tab, self._apply_lsm_transform(tfm, X_lsm_full)]) if tfm is not None else X_tab
+                Z = self._apply_lsm_transform(tfm, X_lsm_full) if tfm is not None else None
+                X = self._combine_features(X_tab, Z)
                 preds += clf.predict_proba(X)[:, 1]
             return preds / len(self._models)
 
@@ -861,7 +925,8 @@ class TunedCVXGBMethod:
         n_thresh = n_levels - 1
         thresh_avg = np.zeros((n, n_thresh), dtype=np.float64)
         for th_clfs, tfm in zip(self._models, self._lsm2_pcas):
-            X = np.hstack([X_tab, self._apply_lsm_transform(tfm, X_lsm_full)]) if tfm is not None else X_tab
+            Z = self._apply_lsm_transform(tfm, X_lsm_full) if tfm is not None else None
+            X = self._combine_features(X_tab, Z)
             for k_i, clf in enumerate(th_clfs):
                 if isinstance(clf, float):
                     thresh_avg[:, k_i] += clf
@@ -1462,6 +1527,84 @@ def score_all_xgb_experiments(
         res_vs_xgb = ds_aggregate_skill_rank(draws, baseline="hfref_xgboost")
         res_vs_xgb["skill_scores"].to_csv(out_dir / "skill_scores_vs_hfref_xgboost.csv", index=False)
 
+    # Key paired hypothesis tests (exact B=1,000 paired cluster bootstrap + task W/T/L)
+    pt_err = draws[draws["draw"] == -1].pivot(index="task", columns="method", values="E")
+    paired_specs = [
+        # Fusion vs single models (No-Demo)
+        ("fusion_feat_lsm2_xgb_v2", "xgb_v2_full", "fusion_vs_single_nodemo"),
+        ("fusion_late_lsm2_xgb_v2", "xgb_v2_full", "fusion_vs_single_nodemo"),
+        ("fusion_feat_lsm2_xgb_v2", "hfref_lsm2", "fusion_vs_single_nodemo"),
+        ("fusion_late_lsm2_xgb_v2", "hfref_lsm2", "fusion_vs_single_nodemo"),
+        ("fusion_feat_lsm2_xgb_v2", "lsm2_official", "fusion_vs_single_nodemo"),
+        ("fusion_feat_lsm2_xgb_v2", "lsm2_xgb_pca50", "fusion_vs_single_nodemo"),
+        ("fusion_feat_lsm2_xgb_v2", "lsm2_xgb_raw384", "fusion_vs_single_nodemo"),
+        # Fusion vs single models (+Demo)
+        ("fusion_late_lsm2_xgb_v2_demo", "xgb_v2_full_demo", "fusion_vs_single_demo"),
+        ("fusion_feat_lsm2_xgb_v2_demo", "xgb_v2_full_demo", "fusion_vs_single_demo"),
+        ("fusion_late_lsm2_xgb_v2_demo", "lsm2_official_demo", "fusion_vs_single_demo"),
+        ("fusion_feat_lsm2_xgb_v2_demo", "lsm2_official_demo", "fusion_vs_single_demo"),
+        ("fusion_late_lsm2_xgb_v2_demo", "lsm2_xgb_pca50_demo", "fusion_vs_single_demo"),
+        ("fusion_feat_lsm2_xgb_v2_demo", "lsm2_xgb_pca50_demo", "fusion_vs_single_demo"),
+        # Classifier-head disentanglement (LSM-2 nonlinear XGB head vs linear probe & V2 XGB)
+        ("lsm2_xgb_pca50", "lsm2_official", "head_disentanglement"),
+        ("lsm2_xgb_raw384", "lsm2_official", "head_disentanglement"),
+        ("lsm2_xgb_raw384", "lsm2_xgb_pca50", "head_disentanglement"),
+        ("lsm2_xgb_pca50_demo", "lsm2_official_demo", "head_disentanglement"),
+        ("xgb_v2_full", "lsm2_xgb_pca50", "head_disentanglement"),
+        ("xgb_v2_full", "lsm2_xgb_raw384", "head_disentanglement"),
+        ("xgb_v2_full_demo", "lsm2_xgb_pca50_demo", "head_disentanglement"),
+        # Day-count proxy (sp_stat_N_*) removal control
+        ("xgb_v2_full_no_n", "xgb_v2_full", "day_count_control"),
+        ("xgb_v2_full_no_n", "hfref_lsm2", "day_count_control"),
+        ("xgb_v2_full_no_n", "lsm2_official", "day_count_control"),
+        ("xgb_v2_full_no_n", "lsm2_xgb_pca50", "day_count_control"),
+        ("xgb_v2_full_no_n", "lsm2_xgb_raw384", "day_count_control"),
+    ]
+    paired_cache: dict[str, pd.DataFrame] = {}
+    paired_rows: list[dict] = []
+    for m_a, m_b, grp in paired_specs:
+        if m_a not in all_tasks or m_b not in all_tasks:
+            continue
+        if m_b not in paired_cache:
+            paired_cache[m_b] = ds_aggregate_skill_rank(draws, baseline=m_b)["skill_scores"]
+        df_b = paired_cache[m_b]
+        w_cnt = int((pt_err[m_a] < pt_err[m_b] - 1e-12).sum())
+        t_cnt = int((np.abs(pt_err[m_a] - pt_err[m_b]) <= 1e-12).sum())
+        l_cnt = int((pt_err[m_a] > pt_err[m_b] + 1e-12).sum())
+        for scope in [
+            "Overall",
+            "Demographics",
+            "Body metrics and biomarkers",
+            "Sleep and lifestyle",
+            "Mental well-being",
+            "Medical conditions",
+        ]:
+            sub_r = df_b[(df_b["method"] == m_a) & (df_b["scope"] == scope)]
+            if sub_r.empty:
+                continue
+            r0 = sub_r.iloc[0]
+            paired_rows.append(
+                {
+                    "group": grp,
+                    "method": m_a,
+                    "baseline": m_b,
+                    "scope": scope,
+                    "point": float(r0["point"]),
+                    "mean": float(r0["mean"]),
+                    "se": float(r0["se"]),
+                    "ci_lo": float(r0["ci_lo"]),
+                    "ci_hi": float(r0["ci_hi"]),
+                    "strictly_pos_95ci": bool(float(r0["ci_lo"]) > 0.0),
+                    "strictly_neg_95ci": bool(float(r0["ci_hi"]) < 0.0),
+                    "tasks_win": w_cnt if scope == "Overall" else np.nan,
+                    "tasks_tie": t_cnt if scope == "Overall" else np.nan,
+                    "tasks_loss": l_cnt if scope == "Overall" else np.nan,
+                }
+            )
+    paired_df = pd.DataFrame(paired_rows)
+    if not paired_df.empty:
+        paired_df.to_csv(out_dir / "paired_comparisons.csv", index=False)
+
     # Per-task point metrics
     pt_draws = draws[draws["draw"] == -1].copy()
     pt_draws["metric_value"] = 1.0 - pt_draws["E"].astype(np.float64)
@@ -1507,6 +1650,11 @@ def score_all_xgb_experiments(
         "seed": seed,
         "split_provenance": split_prov,
         "overall_skill_vs_linear": ov.to_dict(orient="records"),
+        "paired_overall_comparisons": (
+            paired_df[paired_df["scope"] == "Overall"].to_dict(orient="records")
+            if not paired_df.empty
+            else []
+        ),
         "run_metadata": run_meta,
     }
     (out_dir / "summary.json").write_text(json.dumps(summary, indent=2), encoding="utf-8")
@@ -1528,8 +1676,8 @@ def main() -> None:
     ap.add_argument(
         "--stages",
         nargs="+",
-        default=["val_lsm2", "stage0", "stage1", "stage2", "stage3", "score"],
-        choices=["val_lsm2", "stage0", "stage1", "stage2", "stage3", "val_dev", "score"],
+        default=["val_lsm2", "stage0", "stage1", "stage2", "stage3", "stage4", "score"],
+        choices=["val_lsm2", "stage0", "stage1", "stage2", "stage3", "stage4", "val_dev", "score"],
     )
     ap.add_argument("--n-boot", type=int, default=1000)
     ap.add_argument("--force", action="store_true")
@@ -1550,7 +1698,7 @@ def main() -> None:
     hf_xgb_parquet = ref_dir / "xgboost.parquet"
 
     lsm2_emb = None
-    if any(s in args.stages for s in ("val_lsm2", "stage3", "val_dev")):
+    if any(s in args.stages for s in ("val_lsm2", "stage3", "stage4", "val_dev")):
         lsm2_emb = ensure_lsm2_embeddings_with_val(
             data_dir=data_dir,
             base_cache=emb_dir / "lsm2_official_k5.npz",
@@ -1563,7 +1711,7 @@ def main() -> None:
         )
 
     bank = None
-    if any(s in args.stages for s in ("stage0", "stage1", "stage2", "stage3", "val_dev")):
+    if any(s in args.stages for s in ("stage0", "stage1", "stage2", "stage3", "stage4", "val_dev")):
         bank = FeatureBank(xgb_opt_dir=xgb_opt_dir, data_dir=data_dir)
 
     def _run_if_needed(model, ref_pq: Path | None = None):
@@ -1715,6 +1863,51 @@ def main() -> None:
                 feature_set="v2_full",
                 lsm2_embeddings=lsm2_emb,
                 with_demographics=True,
+            )
+        )
+
+    if "stage4" in args.stages:
+        # Control 1: Disentangle classifier head vs representation quality (LSM-2 -> TunedCVXGB)
+        _run_if_needed(
+            TunedCVXGBMethod(
+                name="lsm2_xgb_pca50",
+                bank=bank,
+                feature_set="none",
+                lsm2_embeddings=lsm2_emb,
+                lsm2_pca_dim=50,
+                add_dense_colsample=True,
+                with_demographics=False,
+            )
+        )
+        _run_if_needed(
+            TunedCVXGBMethod(
+                name="lsm2_xgb_pca50_demo",
+                bank=bank,
+                feature_set="none",
+                lsm2_embeddings=lsm2_emb,
+                lsm2_pca_dim=50,
+                add_dense_colsample=True,
+                with_demographics=True,
+            )
+        )
+        _run_if_needed(
+            TunedCVXGBMethod(
+                name="lsm2_xgb_raw384",
+                bank=bank,
+                feature_set="none",
+                lsm2_embeddings=lsm2_emb,
+                lsm2_pca_dim=None,
+                add_dense_colsample=True,
+                with_demographics=False,
+            )
+        )
+        # Control 2: Remove all 14 official day-count proxy columns (sp_stat_N_*) from V2 Full
+        _run_if_needed(
+            TunedCVXGBMethod(
+                name="xgb_v2_full_no_n",
+                bank=bank,
+                feature_set="v2_full_no_n",
+                with_demographics=False,
             )
         )
 

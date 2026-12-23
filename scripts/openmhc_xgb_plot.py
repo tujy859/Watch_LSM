@@ -42,14 +42,18 @@ DISPLAY = {
     "multirocket": "MultiRocket (Repro)",
     "hfref_xgboost": "HF Ref: XGBoost (495)",
     "hfref_lsm2": "HF Ref: LSM-2 (Full History)",
-    "lsm2_official": "LSM-2 Official (k<=5d)",
-    "lsm2_official_demo": "LSM-2 Official (k<=5d) + Demo",
+    "lsm2_official": "LSM-2 Official (k<=5d, Lin.)",
+    "lsm2_official_demo": "LSM-2 Official (k<=5d, Lin.) + Demo",
+    "lsm2_xgb_pca50": "Stage 4: LSM-2 (PCA-50 -> XGB)",
+    "lsm2_xgb_raw384": "Stage 4: LSM-2 (Raw 384 -> XGB)",
+    "lsm2_xgb_pca50_demo": "Stage 4: LSM-2 (PCA-50 -> XGB) + Demo",
     "xgb_official_495": "XGBoost Official (495, Repro)",
     "xgb_tuned_495": "Stage 1: Tuned CV-XGB (495)",
     "xgb_tuned_no_arima_cc": "Stage 1: Tuned CV-XGB (No ARIMA/CC)",
     "xgb_v2_m1": "Stage 2: +M1 (Phys. Coupling)",
     "xgb_v2_m12": "Stage 2: +M1+M2 (Wear/States)",
     "xgb_v2_full": "Stage 2: +M1+M2+M3 (V2 Full)",
+    "xgb_v2_full_no_n": "Stage 4: V2 Full (No sp_stat_N)",
     "xgb_v2_plus_all_off": "Stage 2: V2 + All 495 Off.",
     "fusion_late_lsm2_xgb_v2": "Stage 3: Late Fusion (LSM-2 + V2)",
     "fusion_feat_lsm2_xgb_v2": "Stage 3: Feat Fusion (LSM-2 + V2)",
@@ -78,8 +82,12 @@ def _color(m: str) -> str:
         return "#7F8C8D"
     if "fusion" in m:
         return "#7570B3"
+    if m.startswith("lsm2_xgb"):
+        return "#009E73"
     if "lsm2" in m:
         return "#1B9E77"
+    if m == "xgb_v2_full_no_n":
+        return "#C84B31"
     if "v2" in m:
         return "#D95F02"
     if "tuned" in m:
@@ -191,8 +199,9 @@ def plot_fig2_demo_2x2(res_dir: Path, fig_dir: Path) -> None:
         ("Linear (38-d)", "linear_nodemo", "linear"),
         ("Official XGB (495)", "xgb_official_495", "xgb_official_495_demo"),
         ("Tuned CV-XGB (495)", "xgb_tuned_495", "xgb_tuned_495_demo"),
+        ("LSM-2 (Linear Probe)", "lsm2_official", "lsm2_official_demo"),
+        ("LSM-2 (XGB Head)", "lsm2_xgb_pca50", "lsm2_xgb_pca50_demo"),
         ("Optimized XGB (V2)", "xgb_v2_full", "xgb_v2_full_demo"),
-        ("LSM-2 (k<=5d)", "lsm2_official", "lsm2_official_demo"),
         ("Late Fusion (LSM-2+V2)", "fusion_late_lsm2_xgb_v2", "fusion_late_lsm2_xgb_v2_demo"),
     ]
     present = [(lbl, a, b) for lbl, a, b in pairs if a in set(skill["method"]) and b in set(skill["method"])]
@@ -376,6 +385,125 @@ def plot_fig4_fairness_diagnostics(res_dir: Path, fig_dir: Path) -> None:
     plt.close(fig)
 
 
+def plot_fig5_stage4_controls(res_dir: Path, fig_dir: Path) -> None:
+    skill = pd.read_csv(res_dir / "skill_scores_vs_linear.csv")
+    paired_path = res_dir / "paired_comparisons.csv"
+    if not paired_path.exists():
+        return
+    paired = pd.read_csv(paired_path)
+    p_ov = paired[paired["scope"] == "Overall"].copy()
+
+    fig, axes = plt.subplots(1, 2, figsize=(16.2, 6.4), gridspec_kw={"width_ratios": [1.0, 1.25]})
+
+    # Panel A: Controlled comparison (Linear Probe vs Nonlinear XGB Head vs V2 No-N vs Fusion)
+    ax = axes[0]
+    order = [
+        "lsm2_official",
+        "hfref_lsm2",
+        "lsm2_xgb_pca50",
+        "lsm2_xgb_raw384",
+        "xgb_v2_full_no_n",
+        "xgb_v2_full",
+        "fusion_feat_lsm2_xgb_v2",
+        "lsm2_official_demo",
+        "lsm2_xgb_pca50_demo",
+        "xgb_v2_full_demo",
+        "fusion_late_lsm2_xgb_v2_demo",
+    ]
+    present = [m for m in order if m in set(skill["method"])]
+    pts, los, his = [], [], []
+    for m in present:
+        p, lo, hi = _skill_lookup(skill, m, "Overall")
+        pts.append(p)
+        los.append(lo)
+        his.append(hi)
+    y = np.arange(len(present), dtype=float)
+    sep_idx = present.index("lsm2_official_demo") if "lsm2_official_demo" in present else None
+    if sep_idx is not None:
+        y[sep_idx:] += 0.65
+    vals, ci_lo, ci_hi = np.array(pts), np.array(los), np.array(his)
+    ax.barh(y, vals, color=[_color(m) for m in present], alpha=0.88, height=0.64, edgecolor="white")
+    ax.errorbar(
+        vals,
+        y,
+        xerr=[np.maximum(0.0, vals - ci_lo), np.maximum(0.0, ci_hi - vals)],
+        fmt="none",
+        ecolor="#222222",
+        elinewidth=1.1,
+        capsize=2.8,
+    )
+    xmax = max(np.nanmax(ci_hi), np.nanmax(vals)) + 0.055
+    if sep_idx is not None:
+        sep_y = (y[sep_idx - 1] + y[sep_idx]) / 2.0
+        ax.axhline(sep_y, color="#555555", linestyle="--", linewidth=1.0, alpha=0.75)
+        ax.text(xmax - 0.005, sep_y - 0.12, "Wearable Only (No-Demo)", fontsize=8.0, color="#333333", va="top", ha="right", bbox=dict(facecolor="white", edgecolor="none", alpha=0.85, pad=1.2))
+        ax.text(xmax - 0.005, sep_y + 0.12, "Aligned +Demo", fontsize=8.0, color="#333333", va="bottom", ha="right", bbox=dict(facecolor="white", edgecolor="none", alpha=0.85, pad=1.2))
+    ax.set_yticks(y)
+    ax.set_yticklabels([_lbl(m) for m in present], fontsize=8.4)
+    ax.set_xlabel("Overall Skill Score vs. Official Linear (+Demo) [95% CI]")
+    ax.set_title("A. Disentangling Classifier Head, Day-Count Proxy & Fusion")
+    for yi, v, hi in zip(y, vals, ci_hi):
+        ax.text(max(v, hi) + 0.005, yi, f"{v:+.4f}", va="center", ha="left", fontsize=7.8)
+    ax.set_xlim(0.0, xmax)
+
+    # Panel B: Direct Paired Cluster Bootstrap Forest Plot (B=1,000, 95% CI)
+    ax2 = axes[1]
+    forest_specs = [
+        ("xgb_v2_full_no_n", "xgb_v2_full", "Day-count removal: V2 (No-N) vs V2 Full"),
+        ("lsm2_xgb_pca50", "lsm2_official", "Head effect: LSM-2 (PCA50->XGB) vs Lin."),
+        ("lsm2_xgb_raw384", "lsm2_official", "Head effect: LSM-2 (Raw384->XGB) vs Lin."),
+        ("lsm2_xgb_pca50_demo", "lsm2_official_demo", "Head effect (+Demo): LSM-2 XGB vs Lin."),
+        ("fusion_late_lsm2_xgb_v2", "xgb_v2_full", "Fusion > V2 (No-Demo): Late vs V2 Full"),
+        ("fusion_feat_lsm2_xgb_v2", "xgb_v2_full", "Fusion > V2 (No-Demo): Feat vs V2 Full"),
+        ("fusion_late_lsm2_xgb_v2_demo", "xgb_v2_full_demo", "Fusion > V2 (+Demo): Late vs V2+Demo"),
+        ("fusion_feat_lsm2_xgb_v2_demo", "xgb_v2_full_demo", "Fusion > V2 (+Demo): Feat vs V2+Demo"),
+        ("xgb_v2_full_demo", "lsm2_xgb_pca50_demo", "Same XGB head (+Demo): V2 vs LSM-2"),
+        ("xgb_v2_full_no_n", "lsm2_xgb_raw384", "Same XGB head (No-N): V2 vs LSM-2 Raw384"),
+        ("xgb_v2_full_no_n", "hfref_lsm2", "No-N V2 vs Full-History LSM-2"),
+        ("fusion_feat_lsm2_xgb_v2", "lsm2_xgb_raw384", "Fusion > LSM-2 (Same XGB): Feat vs Raw384"),
+        ("fusion_late_lsm2_xgb_v2", "hfref_lsm2", "Fusion > Full LSM-2 (No-Demo): Late"),
+        ("fusion_late_lsm2_xgb_v2_demo", "lsm2_official_demo", "Fusion > LSM-2 (+Demo): Late"),
+    ]
+    rows_f = []
+    for ma, mb, label in forest_specs:
+        sub = p_ov[(p_ov["method"] == ma) & (p_ov["baseline"] == mb)]
+        if not sub.empty:
+            r = sub.iloc[0]
+            rows_f.append((label, float(r["point"]), float(r["ci_lo"]), float(r["ci_hi"]), bool(r["strictly_pos_95ci"]), int(r["tasks_win"]), int(r["tasks_loss"])))
+
+    y2 = np.arange(len(rows_f))
+    pts2 = np.array([r[1] for r in rows_f])
+    lo2 = np.array([r[2] for r in rows_f])
+    hi2 = np.array([r[3] for r in rows_f])
+    cols2 = ["#1B9E77" if r[4] else "#7F8C8D" for r in rows_f]
+    ax2.axvline(0.0, color="#D62728", linestyle="--", linewidth=1.2, alpha=0.9)
+    ax2.errorbar(
+        pts2,
+        y2,
+        xerr=[np.maximum(0.0, pts2 - lo2), np.maximum(0.0, hi2 - pts2)],
+        fmt="o",
+        color="#222222",
+        ecolor="#444444",
+        elinewidth=1.4,
+        capsize=3.0,
+        markersize=4.5,
+        zorder=3,
+    )
+    ax2.scatter(pts2, y2, color=cols2, s=46, zorder=4)
+    ax2.set_yticks(y2)
+    ax2.set_yticklabels([r[0] for r in rows_f], fontsize=8.2)
+    ax2.set_xlabel("Paired Skill Score (Method vs. Reference) [95% Cluster Bootstrap CI, B=1,000]")
+    ax2.set_title("B. Direct Paired Bootstrap Significance Tests (Green = 95% CI > 0)")
+    for yi, (_, p, lo, hi, _, w_c, l_c) in enumerate(rows_f):
+        ax2.text(max(p, hi) + 0.004, yi, f"{p:+.4f} ({w_c}W/{l_c}L)", va="center", ha="left", fontsize=7.6)
+    ax2.set_xlim(min(-0.025, np.nanmin(lo2) - 0.01), max(np.nanmax(hi2), np.nanmax(pts2)) + 0.052)
+
+    fig.tight_layout()
+    for ext in ("png", "svg"):
+        fig.savefig(fig_dir / f"fig5_stage4_controls_and_paired_ci.{ext}", dpi=300, bbox_inches="tight")
+    plt.close(fig)
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description="Plot OpenMHC Track 1 XGBoost optimization figures")
     ap.add_argument("--results-dir", default=str(REPO_ROOT / "docs" / "results" / "openmhc_xgb_opt"))
@@ -387,7 +515,8 @@ def main() -> None:
     plot_fig2_demo_2x2(res_dir, fig_dir)
     plot_fig3_per_task_gains(res_dir, fig_dir)
     plot_fig4_fairness_diagnostics(res_dir, fig_dir)
-    print(f"Saved 4 figures (PNG+SVG) -> {fig_dir}")
+    plot_fig5_stage4_controls(res_dir, fig_dir)
+    print(f"Saved 5 figures (PNG+SVG) -> {fig_dir}")
 
 
 if __name__ == "__main__":

@@ -10,6 +10,9 @@ fusion_late_lsm2_xgb_v2,Atrial fibrillation (Afib),binary,Medical conditions,0.0
 fusion_late_lsm2_xgb_v2_demo,Atrial fibrillation (Afib),binary,Medical conditions,0.0535373948704293
 linear_nodemo,Atrial fibrillation (Afib),binary,Medical conditions,0.038484028389401015
 lsm2_official_demo,Atrial fibrillation (Afib),binary,Medical conditions,0.06042361054798384
+lsm2_xgb_pca50,Atrial fibrillation (Afib),binary,Medical conditions,0.027453184745046877
+lsm2_xgb_pca50_demo,Atrial fibrillation (Afib),binary,Medical conditions,0.07087842802844035
+lsm2_xgb_raw384,Atrial fibrillation (Afib),binary,Medical conditions,0.04860373576112498
 xgb_official_495,Atrial fibrillation (Afib),binary,Medical conditions,0.02909836691311085
 xgb_official_495_demo,Atrial fibrillation (Afib),binary,Medical conditions,0.03823242311822794
 xgb_tuned_495,Atrial fibrillation (Afib),binary,Medical conditions,0.0443137712973134
@@ -17,6 +20,7 @@ xgb_tuned_495_demo,Atrial fibrillation (Afib),binary,Medical conditions,0.068143
 xgb_tuned_no_arima_cc,Atrial fibrillation (Afib),binary,Medical conditions,0.04498952865343542
 xgb_v2_full,Atrial fibrillation (Afib),binary,Medical conditions,0.04594540647915368
 xgb_v2_full_demo,Atrial fibrillation (Afib),binary,Medical conditions,0.0535373948704293
+xgb_v2_full_no_n,Atrial fibrillation (Afib),binary,Medical conditions,0.043895718196020894
 xgb_v2_m1,Atrial fibrillation (Afib),binary,Medical conditions,0.050256143893847804
 xgb_v2_m12,Atrial fibrillation (Afib),binary,Medical conditions,0.046556557434394796
 xgb_v2_plus_all_off,Atrial fibrillation (Afib),binary,Medical conditions,0.04645905883120094
@@ -31,6 +35,9 @@ fusion_late_lsm2_xgb_v2,BMI_categories,ordinal,Body metrics and biomarkers,0.637
 fusion_late_lsm2_xgb_v2_demo,BMI_categories,ordinal,Body metrics and biomarkers,0.6378510108357344
 linear_nodemo,BMI_categories,ordinal,Body metrics and biomarkers,0.33762817482346685
 lsm2_official_demo,BMI_categories,ordinal,Body metrics and biomarkers,0.5447702375787999
+lsm2_xgb_pca50,BMI_categories,ordinal,Body metrics and biomarkers,0.5858875916668563
+lsm2_xgb_pca50_demo,BMI_categories,ordinal,Body metrics and biomarkers,0.5858875916668563
+lsm2_xgb_raw384,BMI_categories,ordinal,Body metrics and biomarkers,0.6115478245200566
 xgb_official_495,BMI_categories,ordinal,Body metrics and biomarkers,0.4548164678398009
 xgb_official_495_demo,BMI_categories,ordinal,Body metrics and biomarkers,0.4548164678398009
 xgb_tuned_495,BMI_categories,ordinal,Body metrics and biomarkers,0.4538556769452232
@@ -38,6 +45,7 @@ xgb_tuned_495_demo,BMI_categories,ordinal,Body metrics and biomarkers,0.45385567
 xgb_tuned_no_arima_cc,BMI_categories,ordinal,Body metrics and biomarkers,0.4581755165856858
 xgb_v2_full,BMI_categories,ordinal,Body metrics and biomarkers,0.6275918940299818
 xgb_v2_full_demo,BMI_categories,ordinal,Body metrics and biomarkers,0.6275918940299818
+xgb_v2_full_no_n,BMI_categories,ordinal,Body metrics and biomarkers,0.6261499376893266
 xgb_v2_m1,BMI_categories,ordinal,Body metrics and biomarkers,0.6160009578614251
 xgb_v2_m12,BMI_categories,ordinal,Body metrics and biomarkers,0.6332012333678153
 xgb_v2_plus_all_off,BMI_categories,ordinal,Body metrics and biomarkers,0.6327258362696107
@@ -52,6 +60,9 @@ fusion_late_lsm2_xgb_v2,BMI_values,regression,Body metrics and biomarkers,0.7842
 fusion_late_lsm2_xgb_v2_demo,BMI_values,regression,Body metrics and biomarkers,0.7842648866171219
 linear_nodemo,BMI_values,regression,Body metrics and biomarkers,0.3168935329327205
 lsm2_official_demo,BMI_values,regression,Body metrics and biomarkers,0.6993897163446079
+lsm2_xgb_pca50,BMI_values,regression,Body metrics and biomarkers,0.737373590936501
+lsm2_xgb_pca50_demo,BMI_values,regression,Body metrics and biomarkers,0.737373590936501
+lsm2_xgb_raw384,BMI_values,regression,Body metrics and biomarkers,0.7358244508430063
 xgb_official_495,BMI_values,regression,Body metrics and biomarkers,0.6203887181774328
 xgb_official_495_demo,BMI_values,regression,Body metrics and biomarkers,0.6203887181774328
 xgb_tuned_495,BMI_values,regression,Body metrics and biomarkers,0.6322704390957276
@@ -59,6 +70,7 @@ xgb_tuned_495_demo,BMI_values,regression,Body metrics and biomarkers,0.632270439
 xgb_tuned_no_arima_cc,BMI_values,regression,Body metrics and biomarkers,0.6292751936202545
 xgb_v2_full,BMI_values,regression,Body metrics and biomarkers,0.7711357258984293
 xgb_v2_full_demo,BMI_values,regression,Body metrics and biomarkers,0.7711357258984293
+xgb_v2_full_no_n,BMI_values,regression,Body metrics and biomarkers,0.7751644952609353
 xgb_v2_m1,BMI_values,regression,Body metrics and biomarkers,0.7573047230300292
 xgb_v2_m12,BMI_values,regression,Body metrics and biomarkers,0.7640320268066143
 xgb_v2_plus_all_off,BMI_values,regression,Body metrics and biomarkers,0.7707173559739392
@@ -73,6 +85,9 @@ fusion_late_lsm2_xgb_v2,BiologicalSex,binary,Demographics,0.9581831219183353
 fusion_late_lsm2_xgb_v2_demo,BiologicalSex,binary,Demographics,0.9581831219183353
 linear_nodemo,BiologicalSex,binary,Demographics,0.8764828731137453
 lsm2_official_demo,BiologicalSex,binary,Demographics,0.9308452752783285
+lsm2_xgb_pca50,BiologicalSex,binary,Demographics,0.9362085690097488
+lsm2_xgb_pca50_demo,BiologicalSex,binary,Demographics,0.9362085690097488
+lsm2_xgb_raw384,BiologicalSex,binary,Demographics,0.9324780902013132
 xgb_official_495,BiologicalSex,binary,Demographics,0.9417265895829349
 xgb_official_495_demo,BiologicalSex,binary,Demographics,0.9417265895829349
 xgb_tuned_495,BiologicalSex,binary,Demographics,0.9439078661753524
@@ -80,6 +95,7 @@ xgb_tuned_495_demo,BiologicalSex,binary,Demographics,0.9439078661753524
 xgb_tuned_no_arima_cc,BiologicalSex,binary,Demographics,0.943910441762386
 xgb_v2_full,BiologicalSex,binary,Demographics,0.9581831219183353
 xgb_v2_full_demo,BiologicalSex,binary,Demographics,0.9581831219183353
+xgb_v2_full_no_n,BiologicalSex,binary,Demographics,0.9570454555821768
 xgb_v2_m1,BiologicalSex,binary,Demographics,0.9572387009168415
 xgb_v2_m12,BiologicalSex,binary,Demographics,0.9561891405023567
 xgb_v2_plus_all_off,BiologicalSex,binary,Demographics,0.95594125712042
@@ -94,6 +110,9 @@ fusion_late_lsm2_xgb_v2,CAD,binary,Medical conditions,0.1329334279973179
 fusion_late_lsm2_xgb_v2_demo,CAD,binary,Medical conditions,0.09943452311967949
 linear_nodemo,CAD,binary,Medical conditions,0.09880697274399619
 lsm2_official_demo,CAD,binary,Medical conditions,0.1186078440509053
+lsm2_xgb_pca50,CAD,binary,Medical conditions,0.08330700064112939
+lsm2_xgb_pca50_demo,CAD,binary,Medical conditions,0.11474026020786032
+lsm2_xgb_raw384,CAD,binary,Medical conditions,0.09635294873726474
 xgb_official_495,CAD,binary,Medical conditions,0.08739132084375367
 xgb_official_495_demo,CAD,binary,Medical conditions,0.08649851624587956
 xgb_tuned_495,CAD,binary,Medical conditions,0.15339322761993412
@@ -101,6 +120,7 @@ xgb_tuned_495_demo,CAD,binary,Medical conditions,0.13327758025281722
 xgb_tuned_no_arima_cc,CAD,binary,Medical conditions,0.12227001990907604
 xgb_v2_full,CAD,binary,Medical conditions,0.12447587468574373
 xgb_v2_full_demo,CAD,binary,Medical conditions,0.09781797524226243
+xgb_v2_full_no_n,CAD,binary,Medical conditions,0.13593172257732555
 xgb_v2_m1,CAD,binary,Medical conditions,0.1432650026214648
 xgb_v2_m12,CAD,binary,Medical conditions,0.13174796533896538
 xgb_v2_plus_all_off,CAD,binary,Medical conditions,0.15119149977435498
@@ -115,6 +135,9 @@ fusion_late_lsm2_xgb_v2,Cerebrovascular Disease,binary,Medical conditions,0.0346
 fusion_late_lsm2_xgb_v2_demo,Cerebrovascular Disease,binary,Medical conditions,0.05207980318898586
 linear_nodemo,Cerebrovascular Disease,binary,Medical conditions,0.047976287904292536
 lsm2_official_demo,Cerebrovascular Disease,binary,Medical conditions,0.052404936470260566
+lsm2_xgb_pca50,Cerebrovascular Disease,binary,Medical conditions,0.05555506287751932
+lsm2_xgb_pca50_demo,Cerebrovascular Disease,binary,Medical conditions,0.07377118621343448
+lsm2_xgb_raw384,Cerebrovascular Disease,binary,Medical conditions,0.04418152002735398
 xgb_official_495,Cerebrovascular Disease,binary,Medical conditions,0.03118746827655361
 xgb_official_495_demo,Cerebrovascular Disease,binary,Medical conditions,0.0459037517985138
 xgb_tuned_495,Cerebrovascular Disease,binary,Medical conditions,0.03347876395672589
@@ -122,6 +145,7 @@ xgb_tuned_495_demo,Cerebrovascular Disease,binary,Medical conditions,0.053210461
 xgb_tuned_no_arima_cc,Cerebrovascular Disease,binary,Medical conditions,0.027597097332257237
 xgb_v2_full,Cerebrovascular Disease,binary,Medical conditions,0.030581920928194117
 xgb_v2_full_demo,Cerebrovascular Disease,binary,Medical conditions,0.05207980318898586
+xgb_v2_full_no_n,Cerebrovascular Disease,binary,Medical conditions,0.02882145151519344
 xgb_v2_m1,Cerebrovascular Disease,binary,Medical conditions,0.026367900573981418
 xgb_v2_m12,Cerebrovascular Disease,binary,Medical conditions,0.03247546773704291
 xgb_v2_plus_all_off,Cerebrovascular Disease,binary,Medical conditions,0.025616446708269347
@@ -136,6 +160,9 @@ fusion_late_lsm2_xgb_v2,Congenital Heart,binary,Medical conditions,0.01868973307
 fusion_late_lsm2_xgb_v2_demo,Congenital Heart,binary,Medical conditions,0.11032770623227983
 linear_nodemo,Congenital Heart,binary,Medical conditions,0.019383323374391637
 lsm2_official_demo,Congenital Heart,binary,Medical conditions,0.10993688883257646
+lsm2_xgb_pca50,Congenital Heart,binary,Medical conditions,0.012817019329497192
+lsm2_xgb_pca50_demo,Congenital Heart,binary,Medical conditions,0.014732290539844262
+lsm2_xgb_raw384,Congenital Heart,binary,Medical conditions,0.009355884043167895
 xgb_official_495,Congenital Heart,binary,Medical conditions,0.019929800549485233
 xgb_official_495_demo,Congenital Heart,binary,Medical conditions,0.019869625966152493
 xgb_tuned_495,Congenital Heart,binary,Medical conditions,0.017712869169249634
@@ -143,6 +170,7 @@ xgb_tuned_495_demo,Congenital Heart,binary,Medical conditions,0.0269479126726532
 xgb_tuned_no_arima_cc,Congenital Heart,binary,Medical conditions,0.018378961392238602
 xgb_v2_full,Congenital Heart,binary,Medical conditions,0.018689733074078285
 xgb_v2_full_demo,Congenital Heart,binary,Medical conditions,0.017836339702316573
+xgb_v2_full_no_n,Congenital Heart,binary,Medical conditions,0.017539780756290035
 xgb_v2_m1,Congenital Heart,binary,Medical conditions,0.02097197924134686
 xgb_v2_m12,Congenital Heart,binary,Medical conditions,0.021385066294182575
 xgb_v2_plus_all_off,Congenital Heart,binary,Medical conditions,0.018673344292422955
@@ -157,6 +185,9 @@ fusion_late_lsm2_xgb_v2,Diabetes,binary,Medical conditions,0.16723981642542096
 fusion_late_lsm2_xgb_v2_demo,Diabetes,binary,Medical conditions,0.23085074517352133
 linear_nodemo,Diabetes,binary,Medical conditions,0.08864540625127093
 lsm2_official_demo,Diabetes,binary,Medical conditions,0.18122008829683534
+lsm2_xgb_pca50,Diabetes,binary,Medical conditions,0.12039775338171554
+lsm2_xgb_pca50_demo,Diabetes,binary,Medical conditions,0.17953470564638152
+lsm2_xgb_raw384,Diabetes,binary,Medical conditions,0.14295378155147298
 xgb_official_495,Diabetes,binary,Medical conditions,0.08225371512916912
 xgb_official_495_demo,Diabetes,binary,Medical conditions,0.10942118989507688
 xgb_tuned_495,Diabetes,binary,Medical conditions,0.11017110766257177
@@ -164,6 +195,7 @@ xgb_tuned_495_demo,Diabetes,binary,Medical conditions,0.1949250194390323
 xgb_tuned_no_arima_cc,Diabetes,binary,Medical conditions,0.13952813268087727
 xgb_v2_full,Diabetes,binary,Medical conditions,0.1783737189765372
 xgb_v2_full_demo,Diabetes,binary,Medical conditions,0.24915612638342433
+xgb_v2_full_no_n,Diabetes,binary,Medical conditions,0.19179561075054308
 xgb_v2_m1,Diabetes,binary,Medical conditions,0.1643597523225201
 xgb_v2_m12,Diabetes,binary,Medical conditions,0.152247664547708
 xgb_v2_plus_all_off,Diabetes,binary,Medical conditions,0.19609799578735232
@@ -178,6 +210,9 @@ fusion_late_lsm2_xgb_v2,GoSleepTime_categories,ordinal,Sleep and lifestyle,0.247
 fusion_late_lsm2_xgb_v2_demo,GoSleepTime_categories,ordinal,Sleep and lifestyle,0.25091216203723743
 linear_nodemo,GoSleepTime_categories,ordinal,Sleep and lifestyle,0.12477447121034368
 lsm2_official_demo,GoSleepTime_categories,ordinal,Sleep and lifestyle,0.23374209754660802
+lsm2_xgb_pca50,GoSleepTime_categories,ordinal,Sleep and lifestyle,0.2362099914749466
+lsm2_xgb_pca50_demo,GoSleepTime_categories,ordinal,Sleep and lifestyle,0.24513743384265718
+lsm2_xgb_raw384,GoSleepTime_categories,ordinal,Sleep and lifestyle,0.22968683364127185
 xgb_official_495,GoSleepTime_categories,ordinal,Sleep and lifestyle,0.21941237234782895
 xgb_official_495_demo,GoSleepTime_categories,ordinal,Sleep and lifestyle,0.239202345924163
 xgb_tuned_495,GoSleepTime_categories,ordinal,Sleep and lifestyle,0.22469336617430669
@@ -185,6 +220,7 @@ xgb_tuned_495_demo,GoSleepTime_categories,ordinal,Sleep and lifestyle,0.21185275
 xgb_tuned_no_arima_cc,GoSleepTime_categories,ordinal,Sleep and lifestyle,0.1856048723192265
 xgb_v2_full,GoSleepTime_categories,ordinal,Sleep and lifestyle,0.250527505168436
 xgb_v2_full_demo,GoSleepTime_categories,ordinal,Sleep and lifestyle,0.25091216203723743
+xgb_v2_full_no_n,GoSleepTime_categories,ordinal,Sleep and lifestyle,0.252438847288058
 xgb_v2_m1,GoSleepTime_categories,ordinal,Sleep and lifestyle,0.2474539500321673
 xgb_v2_m12,GoSleepTime_categories,ordinal,Sleep and lifestyle,0.2182624536820913
 xgb_v2_plus_all_off,GoSleepTime_categories,ordinal,Sleep and lifestyle,0.23244463151452688
@@ -199,6 +235,9 @@ fusion_late_lsm2_xgb_v2,Hdl,regression,Body metrics and biomarkers,0.16601005169
 fusion_late_lsm2_xgb_v2_demo,Hdl,regression,Body metrics and biomarkers,0.1867060171282764
 linear_nodemo,Hdl,regression,Body metrics and biomarkers,0.0634626379497123
 lsm2_official_demo,Hdl,regression,Body metrics and biomarkers,0.15813285886672013
+lsm2_xgb_pca50,Hdl,regression,Body metrics and biomarkers,0.1046910986991818
+lsm2_xgb_pca50_demo,Hdl,regression,Body metrics and biomarkers,0.1581159853877896
+lsm2_xgb_raw384,Hdl,regression,Body metrics and biomarkers,0.12533022395083626
 xgb_official_495,Hdl,regression,Body metrics and biomarkers,0.05377310762733556
 xgb_official_495_demo,Hdl,regression,Body metrics and biomarkers,0.13433466251284154
 xgb_tuned_495,Hdl,regression,Body metrics and biomarkers,0.11112107822953987
@@ -206,6 +245,7 @@ xgb_tuned_495_demo,Hdl,regression,Body metrics and biomarkers,0.1548705419656817
 xgb_tuned_no_arima_cc,Hdl,regression,Body metrics and biomarkers,0.1414825382336884
 xgb_v2_full,Hdl,regression,Body metrics and biomarkers,0.17155716094364515
 xgb_v2_full_demo,Hdl,regression,Body metrics and biomarkers,0.17576830486682815
+xgb_v2_full_no_n,Hdl,regression,Body metrics and biomarkers,0.17233191608043041
 xgb_v2_m1,Hdl,regression,Body metrics and biomarkers,0.17160497068350666
 xgb_v2_m12,Hdl,regression,Body metrics and biomarkers,0.1575824387839715
 xgb_v2_plus_all_off,Hdl,regression,Body metrics and biomarkers,0.1809199132092646
@@ -220,6 +260,9 @@ fusion_late_lsm2_xgb_v2,Heart Failure or CHF,binary,Medical conditions,0.1458265
 fusion_late_lsm2_xgb_v2_demo,Heart Failure or CHF,binary,Medical conditions,0.14244722263675547
 linear_nodemo,Heart Failure or CHF,binary,Medical conditions,0.01830237327898565
 lsm2_official_demo,Heart Failure or CHF,binary,Medical conditions,0.06736906273661025
+lsm2_xgb_pca50,Heart Failure or CHF,binary,Medical conditions,0.06297833367623651
+lsm2_xgb_pca50_demo,Heart Failure or CHF,binary,Medical conditions,0.06518966545082117
+lsm2_xgb_raw384,Heart Failure or CHF,binary,Medical conditions,0.14377348187563121
 xgb_official_495,Heart Failure or CHF,binary,Medical conditions,0.017670297638067933
 xgb_official_495_demo,Heart Failure or CHF,binary,Medical conditions,0.031806881131970166
 xgb_tuned_495,Heart Failure or CHF,binary,Medical conditions,0.027469744883275027
@@ -227,6 +270,7 @@ xgb_tuned_495_demo,Heart Failure or CHF,binary,Medical conditions,0.036508584381
 xgb_tuned_no_arima_cc,Heart Failure or CHF,binary,Medical conditions,0.02930135686344626
 xgb_v2_full,Heart Failure or CHF,binary,Medical conditions,0.1379137648650024
 xgb_v2_full_demo,Heart Failure or CHF,binary,Medical conditions,0.14244722263675547
+xgb_v2_full_no_n,Heart Failure or CHF,binary,Medical conditions,0.137491501572099
 xgb_v2_m1,Heart Failure or CHF,binary,Medical conditions,0.01741833274928073
 xgb_v2_m12,Heart Failure or CHF,binary,Medical conditions,0.136117691989447
 xgb_v2_plus_all_off,Heart Failure or CHF,binary,Medical conditions,0.13763249528701982
@@ -241,6 +285,9 @@ fusion_late_lsm2_xgb_v2,Hypertension,binary,Medical conditions,0.510177905032762
 fusion_late_lsm2_xgb_v2_demo,Hypertension,binary,Medical conditions,0.5963369327732736
 linear_nodemo,Hypertension,binary,Medical conditions,0.40967298806953134
 lsm2_official_demo,Hypertension,binary,Medical conditions,0.5842190986965768
+lsm2_xgb_pca50,Hypertension,binary,Medical conditions,0.4344208798746201
+lsm2_xgb_pca50_demo,Hypertension,binary,Medical conditions,0.5538469975042445
+lsm2_xgb_raw384,Hypertension,binary,Medical conditions,0.43320381888774206
 xgb_official_495,Hypertension,binary,Medical conditions,0.46738141953861767
 xgb_official_495_demo,Hypertension,binary,Medical conditions,0.5621291401325759
 xgb_tuned_495,Hypertension,binary,Medical conditions,0.5043003862284439
@@ -248,6 +295,7 @@ xgb_tuned_495_demo,Hypertension,binary,Medical conditions,0.5573250038669945
 xgb_tuned_no_arima_cc,Hypertension,binary,Medical conditions,0.5160193294864399
 xgb_v2_full,Hypertension,binary,Medical conditions,0.513689718830712
 xgb_v2_full_demo,Hypertension,binary,Medical conditions,0.5710973077724201
+xgb_v2_full_no_n,Hypertension,binary,Medical conditions,0.5109798150370303
 xgb_v2_m1,Hypertension,binary,Medical conditions,0.4994528251605873
 xgb_v2_m12,Hypertension,binary,Medical conditions,0.5101175582226541
 xgb_v2_plus_all_off,Hypertension,binary,Medical conditions,0.5085253390644017
@@ -262,6 +310,9 @@ fusion_late_lsm2_xgb_v2,Ldl,regression,Body metrics and biomarkers,0.00581564813
 fusion_late_lsm2_xgb_v2_demo,Ldl,regression,Body metrics and biomarkers,0.08736494863466904
 linear_nodemo,Ldl,regression,Body metrics and biomarkers,-0.04796012423321705
 lsm2_official_demo,Ldl,regression,Body metrics and biomarkers,-0.004112588034048459
+lsm2_xgb_pca50,Ldl,regression,Body metrics and biomarkers,0.0005812757041551153
+lsm2_xgb_pca50_demo,Ldl,regression,Body metrics and biomarkers,0.19066286962250312
+lsm2_xgb_raw384,Ldl,regression,Body metrics and biomarkers,-0.02607523647869181
 xgb_official_495,Ldl,regression,Body metrics and biomarkers,0.05196588847195416
 xgb_official_495_demo,Ldl,regression,Body metrics and biomarkers,0.07651232843773548
 xgb_tuned_495,Ldl,regression,Body metrics and biomarkers,0.041009023650346976
@@ -269,6 +320,7 @@ xgb_tuned_495_demo,Ldl,regression,Body metrics and biomarkers,0.0878551167185812
 xgb_tuned_no_arima_cc,Ldl,regression,Body metrics and biomarkers,0.02728866892802284
 xgb_v2_full,Ldl,regression,Body metrics and biomarkers,0.005815636154668957
 xgb_v2_full_demo,Ldl,regression,Body metrics and biomarkers,0.09397627618003845
+xgb_v2_full_no_n,Ldl,regression,Body metrics and biomarkers,0.03543963759074076
 xgb_v2_m1,Ldl,regression,Body metrics and biomarkers,0.03161079057309735
 xgb_v2_m12,Ldl,regression,Body metrics and biomarkers,0.013723025933559674
 xgb_v2_plus_all_off,Ldl,regression,Body metrics and biomarkers,0.05454087010759756
@@ -283,6 +335,9 @@ fusion_late_lsm2_xgb_v2,PH,binary,Medical conditions,0.20418647486464248
 fusion_late_lsm2_xgb_v2_demo,PH,binary,Medical conditions,0.1436619697401058
 linear_nodemo,PH,binary,Medical conditions,0.02413838549958025
 lsm2_official_demo,PH,binary,Medical conditions,0.033089903733656834
+lsm2_xgb_pca50,PH,binary,Medical conditions,0.023927365350912888
+lsm2_xgb_pca50_demo,PH,binary,Medical conditions,0.02956300607720974
+lsm2_xgb_raw384,PH,binary,Medical conditions,0.035290177817602575
 xgb_official_495,PH,binary,Medical conditions,0.06417766819274029
 xgb_official_495_demo,PH,binary,Medical conditions,0.03876126233810662
 xgb_tuned_495,PH,binary,Medical conditions,0.08473318281091613
@@ -290,6 +345,7 @@ xgb_tuned_495_demo,PH,binary,Medical conditions,0.06710177442349563
 xgb_tuned_no_arima_cc,PH,binary,Medical conditions,0.2231786029456435
 xgb_v2_full,PH,binary,Medical conditions,0.126854701595696
 xgb_v2_full_demo,PH,binary,Medical conditions,0.14671432302889442
+xgb_v2_full_no_n,PH,binary,Medical conditions,0.0755157069947564
 xgb_v2_m1,PH,binary,Medical conditions,0.08744590697496568
 xgb_v2_m12,PH,binary,Medical conditions,0.20064947621784124
 xgb_v2_plus_all_off,PH,binary,Medical conditions,0.06495777588673768
@@ -304,6 +360,9 @@ fusion_late_lsm2_xgb_v2,Peripheral/Systemic Vascular Disease,binary,Medical cond
 fusion_late_lsm2_xgb_v2_demo,Peripheral/Systemic Vascular Disease,binary,Medical conditions,0.017289350185304198
 linear_nodemo,Peripheral/Systemic Vascular Disease,binary,Medical conditions,0.034553272819435654
 lsm2_official_demo,Peripheral/Systemic Vascular Disease,binary,Medical conditions,0.010999899687705761
+lsm2_xgb_pca50,Peripheral/Systemic Vascular Disease,binary,Medical conditions,0.007733497076680251
+lsm2_xgb_pca50_demo,Peripheral/Systemic Vascular Disease,binary,Medical conditions,0.017339166439392484
+lsm2_xgb_raw384,Peripheral/Systemic Vascular Disease,binary,Medical conditions,0.014089697678042135
 xgb_official_495,Peripheral/Systemic Vascular Disease,binary,Medical conditions,0.0064166460400314485
 xgb_official_495_demo,Peripheral/Systemic Vascular Disease,binary,Medical conditions,0.008328364707777869
 xgb_tuned_495,Peripheral/Systemic Vascular Disease,binary,Medical conditions,0.011560931187659884
@@ -311,6 +370,7 @@ xgb_tuned_495_demo,Peripheral/Systemic Vascular Disease,binary,Medical condition
 xgb_tuned_no_arima_cc,Peripheral/Systemic Vascular Disease,binary,Medical conditions,0.008725488587656205
 xgb_v2_full,Peripheral/Systemic Vascular Disease,binary,Medical conditions,0.006294322339227443
 xgb_v2_full_demo,Peripheral/Systemic Vascular Disease,binary,Medical conditions,0.017289350185304198
+xgb_v2_full_no_n,Peripheral/Systemic Vascular Disease,binary,Medical conditions,0.007088310426041189
 xgb_v2_m1,Peripheral/Systemic Vascular Disease,binary,Medical conditions,0.007613852111278074
 xgb_v2_m12,Peripheral/Systemic Vascular Disease,binary,Medical conditions,0.007044836442521185
 xgb_v2_plus_all_off,Peripheral/Systemic Vascular Disease,binary,Medical conditions,0.00706574596486742
@@ -325,6 +385,9 @@ fusion_late_lsm2_xgb_v2,SystolicBloodPressure,regression,Body metrics and biomar
 fusion_late_lsm2_xgb_v2_demo,SystolicBloodPressure,regression,Body metrics and biomarkers,0.28639459580390336
 linear_nodemo,SystolicBloodPressure,regression,Body metrics and biomarkers,0.12737242773617719
 lsm2_official_demo,SystolicBloodPressure,regression,Body metrics and biomarkers,0.272410620077541
+lsm2_xgb_pca50,SystolicBloodPressure,regression,Body metrics and biomarkers,0.27753715789255784
+lsm2_xgb_pca50_demo,SystolicBloodPressure,regression,Body metrics and biomarkers,0.27095449885942946
+lsm2_xgb_raw384,SystolicBloodPressure,regression,Body metrics and biomarkers,0.23343364206395534
 xgb_official_495,SystolicBloodPressure,regression,Body metrics and biomarkers,0.12173214238793961
 xgb_official_495_demo,SystolicBloodPressure,regression,Body metrics and biomarkers,0.15201927406629334
 xgb_tuned_495,SystolicBloodPressure,regression,Body metrics and biomarkers,0.20456263333789115
@@ -332,6 +395,7 @@ xgb_tuned_495_demo,SystolicBloodPressure,regression,Body metrics and biomarkers,
 xgb_tuned_no_arima_cc,SystolicBloodPressure,regression,Body metrics and biomarkers,0.1772709081560231
 xgb_v2_full,SystolicBloodPressure,regression,Body metrics and biomarkers,0.2720823405142798
 xgb_v2_full_demo,SystolicBloodPressure,regression,Body metrics and biomarkers,0.26049996643083184
+xgb_v2_full_no_n,SystolicBloodPressure,regression,Body metrics and biomarkers,0.2582883864614465
 xgb_v2_m1,SystolicBloodPressure,regression,Body metrics and biomarkers,0.2589557491171659
 xgb_v2_m12,SystolicBloodPressure,regression,Body metrics and biomarkers,0.2665954346282958
 xgb_v2_plus_all_off,SystolicBloodPressure,regression,Body metrics and biomarkers,0.255924661978
@@ -346,6 +410,9 @@ fusion_late_lsm2_xgb_v2,TotalCholesterol,regression,Body metrics and biomarkers,
 fusion_late_lsm2_xgb_v2_demo,TotalCholesterol,regression,Body metrics and biomarkers,0.19142630248237724
 linear_nodemo,TotalCholesterol,regression,Body metrics and biomarkers,-0.00042679065362971613
 lsm2_official_demo,TotalCholesterol,regression,Body metrics and biomarkers,0.16748766396776338
+lsm2_xgb_pca50,TotalCholesterol,regression,Body metrics and biomarkers,0.09115441255005263
+lsm2_xgb_pca50_demo,TotalCholesterol,regression,Body metrics and biomarkers,0.13947993187745067
+lsm2_xgb_raw384,TotalCholesterol,regression,Body metrics and biomarkers,0.10509521949304423
 xgb_official_495,TotalCholesterol,regression,Body metrics and biomarkers,0.09697977459348728
 xgb_official_495_demo,TotalCholesterol,regression,Body metrics and biomarkers,0.11532930838699751
 xgb_tuned_495,TotalCholesterol,regression,Body metrics and biomarkers,0.08745489332290746
@@ -353,6 +420,7 @@ xgb_tuned_495_demo,TotalCholesterol,regression,Body metrics and biomarkers,0.161
 xgb_tuned_no_arima_cc,TotalCholesterol,regression,Body metrics and biomarkers,0.0805886917166555
 xgb_v2_full,TotalCholesterol,regression,Body metrics and biomarkers,0.16575224863085347
 xgb_v2_full_demo,TotalCholesterol,regression,Body metrics and biomarkers,0.1749463725851006
+xgb_v2_full_no_n,TotalCholesterol,regression,Body metrics and biomarkers,0.17128723363289833
 xgb_v2_m1,TotalCholesterol,regression,Body metrics and biomarkers,0.16157536160001928
 xgb_v2_m12,TotalCholesterol,regression,Body metrics and biomarkers,0.15375814453732994
 xgb_v2_plus_all_off,TotalCholesterol,regression,Body metrics and biomarkers,0.15306960087068977
@@ -367,6 +435,9 @@ fusion_late_lsm2_xgb_v2,WakeUpTime_categories,ordinal,Sleep and lifestyle,0.2611
 fusion_late_lsm2_xgb_v2_demo,WakeUpTime_categories,ordinal,Sleep and lifestyle,0.27118886197768677
 linear_nodemo,WakeUpTime_categories,ordinal,Sleep and lifestyle,0.12470479468795448
 lsm2_official_demo,WakeUpTime_categories,ordinal,Sleep and lifestyle,0.23687057242407505
+lsm2_xgb_pca50,WakeUpTime_categories,ordinal,Sleep and lifestyle,0.2245247887406825
+lsm2_xgb_pca50_demo,WakeUpTime_categories,ordinal,Sleep and lifestyle,0.2272864890024342
+lsm2_xgb_raw384,WakeUpTime_categories,ordinal,Sleep and lifestyle,0.217961307267043
 xgb_official_495,WakeUpTime_categories,ordinal,Sleep and lifestyle,0.1891598705253772
 xgb_official_495_demo,WakeUpTime_categories,ordinal,Sleep and lifestyle,0.1870950767847357
 xgb_tuned_495,WakeUpTime_categories,ordinal,Sleep and lifestyle,0.2467928418596418
@@ -374,6 +445,7 @@ xgb_tuned_495_demo,WakeUpTime_categories,ordinal,Sleep and lifestyle,0.244166712
 xgb_tuned_no_arima_cc,WakeUpTime_categories,ordinal,Sleep and lifestyle,0.2584330980825351
 xgb_v2_full,WakeUpTime_categories,ordinal,Sleep and lifestyle,0.26119691338015527
 xgb_v2_full_demo,WakeUpTime_categories,ordinal,Sleep and lifestyle,0.27118886197768677
+xgb_v2_full_no_n,WakeUpTime_categories,ordinal,Sleep and lifestyle,0.27162987329172117
 xgb_v2_m1,WakeUpTime_categories,ordinal,Sleep and lifestyle,0.22646310007838277
 xgb_v2_m12,WakeUpTime_categories,ordinal,Sleep and lifestyle,0.2630049489533304
 xgb_v2_plus_all_off,WakeUpTime_categories,ordinal,Sleep and lifestyle,0.25754074242635394
@@ -388,6 +460,9 @@ fusion_late_lsm2_xgb_v2,WeightKilograms,regression,Body metrics and biomarkers,0
 fusion_late_lsm2_xgb_v2_demo,WeightKilograms,regression,Body metrics and biomarkers,0.8323212426168223
 linear_nodemo,WeightKilograms,regression,Body metrics and biomarkers,0.33931362383869557
 lsm2_official_demo,WeightKilograms,regression,Body metrics and biomarkers,0.7652469123480058
+lsm2_xgb_pca50,WeightKilograms,regression,Body metrics and biomarkers,0.8040081394008718
+lsm2_xgb_pca50_demo,WeightKilograms,regression,Body metrics and biomarkers,0.8040081394008718
+lsm2_xgb_raw384,WeightKilograms,regression,Body metrics and biomarkers,0.8033306357464223
 xgb_official_495,WeightKilograms,regression,Body metrics and biomarkers,0.6658949396942986
 xgb_official_495_demo,WeightKilograms,regression,Body metrics and biomarkers,0.6658949396942986
 xgb_tuned_495,WeightKilograms,regression,Body metrics and biomarkers,0.6604062838893099
@@ -395,6 +470,7 @@ xgb_tuned_495_demo,WeightKilograms,regression,Body metrics and biomarkers,0.6604
 xgb_tuned_no_arima_cc,WeightKilograms,regression,Body metrics and biomarkers,0.6582622389359811
 xgb_v2_full,WeightKilograms,regression,Body metrics and biomarkers,0.809637391182695
 xgb_v2_full_demo,WeightKilograms,regression,Body metrics and biomarkers,0.809637391182695
+xgb_v2_full_no_n,WeightKilograms,regression,Body metrics and biomarkers,0.8064463662362008
 xgb_v2_m1,WeightKilograms,regression,Body metrics and biomarkers,0.8027143302227415
 xgb_v2_m12,WeightKilograms,regression,Body metrics and biomarkers,0.8010076621456825
 xgb_v2_plus_all_off,WeightKilograms,regression,Body metrics and biomarkers,0.8073417734858728
@@ -409,6 +485,9 @@ fusion_late_lsm2_xgb_v2,age,regression,Demographics,0.6451641476566382
 fusion_late_lsm2_xgb_v2_demo,age,regression,Demographics,0.6451641476566382
 linear_nodemo,age,regression,Demographics,0.28420845743025336
 lsm2_official_demo,age,regression,Demographics,0.5414801589127678
+lsm2_xgb_pca50,age,regression,Demographics,0.5686024874705882
+lsm2_xgb_pca50_demo,age,regression,Demographics,0.5686024874705882
+lsm2_xgb_raw384,age,regression,Demographics,0.5564958068540223
 xgb_official_495,age,regression,Demographics,0.5894830880099915
 xgb_official_495_demo,age,regression,Demographics,0.5894830880099915
 xgb_tuned_495,age,regression,Demographics,0.5978924523766609
@@ -416,6 +495,7 @@ xgb_tuned_495_demo,age,regression,Demographics,0.5978924523766609
 xgb_tuned_no_arima_cc,age,regression,Demographics,0.5894704489612483
 xgb_v2_full,age,regression,Demographics,0.6276220578022835
 xgb_v2_full_demo,age,regression,Demographics,0.6276220578022835
+xgb_v2_full_no_n,age,regression,Demographics,0.6379274644876107
 xgb_v2_m1,age,regression,Demographics,0.617057796430204
 xgb_v2_m12,age,regression,Demographics,0.6206017339570562
 xgb_v2_plus_all_off,age,regression,Demographics,0.6224847443754824
@@ -430,6 +510,9 @@ fusion_late_lsm2_xgb_v2,blood_pressure_categories,ordinal,Body metrics and bioma
 fusion_late_lsm2_xgb_v2_demo,blood_pressure_categories,ordinal,Body metrics and biomarkers,0.1835660434309887
 linear_nodemo,blood_pressure_categories,ordinal,Body metrics and biomarkers,0.0685263357813285
 lsm2_official_demo,blood_pressure_categories,ordinal,Body metrics and biomarkers,0.17764114645531115
+lsm2_xgb_pca50,blood_pressure_categories,ordinal,Body metrics and biomarkers,0.16842793136095635
+lsm2_xgb_pca50_demo,blood_pressure_categories,ordinal,Body metrics and biomarkers,0.19415317019714262
+lsm2_xgb_raw384,blood_pressure_categories,ordinal,Body metrics and biomarkers,0.15377140361381003
 xgb_official_495,blood_pressure_categories,ordinal,Body metrics and biomarkers,0.17872044496074257
 xgb_official_495_demo,blood_pressure_categories,ordinal,Body metrics and biomarkers,0.1382298530327466
 xgb_tuned_495,blood_pressure_categories,ordinal,Body metrics and biomarkers,0.11773879597885617
@@ -437,6 +520,7 @@ xgb_tuned_495_demo,blood_pressure_categories,ordinal,Body metrics and biomarkers
 xgb_tuned_no_arima_cc,blood_pressure_categories,ordinal,Body metrics and biomarkers,0.13961548948667646
 xgb_v2_full,blood_pressure_categories,ordinal,Body metrics and biomarkers,0.1414153582938693
 xgb_v2_full_demo,blood_pressure_categories,ordinal,Body metrics and biomarkers,0.1835660434309887
+xgb_v2_full_no_n,blood_pressure_categories,ordinal,Body metrics and biomarkers,0.17908939573155902
 xgb_v2_m1,blood_pressure_categories,ordinal,Body metrics and biomarkers,0.14822992407107416
 xgb_v2_m12,blood_pressure_categories,ordinal,Body metrics and biomarkers,0.1912200247926077
 xgb_v2_plus_all_off,blood_pressure_categories,ordinal,Body metrics and biomarkers,0.16572422548572818
@@ -451,6 +535,9 @@ fusion_late_lsm2_xgb_v2,cardiovascular_disease,binary,Medical conditions,0.31801
 fusion_late_lsm2_xgb_v2_demo,cardiovascular_disease,binary,Medical conditions,0.37002125311428147
 linear_nodemo,cardiovascular_disease,binary,Medical conditions,0.20071296748121137
 lsm2_official_demo,cardiovascular_disease,binary,Medical conditions,0.34744049684038625
+lsm2_xgb_pca50,cardiovascular_disease,binary,Medical conditions,0.26139681980438034
+lsm2_xgb_pca50_demo,cardiovascular_disease,binary,Medical conditions,0.3513927507298217
+lsm2_xgb_raw384,cardiovascular_disease,binary,Medical conditions,0.30305351825601834
 xgb_official_495,cardiovascular_disease,binary,Medical conditions,0.2979594480981884
 xgb_official_495_demo,cardiovascular_disease,binary,Medical conditions,0.34312041477896993
 xgb_tuned_495,cardiovascular_disease,binary,Medical conditions,0.29528488293422206
@@ -458,6 +545,7 @@ xgb_tuned_495_demo,cardiovascular_disease,binary,Medical conditions,0.3527180045
 xgb_tuned_no_arima_cc,cardiovascular_disease,binary,Medical conditions,0.31383549017819223
 xgb_v2_full,cardiovascular_disease,binary,Medical conditions,0.30744789491035673
 xgb_v2_full_demo,cardiovascular_disease,binary,Medical conditions,0.35137416731106164
+xgb_v2_full_no_n,cardiovascular_disease,binary,Medical conditions,0.3081170199443021
 xgb_v2_m1,cardiovascular_disease,binary,Medical conditions,0.3225101678892336
 xgb_v2_m12,cardiovascular_disease,binary,Medical conditions,0.30593287773402444
 xgb_v2_plus_all_off,cardiovascular_disease,binary,Medical conditions,0.3105483560204294
@@ -472,6 +560,9 @@ fusion_late_lsm2_xgb_v2,feel_worthwhile1,ordinal,Mental well-being,0.13708142227
 fusion_late_lsm2_xgb_v2_demo,feel_worthwhile1,ordinal,Mental well-being,0.12690004067966443
 linear_nodemo,feel_worthwhile1,ordinal,Mental well-being,0.091840292105133
 lsm2_official_demo,feel_worthwhile1,ordinal,Mental well-being,0.13037087097440847
+lsm2_xgb_pca50,feel_worthwhile1,ordinal,Mental well-being,0.11803450259887371
+lsm2_xgb_pca50_demo,feel_worthwhile1,ordinal,Mental well-being,0.17193763295006415
+lsm2_xgb_raw384,feel_worthwhile1,ordinal,Mental well-being,0.1801783925763809
 xgb_official_495,feel_worthwhile1,ordinal,Mental well-being,0.06432644550481026
 xgb_official_495_demo,feel_worthwhile1,ordinal,Mental well-being,0.1051308736349883
 xgb_tuned_495,feel_worthwhile1,ordinal,Mental well-being,0.12744409324083916
@@ -479,6 +570,7 @@ xgb_tuned_495_demo,feel_worthwhile1,ordinal,Mental well-being,0.1128190782383520
 xgb_tuned_no_arima_cc,feel_worthwhile1,ordinal,Mental well-being,0.11060507373992978
 xgb_v2_full,feel_worthwhile1,ordinal,Mental well-being,0.10898379394317648
 xgb_v2_full_demo,feel_worthwhile1,ordinal,Mental well-being,0.12059278418954333
+xgb_v2_full_no_n,feel_worthwhile1,ordinal,Mental well-being,0.11279879212650279
 xgb_v2_m1,feel_worthwhile1,ordinal,Mental well-being,0.12753192391817525
 xgb_v2_m12,feel_worthwhile1,ordinal,Mental well-being,0.13781784771689176
 xgb_v2_plus_all_off,feel_worthwhile1,ordinal,Mental well-being,0.12188845545583515
@@ -493,6 +585,9 @@ fusion_late_lsm2_xgb_v2,feel_worthwhile2,ordinal,Mental well-being,0.15977008869
 fusion_late_lsm2_xgb_v2_demo,feel_worthwhile2,ordinal,Mental well-being,0.19064531378843597
 linear_nodemo,feel_worthwhile2,ordinal,Mental well-being,0.04832159654466439
 lsm2_official_demo,feel_worthwhile2,ordinal,Mental well-being,0.1447119613983745
+lsm2_xgb_pca50,feel_worthwhile2,ordinal,Mental well-being,0.14023458870880545
+lsm2_xgb_pca50_demo,feel_worthwhile2,ordinal,Mental well-being,0.14781821341510581
+lsm2_xgb_raw384,feel_worthwhile2,ordinal,Mental well-being,0.1416269765462631
 xgb_official_495,feel_worthwhile2,ordinal,Mental well-being,0.04982965209840429
 xgb_official_495_demo,feel_worthwhile2,ordinal,Mental well-being,0.04311354121785427
 xgb_tuned_495,feel_worthwhile2,ordinal,Mental well-being,0.11696314719736978
@@ -500,6 +595,7 @@ xgb_tuned_495_demo,feel_worthwhile2,ordinal,Mental well-being,0.1346832844127656
 xgb_tuned_no_arima_cc,feel_worthwhile2,ordinal,Mental well-being,0.15285480555526698
 xgb_v2_full,feel_worthwhile2,ordinal,Mental well-being,0.14716310021153012
 xgb_v2_full_demo,feel_worthwhile2,ordinal,Mental well-being,0.17083302570868986
+xgb_v2_full_no_n,feel_worthwhile2,ordinal,Mental well-being,0.13731364524396183
 xgb_v2_m1,feel_worthwhile2,ordinal,Mental well-being,0.1221330345830266
 xgb_v2_m12,feel_worthwhile2,ordinal,Mental well-being,0.13426078496717464
 xgb_v2_plus_all_off,feel_worthwhile2,ordinal,Mental well-being,0.1599500288664102
@@ -514,6 +610,9 @@ fusion_late_lsm2_xgb_v2,feel_worthwhile3,ordinal,Mental well-being,0.18019547705
 fusion_late_lsm2_xgb_v2_demo,feel_worthwhile3,ordinal,Mental well-being,0.17029221054953336
 linear_nodemo,feel_worthwhile3,ordinal,Mental well-being,0.02356622441986156
 lsm2_official_demo,feel_worthwhile3,ordinal,Mental well-being,0.10945139496685508
+lsm2_xgb_pca50,feel_worthwhile3,ordinal,Mental well-being,0.09941651656372341
+lsm2_xgb_pca50_demo,feel_worthwhile3,ordinal,Mental well-being,0.10119974667369591
+lsm2_xgb_raw384,feel_worthwhile3,ordinal,Mental well-being,0.10175702741287773
 xgb_official_495,feel_worthwhile3,ordinal,Mental well-being,0.0877391044533401
 xgb_official_495_demo,feel_worthwhile3,ordinal,Mental well-being,0.12335224879723272
 xgb_tuned_495,feel_worthwhile3,ordinal,Mental well-being,0.11946616832060286
@@ -521,6 +620,7 @@ xgb_tuned_495_demo,feel_worthwhile3,ordinal,Mental well-being,0.1276642244464314
 xgb_tuned_no_arima_cc,feel_worthwhile3,ordinal,Mental well-being,0.10127289778146542
 xgb_v2_full,feel_worthwhile3,ordinal,Mental well-being,0.18019547705137295
 xgb_v2_full_demo,feel_worthwhile3,ordinal,Mental well-being,0.17044058826501762
+xgb_v2_full_no_n,feel_worthwhile3,ordinal,Mental well-being,0.14588747734073748
 xgb_v2_m1,feel_worthwhile3,ordinal,Mental well-being,0.14995482024821738
 xgb_v2_m12,feel_worthwhile3,ordinal,Mental well-being,0.1676750494648499
 xgb_v2_plus_all_off,feel_worthwhile3,ordinal,Mental well-being,0.14915764043726765
@@ -535,6 +635,9 @@ fusion_late_lsm2_xgb_v2,feel_worthwhile4,ordinal,Mental well-being,0.14771305635
 fusion_late_lsm2_xgb_v2_demo,feel_worthwhile4,ordinal,Mental well-being,0.1345110205114054
 linear_nodemo,feel_worthwhile4,ordinal,Mental well-being,0.002673130093982956
 lsm2_official_demo,feel_worthwhile4,ordinal,Mental well-being,0.1322691680691096
+lsm2_xgb_pca50,feel_worthwhile4,ordinal,Mental well-being,0.10005047539441381
+lsm2_xgb_pca50_demo,feel_worthwhile4,ordinal,Mental well-being,0.11874369242797844
+lsm2_xgb_raw384,feel_worthwhile4,ordinal,Mental well-being,0.1528253415052243
 xgb_official_495,feel_worthwhile4,ordinal,Mental well-being,0.03631614429408547
 xgb_official_495_demo,feel_worthwhile4,ordinal,Mental well-being,0.06757334274567639
 xgb_tuned_495,feel_worthwhile4,ordinal,Mental well-being,0.12832140903309397
@@ -542,6 +645,7 @@ xgb_tuned_495_demo,feel_worthwhile4,ordinal,Mental well-being,0.1199426746650408
 xgb_tuned_no_arima_cc,feel_worthwhile4,ordinal,Mental well-being,0.1296209210311693
 xgb_v2_full,feel_worthwhile4,ordinal,Mental well-being,0.1391690985707672
 xgb_v2_full_demo,feel_worthwhile4,ordinal,Mental well-being,0.1345110205114054
+xgb_v2_full_no_n,feel_worthwhile4,ordinal,Mental well-being,0.146781387207362
 xgb_v2_m1,feel_worthwhile4,ordinal,Mental well-being,0.13574735570978724
 xgb_v2_m12,feel_worthwhile4,ordinal,Mental well-being,0.0887415677018899
 xgb_v2_plus_all_off,feel_worthwhile4,ordinal,Mental well-being,0.1418403540893699
@@ -556,6 +660,9 @@ fusion_late_lsm2_xgb_v2,framingham_risk,regression,Medical conditions,0.38240473
 fusion_late_lsm2_xgb_v2_demo,framingham_risk,regression,Medical conditions,0.38240473539865283
 linear_nodemo,framingham_risk,regression,Medical conditions,0.1805243164455188
 lsm2_official_demo,framingham_risk,regression,Medical conditions,0.3179402394931301
+lsm2_xgb_pca50,framingham_risk,regression,Medical conditions,0.3412778012145924
+lsm2_xgb_pca50_demo,framingham_risk,regression,Medical conditions,0.3412778012145924
+lsm2_xgb_raw384,framingham_risk,regression,Medical conditions,0.35198051282619347
 xgb_official_495,framingham_risk,regression,Medical conditions,0.3308983517363485
 xgb_official_495_demo,framingham_risk,regression,Medical conditions,0.3308983517363485
 xgb_tuned_495,framingham_risk,regression,Medical conditions,0.3015710912044238
@@ -563,6 +670,7 @@ xgb_tuned_495_demo,framingham_risk,regression,Medical conditions,0.3015710912044
 xgb_tuned_no_arima_cc,framingham_risk,regression,Medical conditions,0.30278331179147766
 xgb_v2_full,framingham_risk,regression,Medical conditions,0.35633830972620517
 xgb_v2_full_demo,framingham_risk,regression,Medical conditions,0.35633830972620517
+xgb_v2_full_no_n,framingham_risk,regression,Medical conditions,0.3615784302649224
 xgb_v2_m1,framingham_risk,regression,Medical conditions,0.3253194733891517
 xgb_v2_m12,framingham_risk,regression,Medical conditions,0.33391072436804814
 xgb_v2_plus_all_off,framingham_risk,regression,Medical conditions,0.3525589851146089
@@ -577,6 +685,9 @@ fusion_late_lsm2_xgb_v2,satisfiedwith_life,ordinal,Mental well-being,0.168071296
 fusion_late_lsm2_xgb_v2_demo,satisfiedwith_life,ordinal,Mental well-being,0.21677071758857824
 linear_nodemo,satisfiedwith_life,ordinal,Mental well-being,0.11685790428351905
 lsm2_official_demo,satisfiedwith_life,ordinal,Mental well-being,0.1988665000297889
+lsm2_xgb_pca50,satisfiedwith_life,ordinal,Mental well-being,0.11926349262948055
+lsm2_xgb_pca50_demo,satisfiedwith_life,ordinal,Mental well-being,0.16069824650211273
+lsm2_xgb_raw384,satisfiedwith_life,ordinal,Mental well-being,0.19552644140925823
 xgb_official_495,satisfiedwith_life,ordinal,Mental well-being,0.12068834991390642
 xgb_official_495_demo,satisfiedwith_life,ordinal,Mental well-being,0.09929637721360851
 xgb_tuned_495,satisfiedwith_life,ordinal,Mental well-being,0.16304295061004248
@@ -584,6 +695,7 @@ xgb_tuned_495_demo,satisfiedwith_life,ordinal,Mental well-being,0.17471750607703
 xgb_tuned_no_arima_cc,satisfiedwith_life,ordinal,Mental well-being,0.14305289609673144
 xgb_v2_full,satisfiedwith_life,ordinal,Mental well-being,0.1849645638611368
 xgb_v2_full_demo,satisfiedwith_life,ordinal,Mental well-being,0.18247311525350207
+xgb_v2_full_no_n,satisfiedwith_life,ordinal,Mental well-being,0.19977368731000267
 xgb_v2_m1,satisfiedwith_life,ordinal,Mental well-being,0.16330949977492204
 xgb_v2_m12,satisfiedwith_life,ordinal,Mental well-being,0.21869111492632576
 xgb_v2_plus_all_off,satisfiedwith_life,ordinal,Mental well-being,0.19463587234831037
@@ -598,6 +710,9 @@ fusion_late_lsm2_xgb_v2,sleep_diagnosis1,binary,Medical conditions,0.34383721052
 fusion_late_lsm2_xgb_v2_demo,sleep_diagnosis1,binary,Medical conditions,0.3782499033205555
 linear_nodemo,sleep_diagnosis1,binary,Medical conditions,0.22060780742330954
 lsm2_official_demo,sleep_diagnosis1,binary,Medical conditions,0.38610085143233697
+lsm2_xgb_pca50,sleep_diagnosis1,binary,Medical conditions,0.3356756745444758
+lsm2_xgb_pca50_demo,sleep_diagnosis1,binary,Medical conditions,0.37116501325473594
+lsm2_xgb_raw384,sleep_diagnosis1,binary,Medical conditions,0.31867130954363443
 xgb_official_495,sleep_diagnosis1,binary,Medical conditions,0.27256328659536755
 xgb_official_495_demo,sleep_diagnosis1,binary,Medical conditions,0.3542296567916907
 xgb_tuned_495,sleep_diagnosis1,binary,Medical conditions,0.3024654011695299
@@ -605,6 +720,7 @@ xgb_tuned_495_demo,sleep_diagnosis1,binary,Medical conditions,0.3599907254135996
 xgb_tuned_no_arima_cc,sleep_diagnosis1,binary,Medical conditions,0.30941670048739267
 xgb_v2_full,sleep_diagnosis1,binary,Medical conditions,0.3180637013698262
 xgb_v2_full_demo,sleep_diagnosis1,binary,Medical conditions,0.3506223030282515
+xgb_v2_full_no_n,sleep_diagnosis1,binary,Medical conditions,0.3125145882559235
 xgb_v2_m1,sleep_diagnosis1,binary,Medical conditions,0.3218569613190718
 xgb_v2_m12,sleep_diagnosis1,binary,Medical conditions,0.3173121879531917
 xgb_v2_plus_all_off,sleep_diagnosis1,binary,Medical conditions,0.31599045510177926
@@ -619,6 +735,9 @@ fusion_late_lsm2_xgb_v2,sleep_time_categories,ordinal,Sleep and lifestyle,0.0543
 fusion_late_lsm2_xgb_v2_demo,sleep_time_categories,ordinal,Sleep and lifestyle,0.06345948321367845
 linear_nodemo,sleep_time_categories,ordinal,Sleep and lifestyle,0.05750610610837381
 lsm2_official_demo,sleep_time_categories,ordinal,Sleep and lifestyle,0.044985955780900144
+lsm2_xgb_pca50,sleep_time_categories,ordinal,Sleep and lifestyle,0.03267856727742646
+lsm2_xgb_pca50_demo,sleep_time_categories,ordinal,Sleep and lifestyle,0.02690255035970235
+lsm2_xgb_raw384,sleep_time_categories,ordinal,Sleep and lifestyle,-0.006759335679119349
 xgb_official_495,sleep_time_categories,ordinal,Sleep and lifestyle,0.017302811243641636
 xgb_official_495_demo,sleep_time_categories,ordinal,Sleep and lifestyle,0.016660181824437625
 xgb_tuned_495,sleep_time_categories,ordinal,Sleep and lifestyle,0.07189271688622112
@@ -626,6 +745,7 @@ xgb_tuned_495_demo,sleep_time_categories,ordinal,Sleep and lifestyle,0.075872468
 xgb_tuned_no_arima_cc,sleep_time_categories,ordinal,Sleep and lifestyle,0.07044186493289195
 xgb_v2_full,sleep_time_categories,ordinal,Sleep and lifestyle,0.05437498519977124
 xgb_v2_full_demo,sleep_time_categories,ordinal,Sleep and lifestyle,0.06176880033975474
+xgb_v2_full_no_n,sleep_time_categories,ordinal,Sleep and lifestyle,0.05040561860046622
 xgb_v2_m1,sleep_time_categories,ordinal,Sleep and lifestyle,0.0744995470772809
 xgb_v2_m12,sleep_time_categories,ordinal,Sleep and lifestyle,0.04204528836570853
 xgb_v2_plus_all_off,sleep_time_categories,ordinal,Sleep and lifestyle,0.06186932075784901
@@ -640,6 +760,9 @@ fusion_late_lsm2_xgb_v2,vigorous_act,regression,Sleep and lifestyle,0.2311783576
 fusion_late_lsm2_xgb_v2_demo,vigorous_act,regression,Sleep and lifestyle,0.23407182542700777
 linear_nodemo,vigorous_act,regression,Sleep and lifestyle,0.2064264705337131
 lsm2_official_demo,vigorous_act,regression,Sleep and lifestyle,0.21715897660215644
+lsm2_xgb_pca50,vigorous_act,regression,Sleep and lifestyle,0.21680078910151335
+lsm2_xgb_pca50_demo,vigorous_act,regression,Sleep and lifestyle,0.22556349470398485
+lsm2_xgb_raw384,vigorous_act,regression,Sleep and lifestyle,0.23134193100529887
 xgb_official_495,vigorous_act,regression,Sleep and lifestyle,0.1551994703003633
 xgb_official_495_demo,vigorous_act,regression,Sleep and lifestyle,0.16471176929182674
 xgb_tuned_495,vigorous_act,regression,Sleep and lifestyle,0.2159953758340053
@@ -647,6 +770,7 @@ xgb_tuned_495_demo,vigorous_act,regression,Sleep and lifestyle,0.220478662534278
 xgb_tuned_no_arima_cc,vigorous_act,regression,Sleep and lifestyle,0.20181114702200764
 xgb_v2_full,vigorous_act,regression,Sleep and lifestyle,0.22503651094606192
 xgb_v2_full_demo,vigorous_act,regression,Sleep and lifestyle,0.22708153341089476
+xgb_v2_full_no_n,vigorous_act,regression,Sleep and lifestyle,0.20641980441900065
 xgb_v2_m1,vigorous_act,regression,Sleep and lifestyle,0.22076917208945268
 xgb_v2_m12,vigorous_act,regression,Sleep and lifestyle,0.21586706721078086
 xgb_v2_plus_all_off,vigorous_act,regression,Sleep and lifestyle,0.23100894146843576
@@ -661,6 +785,9 @@ fusion_late_lsm2_xgb_v2,work,binary,Sleep and lifestyle,0.9220998748697807
 fusion_late_lsm2_xgb_v2_demo,work,binary,Sleep and lifestyle,0.9276870548982336
 linear_nodemo,work,binary,Sleep and lifestyle,0.8714503221345877
 lsm2_official_demo,work,binary,Sleep and lifestyle,0.9169493706036278
+lsm2_xgb_pca50,work,binary,Sleep and lifestyle,0.9155937881597441
+lsm2_xgb_pca50_demo,work,binary,Sleep and lifestyle,0.9313982453457724
+lsm2_xgb_raw384,work,binary,Sleep and lifestyle,0.9144691287085203
 xgb_official_495,work,binary,Sleep and lifestyle,0.8996195738263499
 xgb_official_495_demo,work,binary,Sleep and lifestyle,0.9182957091146505
 xgb_tuned_495,work,binary,Sleep and lifestyle,0.9021002718187665
@@ -668,6 +795,7 @@ xgb_tuned_495_demo,work,binary,Sleep and lifestyle,0.921348188580342
 xgb_tuned_no_arima_cc,work,binary,Sleep and lifestyle,0.9052243670274487
 xgb_v2_full,work,binary,Sleep and lifestyle,0.9190693458714375
 xgb_v2_full_demo,work,binary,Sleep and lifestyle,0.9263372572378828
+xgb_v2_full_no_n,work,binary,Sleep and lifestyle,0.9180343736598413
 xgb_v2_m1,work,binary,Sleep and lifestyle,0.9028678608005463
 xgb_v2_m12,work,binary,Sleep and lifestyle,0.9053035865879946
 xgb_v2_plus_all_off,work,binary,Sleep and lifestyle,0.9188681371342007
