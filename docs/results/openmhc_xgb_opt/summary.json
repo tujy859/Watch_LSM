@@ -1,0 +1,3525 @@
+{
+  "n_models": 21,
+  "n_boot": 1000,
+  "seed": 42,
+  "split_provenance": {
+    "split_file": "C:\\Coding\\Work\\Watch_LSM\\datasets\\openmhc\\data\\splits\\sharable_users_seed42_2026.json",
+    "split_sha256": "66dd5443ddb22c5278ad7fd25a0427b35c8d5ecc770bf9af4257d5a729248c35"
+  },
+  "overall_skill_vs_linear": [
+    {
+      "method": "fusion_late_lsm2_xgb_v2_demo",
+      "scope": "Overall",
+      "point": 0.25081880738232887,
+      "mean": 0.251134745993932,
+      "se": 0.011435592240130944,
+      "ci_lo": 0.22938696810976256,
+      "ci_hi": 0.27288481480667787,
+      "n_boot": 1000,
+      "n_tasks": 32
+    },
+    {
+      "method": "fusion_feat_lsm2_xgb_v2_demo",
+      "scope": "Overall",
+      "point": 0.24888870130667534,
+      "mean": 0.2492806487543745,
+      "se": 0.011267343735587083,
+      "ci_lo": 0.22808149538271763,
+      "ci_hi": 0.2713488368810768,
+      "n_boot": 1000,
+      "n_tasks": 32
+    },
+    {
+      "method": "fusion_feat_lsm2_xgb_v2",
+      "scope": "Overall",
+      "point": 0.238132666441592,
+      "mean": 0.23732241782020608,
+      "se": 0.011352589936175642,
+      "ci_lo": 0.21597982218448034,
+      "ci_hi": 0.2589302910781919,
+      "n_boot": 1000,
+      "n_tasks": 32
+    },
+    {
+      "method": "xgb_v2_full_demo",
+      "scope": "Overall",
+      "point": 0.2367097615663501,
+      "mean": 0.23697864580984582,
+      "se": 0.011190654096138888,
+      "ci_lo": 0.21603145598534287,
+      "ci_hi": 0.25969230942732163,
+      "n_boot": 1000,
+      "n_tasks": 32
+    },
+    {
+      "method": "fusion_late_lsm2_xgb_v2",
+      "scope": "Overall",
+      "point": 0.23634830373596935,
+      "mean": 0.23596920078538206,
+      "se": 0.011551795747270523,
+      "ci_lo": 0.21502510528750987,
+      "ci_hi": 0.2593139529919518,
+      "n_boot": 1000,
+      "n_tasks": 32
+    },
+    {
+      "method": "xgb_v2_full",
+      "scope": "Overall",
+      "point": 0.22362169242970725,
+      "mean": 0.22358509382736658,
+      "se": 0.011444328972805725,
+      "ci_lo": 0.20310885517351435,
+      "ci_hi": 0.24678693219085682,
+      "n_boot": 1000,
+      "n_tasks": 32
+    },
+    {
+      "method": "xgb_v2_plus_all_off",
+      "scope": "Overall",
+      "point": 0.22088547204875741,
+      "mean": 0.2198948136859342,
+      "se": 0.011157028567180682,
+      "ci_lo": 0.19876551136402631,
+      "ci_hi": 0.2415973154891853,
+      "n_boot": 1000,
+      "n_tasks": 32
+    },
+    {
+      "method": "xgb_v2_m12",
+      "scope": "Overall",
+      "point": 0.21258748951422665,
+      "mean": 0.21170343370774228,
+      "se": 0.012155005158365761,
+      "ci_lo": 0.1891603399407597,
+      "ci_hi": 0.2353490715632303,
+      "n_boot": 1000,
+      "n_tasks": 32
+    },
+    {
+      "method": "xgb_v2_m1",
+      "scope": "Overall",
+      "point": 0.20563708292750232,
+      "mean": 0.2052812028137681,
+      "se": 0.011350582102615308,
+      "ci_lo": 0.18372109424522903,
+      "ci_hi": 0.22642664794429643,
+      "n_boot": 1000,
+      "n_tasks": 32
+    },
+    {
+      "method": "xgb_tuned_495_demo",
+      "scope": "Overall",
+      "point": 0.17796508652863835,
+      "mean": 0.17774103400725216,
+      "se": 0.010398213003483047,
+      "ci_lo": 0.15822689877596427,
+      "ci_hi": 0.19816473985055688,
+      "n_boot": 1000,
+      "n_tasks": 32
+    },
+    {
+      "method": "lsm2_official_demo",
+      "scope": "Overall",
+      "point": 0.17441723333283662,
+      "mean": 0.17357506047499344,
+      "se": 0.011102324974133087,
+      "ci_lo": 0.1524808583032313,
+      "ci_hi": 0.195873598438471,
+      "n_boot": 1000,
+      "n_tasks": 32
+    },
+    {
+      "method": "hfref_lsm2",
+      "scope": "Overall",
+      "point": 0.16472331698280293,
+      "mean": 0.16330204145390803,
+      "se": 0.011845889609989375,
+      "ci_lo": 0.1410164564304361,
+      "ci_hi": 0.18750281240023287,
+      "n_boot": 1000,
+      "n_tasks": 32
+    },
+    {
+      "method": "xgb_tuned_no_arima_cc",
+      "scope": "Overall",
+      "point": 0.157789425133873,
+      "mean": 0.15697919022828882,
+      "se": 0.011758046981173411,
+      "ci_lo": 0.1337283319653633,
+      "ci_hi": 0.17999217877794593,
+      "n_boot": 1000,
+      "n_tasks": 32
+    },
+    {
+      "method": "lsm2_official",
+      "scope": "Overall",
+      "point": 0.15685449041625085,
+      "mean": 0.15550177383764222,
+      "se": 0.012147383708939372,
+      "ci_lo": 0.13207893234859308,
+      "ci_hi": 0.18015796275822163,
+      "n_boot": 1000,
+      "n_tasks": 32
+    },
+    {
+      "method": "xgb_tuned_495",
+      "scope": "Overall",
+      "point": 0.15678647648543642,
+      "mean": 0.15596265582730032,
+      "se": 0.011278273150747621,
+      "ci_lo": 0.13286158779651672,
+      "ci_hi": 0.17656526234308453,
+      "n_boot": 1000,
+      "n_tasks": 32
+    },
+    {
+      "method": "xgb_official_495_demo",
+      "scope": "Overall",
+      "point": 0.14811860790237683,
+      "mean": 0.14705657509441358,
+      "se": 0.0113107602420816,
+      "ci_lo": 0.12485967139991028,
+      "ci_hi": 0.16837074504362784,
+      "n_boot": 1000,
+      "n_tasks": 32
+    },
+    {
+      "method": "xgb_official_495",
+      "scope": "Overall",
+      "point": 0.126085601910487,
+      "mean": 0.12482704183867858,
+      "se": 0.012167434285760885,
+      "ci_lo": 0.10112097215936813,
+      "ci_hi": 0.14737970110431056,
+      "n_boot": 1000,
+      "n_tasks": 32
+    },
+    {
+      "method": "hfref_xgboost",
+      "scope": "Overall",
+      "point": 0.12297252019604035,
+      "mean": 0.12211818726748244,
+      "se": 0.012512838321849835,
+      "ci_lo": 0.0980448513201388,
+      "ci_hi": 0.14563475891164893,
+      "n_boot": 1000,
+      "n_tasks": 32
+    },
+    {
+      "method": "multirocket",
+      "scope": "Overall",
+      "point": 0.07888134933700794,
+      "mean": 0.07807152930217368,
+      "se": 0.013165920440276443,
+      "ci_lo": 0.05145838282239522,
+      "ci_hi": 0.10345875355440148,
+      "n_boot": 1000,
+      "n_tasks": 32
+    },
+    {
+      "method": "linear",
+      "scope": "Overall",
+      "point": 0.0,
+      "mean": 0.0,
+      "se": 0.0,
+      "ci_lo": 0.0,
+      "ci_hi": 0.0,
+      "n_boot": 1000,
+      "n_tasks": 32
+    },
+    {
+      "method": "linear_nodemo",
+      "scope": "Overall",
+      "point": -0.03534373294157449,
+      "mean": -0.036761336281796446,
+      "se": 0.007380533905082331,
+      "ci_lo": -0.051217995598405106,
+      "ci_hi": -0.02246009817176998,
+      "n_boot": 1000,
+      "n_tasks": 32
+    }
+  ],
+  "run_metadata": {
+    "fusion_feat_lsm2_xgb_v2": {
+      "method": "fusion_feat_lsm2_xgb_v2",
+      "overall_fallback_rate": 0.0,
+      "n_rows": 30999,
+      "n_users": 1762,
+      "n_tasks": 32,
+      "quick_point_skill_vs_linear": {
+        "skill": {
+          "Medical conditions": 0.023269205731893283,
+          "Body metrics and biomarkers": 0.36283832816165307,
+          "Demographics": 0.598598513704552,
+          "Sleep and lifestyle": 0.17218447561544004,
+          "Mental well-being": 0.0337728089944217,
+          "Overall": 0.238132666441592
+        },
+        "rank": {
+          "Medical conditions": 1.4166666666666667,
+          "Body metrics and biomarkers": 1.0,
+          "Demographics": 1.0,
+          "Sleep and lifestyle": 1.2,
+          "Mental well-being": 1.4,
+          "Overall": 1.2033333333333336
+        }
+      },
+      "parity_vs_hf_ref": null,
+      "diagnostics": {
+        "Atrial fibrillation (Afib)": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 700,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.04722,
+          "avg_best_trees": 47.2
+        },
+        "BMI_categories": {
+          "task_type": "ordinal",
+          "n_train": 2660,
+          "n_features_kept": 700,
+          "selected_cfg": "d3_bal_unb",
+          "oof_metric": 0.64854,
+          "avg_best_trees": 275.0
+        },
+        "BMI_values": {
+          "task_type": "regression",
+          "n_train": 2660,
+          "n_features_kept": 700,
+          "selected_cfg": "d4_rich",
+          "oof_metric": 0.79487,
+          "avg_best_trees": 314.4
+        },
+        "BiologicalSex": {
+          "task_type": "binary",
+          "n_train": 3341,
+          "n_features_kept": 700,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.96139,
+          "avg_best_trees": 495.2
+        },
+        "CAD": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 700,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.08375,
+          "avg_best_trees": 51.0
+        },
+        "Cerebrovascular Disease": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 700,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.06617,
+          "avg_best_trees": 36.4
+        },
+        "Congenital Heart": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 700,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.05461,
+          "avg_best_trees": 9.6
+        },
+        "Diabetes": {
+          "task_type": "binary",
+          "n_train": 1048,
+          "n_features_kept": 700,
+          "selected_cfg": "d3_bal",
+          "oof_metric": 0.18748,
+          "avg_best_trees": 130.4
+        },
+        "GoSleepTime_categories": {
+          "task_type": "ordinal",
+          "n_train": 2725,
+          "n_features_kept": 700,
+          "selected_cfg": "d2_ureg_bal",
+          "oof_metric": 0.25627,
+          "avg_best_trees": 188.7
+        },
+        "Hdl": {
+          "task_type": "regression",
+          "n_train": 797,
+          "n_features_kept": 700,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.23876,
+          "avg_best_trees": 63.6
+        },
+        "Heart Failure or CHF": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 700,
+          "selected_cfg": "d2_sreg_sqrtw",
+          "oof_metric": 0.04093,
+          "avg_best_trees": 262.6
+        },
+        "Hypertension": {
+          "task_type": "binary",
+          "n_train": 1048,
+          "n_features_kept": 700,
+          "selected_cfg": "d4_rich",
+          "oof_metric": 0.42864,
+          "avg_best_trees": 82.0
+        },
+        "Ldl": {
+          "task_type": "regression",
+          "n_train": 668,
+          "n_features_kept": 700,
+          "selected_cfg": "d2_ureg",
+          "oof_metric": 0.16643,
+          "avg_best_trees": 64.2
+        },
+        "PH": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 700,
+          "selected_cfg": "d2_sreg_sqrtw",
+          "oof_metric": 0.11962,
+          "avg_best_trees": 415.6
+        },
+        "Peripheral/Systemic Vascular Disease": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 700,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.01431,
+          "avg_best_trees": 14.2
+        },
+        "SystolicBloodPressure": {
+          "task_type": "regression",
+          "n_train": 890,
+          "n_features_kept": 700,
+          "selected_cfg": "d2_sreg",
+          "oof_metric": 0.18313,
+          "avg_best_trees": 47.6
+        },
+        "TotalCholesterol": {
+          "task_type": "regression",
+          "n_train": 841,
+          "n_features_kept": 700,
+          "selected_cfg": "d2_ureg",
+          "oof_metric": 0.25006,
+          "avg_best_trees": 72.4
+        },
+        "WakeUpTime_categories": {
+          "task_type": "ordinal",
+          "n_train": 2702,
+          "n_features_kept": 700,
+          "selected_cfg": "d2_sreg_unb",
+          "oof_metric": 0.2684,
+          "avg_best_trees": 138.3
+        },
+        "WeightKilograms": {
+          "task_type": "regression",
+          "n_train": 2669,
+          "n_features_kept": 700,
+          "selected_cfg": "d3_bal",
+          "oof_metric": 0.85723,
+          "avg_best_trees": 457.6
+        },
+        "age": {
+          "task_type": "regression",
+          "n_train": 3429,
+          "n_features_kept": 700,
+          "selected_cfg": "d4_rich",
+          "oof_metric": 0.63637,
+          "avg_best_trees": 334.8
+        },
+        "blood_pressure_categories": {
+          "task_type": "ordinal",
+          "n_train": 890,
+          "n_features_kept": 700,
+          "selected_cfg": "d2_sreg_bal",
+          "oof_metric": 0.19849,
+          "avg_best_trees": 45.7
+        },
+        "cardiovascular_disease": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 700,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.29076,
+          "avg_best_trees": 111.6
+        },
+        "feel_worthwhile1": {
+          "task_type": "ordinal",
+          "n_train": 1677,
+          "n_features_kept": 700,
+          "selected_cfg": "d3_bal_bal",
+          "oof_metric": 0.14639,
+          "avg_best_trees": 38.5
+        },
+        "feel_worthwhile2": {
+          "task_type": "ordinal",
+          "n_train": 1680,
+          "n_features_kept": 700,
+          "selected_cfg": "d3_bal_bal",
+          "oof_metric": 0.16114,
+          "avg_best_trees": 28.2
+        },
+        "feel_worthwhile3": {
+          "task_type": "ordinal",
+          "n_train": 1570,
+          "n_features_kept": 700,
+          "selected_cfg": "d2_mreg_bal",
+          "oof_metric": 0.19022,
+          "avg_best_trees": 53.4
+        },
+        "feel_worthwhile4": {
+          "task_type": "ordinal",
+          "n_train": 1183,
+          "n_features_kept": 700,
+          "selected_cfg": "d2_mreg_bal",
+          "oof_metric": 0.19619,
+          "avg_best_trees": 54.0
+        },
+        "framingham_risk": {
+          "task_type": "regression",
+          "n_train": 544,
+          "n_features_kept": 700,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.44336,
+          "avg_best_trees": 163.4
+        },
+        "satisfiedwith_life": {
+          "task_type": "ordinal",
+          "n_train": 1676,
+          "n_features_kept": 700,
+          "selected_cfg": "d3_bal_bal",
+          "oof_metric": 0.16658,
+          "avg_best_trees": 39.7
+        },
+        "sleep_diagnosis1": {
+          "task_type": "binary",
+          "n_train": 2596,
+          "n_features_kept": 700,
+          "selected_cfg": "d4_rich",
+          "oof_metric": 0.37717,
+          "avg_best_trees": 102.8
+        },
+        "sleep_time_categories": {
+          "task_type": "ordinal",
+          "n_train": 2324,
+          "n_features_kept": 700,
+          "selected_cfg": "d2_mreg_bal",
+          "oof_metric": 0.11834,
+          "avg_best_trees": 48.6
+        },
+        "vigorous_act": {
+          "task_type": "regression",
+          "n_train": 2278,
+          "n_features_kept": 700,
+          "selected_cfg": "d2_ureg",
+          "oof_metric": 0.33191,
+          "avg_best_trees": 118.6
+        },
+        "work": {
+          "task_type": "binary",
+          "n_train": 2325,
+          "n_features_kept": 700,
+          "selected_cfg": "d2_sreg_sqrtw",
+          "oof_metric": 0.93103,
+          "avg_best_trees": 400.6
+        }
+      },
+      "elapsed_sec": 1482.63
+    },
+    "fusion_feat_lsm2_xgb_v2_demo": {
+      "method": "fusion_feat_lsm2_xgb_v2_demo",
+      "overall_fallback_rate": 0.0,
+      "n_rows": 30999,
+      "n_users": 1762,
+      "n_tasks": 32,
+      "quick_point_skill_vs_linear": {
+        "skill": {
+          "Medical conditions": 0.05491405615216716,
+          "Body metrics and biomarkers": 0.3689727110409978,
+          "Demographics": 0.598598513704552,
+          "Sleep and lifestyle": 0.1861214623143822,
+          "Mental well-being": 0.03583676332127772,
+          "Overall": 0.24888870130667534
+        },
+        "rank": {
+          "Medical conditions": 1.5,
+          "Body metrics and biomarkers": 1.0,
+          "Demographics": 1.0,
+          "Sleep and lifestyle": 1.2,
+          "Mental well-being": 1.4,
+          "Overall": 1.22
+        }
+      },
+      "parity_vs_hf_ref": null,
+      "diagnostics": {
+        "Atrial fibrillation (Afib)": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 703,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.0496,
+          "avg_best_trees": 48.4
+        },
+        "BMI_categories": {
+          "task_type": "ordinal",
+          "n_train": 2660,
+          "n_features_kept": 700,
+          "selected_cfg": "d3_bal_unb",
+          "oof_metric": 0.64854,
+          "avg_best_trees": 275.0
+        },
+        "BMI_values": {
+          "task_type": "regression",
+          "n_train": 2660,
+          "n_features_kept": 700,
+          "selected_cfg": "d4_rich",
+          "oof_metric": 0.79487,
+          "avg_best_trees": 314.4
+        },
+        "BiologicalSex": {
+          "task_type": "binary",
+          "n_train": 3341,
+          "n_features_kept": 700,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.96139,
+          "avg_best_trees": 495.2
+        },
+        "CAD": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 703,
+          "selected_cfg": "d3_bal",
+          "oof_metric": 0.11575,
+          "avg_best_trees": 106.8
+        },
+        "Cerebrovascular Disease": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 703,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.0948,
+          "avg_best_trees": 31.6
+        },
+        "Congenital Heart": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 703,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.02958,
+          "avg_best_trees": 19.0
+        },
+        "Diabetes": {
+          "task_type": "binary",
+          "n_train": 1048,
+          "n_features_kept": 703,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.2268,
+          "avg_best_trees": 73.0
+        },
+        "GoSleepTime_categories": {
+          "task_type": "ordinal",
+          "n_train": 2725,
+          "n_features_kept": 703,
+          "selected_cfg": "d2_sreg_bal",
+          "oof_metric": 0.26561,
+          "avg_best_trees": 152.8
+        },
+        "Hdl": {
+          "task_type": "regression",
+          "n_train": 797,
+          "n_features_kept": 703,
+          "selected_cfg": "d2_sreg",
+          "oof_metric": 0.24615,
+          "avg_best_trees": 76.8
+        },
+        "Heart Failure or CHF": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 703,
+          "selected_cfg": "d2_sreg_sqrtw",
+          "oof_metric": 0.0398,
+          "avg_best_trees": 351.4
+        },
+        "Hypertension": {
+          "task_type": "binary",
+          "n_train": 1048,
+          "n_features_kept": 703,
+          "selected_cfg": "d2_sreg",
+          "oof_metric": 0.52185,
+          "avg_best_trees": 138.2
+        },
+        "Ldl": {
+          "task_type": "regression",
+          "n_train": 668,
+          "n_features_kept": 703,
+          "selected_cfg": "d4_rich",
+          "oof_metric": 0.18145,
+          "avg_best_trees": 9.6
+        },
+        "PH": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 703,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.14633,
+          "avg_best_trees": 158.4
+        },
+        "Peripheral/Systemic Vascular Disease": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 703,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.01731,
+          "avg_best_trees": 22.0
+        },
+        "SystolicBloodPressure": {
+          "task_type": "regression",
+          "n_train": 890,
+          "n_features_kept": 703,
+          "selected_cfg": "d2_ureg",
+          "oof_metric": 0.24382,
+          "avg_best_trees": 60.4
+        },
+        "TotalCholesterol": {
+          "task_type": "regression",
+          "n_train": 841,
+          "n_features_kept": 703,
+          "selected_cfg": "d2_ureg",
+          "oof_metric": 0.24947,
+          "avg_best_trees": 76.0
+        },
+        "WakeUpTime_categories": {
+          "task_type": "ordinal",
+          "n_train": 2702,
+          "n_features_kept": 703,
+          "selected_cfg": "d2_sreg_unb",
+          "oof_metric": 0.27736,
+          "avg_best_trees": 164.8
+        },
+        "WeightKilograms": {
+          "task_type": "regression",
+          "n_train": 2669,
+          "n_features_kept": 700,
+          "selected_cfg": "d3_bal",
+          "oof_metric": 0.85723,
+          "avg_best_trees": 457.6
+        },
+        "age": {
+          "task_type": "regression",
+          "n_train": 3429,
+          "n_features_kept": 700,
+          "selected_cfg": "d4_rich",
+          "oof_metric": 0.63637,
+          "avg_best_trees": 334.8
+        },
+        "blood_pressure_categories": {
+          "task_type": "ordinal",
+          "n_train": 890,
+          "n_features_kept": 703,
+          "selected_cfg": "d3_bal_unb",
+          "oof_metric": 0.17651,
+          "avg_best_trees": 59.4
+        },
+        "cardiovascular_disease": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 703,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.34654,
+          "avg_best_trees": 108.4
+        },
+        "feel_worthwhile1": {
+          "task_type": "ordinal",
+          "n_train": 1677,
+          "n_features_kept": 703,
+          "selected_cfg": "d3_bal_bal",
+          "oof_metric": 0.17019,
+          "avg_best_trees": 45.9
+        },
+        "feel_worthwhile2": {
+          "task_type": "ordinal",
+          "n_train": 1680,
+          "n_features_kept": 703,
+          "selected_cfg": "d3_bal_bal",
+          "oof_metric": 0.12898,
+          "avg_best_trees": 36.4
+        },
+        "feel_worthwhile3": {
+          "task_type": "ordinal",
+          "n_train": 1570,
+          "n_features_kept": 703,
+          "selected_cfg": "d2_sreg_bal",
+          "oof_metric": 0.20603,
+          "avg_best_trees": 88.5
+        },
+        "feel_worthwhile4": {
+          "task_type": "ordinal",
+          "n_train": 1183,
+          "n_features_kept": 703,
+          "selected_cfg": "d2_sreg_bal",
+          "oof_metric": 0.19856,
+          "avg_best_trees": 56.7
+        },
+        "framingham_risk": {
+          "task_type": "regression",
+          "n_train": 544,
+          "n_features_kept": 700,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.44336,
+          "avg_best_trees": 163.4
+        },
+        "satisfiedwith_life": {
+          "task_type": "ordinal",
+          "n_train": 1676,
+          "n_features_kept": 703,
+          "selected_cfg": "d2_mreg_bal",
+          "oof_metric": 0.18865,
+          "avg_best_trees": 49.9
+        },
+        "sleep_diagnosis1": {
+          "task_type": "binary",
+          "n_train": 2596,
+          "n_features_kept": 703,
+          "selected_cfg": "d3_bal",
+          "oof_metric": 0.38818,
+          "avg_best_trees": 115.4
+        },
+        "sleep_time_categories": {
+          "task_type": "ordinal",
+          "n_train": 2324,
+          "n_features_kept": 703,
+          "selected_cfg": "d2_ureg_bal",
+          "oof_metric": 0.1444,
+          "avg_best_trees": 67.7
+        },
+        "vigorous_act": {
+          "task_type": "regression",
+          "n_train": 2278,
+          "n_features_kept": 703,
+          "selected_cfg": "d2_ureg",
+          "oof_metric": 0.34063,
+          "avg_best_trees": 122.4
+        },
+        "work": {
+          "task_type": "binary",
+          "n_train": 2325,
+          "n_features_kept": 703,
+          "selected_cfg": "d4_rich",
+          "oof_metric": 0.94945,
+          "avg_best_trees": 133.4
+        }
+      },
+      "elapsed_sec": 1922.79
+    },
+    "fusion_late_lsm2_xgb_v2": {
+      "method": "fusion_late_lsm2_xgb_v2",
+      "overall_fallback_rate": 0.0,
+      "n_rows": 30999,
+      "n_users": 1762,
+      "n_tasks": 32,
+      "quick_point_skill_vs_linear": {
+        "skill": {
+          "Medical conditions": 0.035143521892948004,
+          "Body metrics and biomarkers": 0.36178194683567955,
+          "Demographics": 0.5903313992447018,
+          "Sleep and lifestyle": 0.1593090850734762,
+          "Mental well-being": 0.03517556563304114,
+          "Overall": 0.23634830373596935
+        },
+        "rank": {
+          "Medical conditions": 1.5,
+          "Body metrics and biomarkers": 1.125,
+          "Demographics": 1.0,
+          "Sleep and lifestyle": 1.2,
+          "Mental well-being": 1.2,
+          "Overall": 1.205
+        }
+      },
+      "parity_vs_hf_ref": null,
+      "diagnostics": {
+        "Atrial fibrillation (Afib)": {
+          "w_xgb": 1.0,
+          "oof_blend_metric": 0.05521
+        },
+        "BMI_categories": {
+          "w_xgb": 0.7,
+          "oof_blend_metric": 0.63056
+        },
+        "BMI_values": {
+          "w_xgb": 0.6,
+          "oof_blend_metric": 0.79038
+        },
+        "BiologicalSex": {
+          "w_xgb": 1.0,
+          "oof_blend_metric": 0.95922
+        },
+        "CAD": {
+          "w_xgb": 0.9,
+          "oof_blend_metric": 0.08798
+        },
+        "Cerebrovascular Disease": {
+          "w_xgb": 0.9,
+          "oof_blend_metric": 0.06833
+        },
+        "Congenital Heart": {
+          "w_xgb": 1.0,
+          "oof_blend_metric": 0.0159
+        },
+        "Diabetes": {
+          "w_xgb": 0.8,
+          "oof_blend_metric": 0.17656
+        },
+        "GoSleepTime_categories": {
+          "w_xgb": 0.8,
+          "oof_blend_metric": 0.27762
+        },
+        "Hdl": {
+          "w_xgb": 0.8,
+          "oof_blend_metric": 0.26303
+        },
+        "Heart Failure or CHF": {
+          "w_xgb": 0.8,
+          "oof_blend_metric": 0.04396
+        },
+        "Hypertension": {
+          "w_xgb": 0.5,
+          "oof_blend_metric": 0.45019
+        },
+        "Ldl": {
+          "w_xgb": 1.0,
+          "oof_blend_metric": 0.14989
+        },
+        "PH": {
+          "w_xgb": 0.8,
+          "oof_blend_metric": 0.14468
+        },
+        "Peripheral/Systemic Vascular Disease": {
+          "w_xgb": 0.5,
+          "oof_blend_metric": 0.01562
+        },
+        "SystolicBloodPressure": {
+          "w_xgb": 0.6,
+          "oof_blend_metric": 0.19358
+        },
+        "TotalCholesterol": {
+          "w_xgb": 0.7,
+          "oof_blend_metric": 0.24606
+        },
+        "WakeUpTime_categories": {
+          "w_xgb": 1.0,
+          "oof_blend_metric": 0.26829
+        },
+        "WeightKilograms": {
+          "w_xgb": 0.6,
+          "oof_blend_metric": 0.85438
+        },
+        "age": {
+          "w_xgb": 0.7,
+          "oof_blend_metric": 0.63071
+        },
+        "blood_pressure_categories": {
+          "w_xgb": 0.7,
+          "oof_blend_metric": 0.18739
+        },
+        "cardiovascular_disease": {
+          "w_xgb": 0.8,
+          "oof_blend_metric": 0.29658
+        },
+        "feel_worthwhile1": {
+          "w_xgb": 0.6,
+          "oof_blend_metric": 0.17979
+        },
+        "feel_worthwhile2": {
+          "w_xgb": 0.9,
+          "oof_blend_metric": 0.14063
+        },
+        "feel_worthwhile3": {
+          "w_xgb": 1.0,
+          "oof_blend_metric": 0.20617
+        },
+        "feel_worthwhile4": {
+          "w_xgb": 0.9,
+          "oof_blend_metric": 0.18037
+        },
+        "framingham_risk": {
+          "w_xgb": 0.7,
+          "oof_blend_metric": 0.43892
+        },
+        "satisfiedwith_life": {
+          "w_xgb": 0.2,
+          "oof_blend_metric": 0.21502
+        },
+        "sleep_diagnosis1": {
+          "w_xgb": 0.6,
+          "oof_blend_metric": 0.36882
+        },
+        "sleep_time_categories": {
+          "w_xgb": 1.0,
+          "oof_blend_metric": 0.14331
+        },
+        "vigorous_act": {
+          "w_xgb": 0.9,
+          "oof_blend_metric": 0.33302
+        },
+        "work": {
+          "w_xgb": 0.8,
+          "oof_blend_metric": 0.93217
+        }
+      },
+      "elapsed_sec": 697.21
+    },
+    "fusion_late_lsm2_xgb_v2_demo": {
+      "method": "fusion_late_lsm2_xgb_v2_demo",
+      "overall_fallback_rate": 0.0,
+      "n_rows": 30999,
+      "n_users": 1762,
+      "n_tasks": 32,
+      "quick_point_skill_vs_linear": {
+        "skill": {
+          "Medical conditions": 0.0685742995911175,
+          "Body metrics and biomarkers": 0.37175890121153543,
+          "Demographics": 0.5903313992447018,
+          "Sleep and lifestyle": 0.17700243994220743,
+          "Mental well-being": 0.04642699692208219,
+          "Overall": 0.25081880738232887
+        },
+        "rank": {
+          "Medical conditions": 1.3333333333333333,
+          "Body metrics and biomarkers": 1.0,
+          "Demographics": 1.0,
+          "Sleep and lifestyle": 1.0,
+          "Mental well-being": 1.2,
+          "Overall": 1.1066666666666667
+        }
+      },
+      "parity_vs_hf_ref": null,
+      "diagnostics": {
+        "Atrial fibrillation (Afib)": {
+          "w_xgb": 1.0,
+          "oof_blend_metric": 0.06294
+        },
+        "BMI_categories": {
+          "w_xgb": 0.7,
+          "oof_blend_metric": 0.63056
+        },
+        "BMI_values": {
+          "w_xgb": 0.6,
+          "oof_blend_metric": 0.79038
+        },
+        "BiologicalSex": {
+          "w_xgb": 1.0,
+          "oof_blend_metric": 0.95922
+        },
+        "CAD": {
+          "w_xgb": 0.8,
+          "oof_blend_metric": 0.11779
+        },
+        "Cerebrovascular Disease": {
+          "w_xgb": 1.0,
+          "oof_blend_metric": 0.08522
+        },
+        "Congenital Heart": {
+          "w_xgb": 0.5,
+          "oof_blend_metric": 0.05959
+        },
+        "Diabetes": {
+          "w_xgb": 0.8,
+          "oof_blend_metric": 0.24735
+        },
+        "GoSleepTime_categories": {
+          "w_xgb": 1.0,
+          "oof_blend_metric": 0.27642
+        },
+        "Hdl": {
+          "w_xgb": 0.8,
+          "oof_blend_metric": 0.26108
+        },
+        "Heart Failure or CHF": {
+          "w_xgb": 1.0,
+          "oof_blend_metric": 0.03015
+        },
+        "Hypertension": {
+          "w_xgb": 0.8,
+          "oof_blend_metric": 0.53298
+        },
+        "Ldl": {
+          "w_xgb": 0.9,
+          "oof_blend_metric": 0.14721
+        },
+        "PH": {
+          "w_xgb": 0.8,
+          "oof_blend_metric": 0.2402
+        },
+        "Peripheral/Systemic Vascular Disease": {
+          "w_xgb": 1.0,
+          "oof_blend_metric": 0.01585
+        },
+        "SystolicBloodPressure": {
+          "w_xgb": 0.4,
+          "oof_blend_metric": 0.23857
+        },
+        "TotalCholesterol": {
+          "w_xgb": 0.6,
+          "oof_blend_metric": 0.24661
+        },
+        "WakeUpTime_categories": {
+          "w_xgb": 1.0,
+          "oof_blend_metric": 0.28702
+        },
+        "WeightKilograms": {
+          "w_xgb": 0.6,
+          "oof_blend_metric": 0.85438
+        },
+        "age": {
+          "w_xgb": 0.7,
+          "oof_blend_metric": 0.63071
+        },
+        "blood_pressure_categories": {
+          "w_xgb": 1.0,
+          "oof_blend_metric": 0.21028
+        },
+        "cardiovascular_disease": {
+          "w_xgb": 0.8,
+          "oof_blend_metric": 0.33558
+        },
+        "feel_worthwhile1": {
+          "w_xgb": 0.7,
+          "oof_blend_metric": 0.17332
+        },
+        "feel_worthwhile2": {
+          "w_xgb": 0.9,
+          "oof_blend_metric": 0.15215
+        },
+        "feel_worthwhile3": {
+          "w_xgb": 0.9,
+          "oof_blend_metric": 0.20063
+        },
+        "feel_worthwhile4": {
+          "w_xgb": 1.0,
+          "oof_blend_metric": 0.19976
+        },
+        "framingham_risk": {
+          "w_xgb": 0.7,
+          "oof_blend_metric": 0.43892
+        },
+        "satisfiedwith_life": {
+          "w_xgb": 0.4,
+          "oof_blend_metric": 0.23237
+        },
+        "sleep_diagnosis1": {
+          "w_xgb": 0.7,
+          "oof_blend_metric": 0.39189
+        },
+        "sleep_time_categories": {
+          "w_xgb": 0.8,
+          "oof_blend_metric": 0.15517
+        },
+        "vigorous_act": {
+          "w_xgb": 0.9,
+          "oof_blend_metric": 0.33409
+        },
+        "work": {
+          "w_xgb": 0.9,
+          "oof_blend_metric": 0.94826
+        }
+      },
+      "elapsed_sec": 1189.16
+    },
+    "linear_nodemo": {
+      "method": "linear_nodemo",
+      "overall_fallback_rate": 0.0,
+      "n_rows": 30999,
+      "n_users": 1762,
+      "n_tasks": 32,
+      "quick_point_skill_vs_linear": {
+        "skill": {
+          "Medical conditions": -0.06986371239183375,
+          "Body metrics and biomarkers": -0.029710573117050387,
+          "Demographics": 0.0,
+          "Sleep and lifestyle": 0.003619745131140384,
+          "Mental well-being": -0.0807641243301287,
+          "Overall": -0.03534373294157449
+        },
+        "rank": {
+          "Medical conditions": 1.7916666666666667,
+          "Body metrics and biomarkers": 1.8125,
+          "Demographics": 1.5,
+          "Sleep and lifestyle": 1.6,
+          "Mental well-being": 2.0,
+          "Overall": 1.7408333333333335
+        }
+      },
+      "parity_vs_hf_ref": null,
+      "diagnostics": null,
+      "elapsed_sec": 102.19
+    },
+    "lsm2_official_demo": {
+      "method": "lsm2_official_demo",
+      "overall_fallback_rate": 0.0,
+      "n_rows": 30999,
+      "n_users": 1762,
+      "n_tasks": 32,
+      "quick_point_skill_vs_linear": {
+        "skill": {
+          "Medical conditions": 0.03725055765724805,
+          "Body metrics and biomarkers": 0.28069776998270457,
+          "Demographics": 0.4011292205284491,
+          "Sleep and lifestyle": 0.1350664344804472,
+          "Mental well-being": 0.017942184015334206,
+          "Overall": 0.17441723333283662
+        },
+        "rank": {
+          "Medical conditions": 1.4166666666666667,
+          "Body metrics and biomarkers": 1.125,
+          "Demographics": 1.0,
+          "Sleep and lifestyle": 1.2,
+          "Mental well-being": 1.4,
+          "Overall": 1.2283333333333335
+        }
+      },
+      "parity_vs_hf_ref": null,
+      "diagnostics": null,
+      "elapsed_sec": 33.63
+    },
+    "xgb_official_495": {
+      "method": "xgb_official_495",
+      "overall_fallback_rate": 0.0,
+      "n_rows": 30999,
+      "n_users": 1762,
+      "n_tasks": 32,
+      "quick_point_skill_vs_linear": {
+        "skill": {
+          "Medical conditions": -0.028717020922733205,
+          "Body metrics and biomarkers": 0.17527323556499053,
+          "Demographics": 0.4798317111614441,
+          "Sleep and lifestyle": 0.0679937387504469,
+          "Mental well-being": -0.06395365500171324,
+          "Overall": 0.126085601910487
+        },
+        "rank": {
+          "Medical conditions": 1.6666666666666667,
+          "Body metrics and biomarkers": 1.25,
+          "Demographics": 1.0,
+          "Sleep and lifestyle": 1.4,
+          "Mental well-being": 1.8,
+          "Overall": 1.4233333333333333
+        }
+      },
+      "parity_vs_hf_ref": {
+        "n_rows_joined": 30999,
+        "pred_pearson_corr": 0.9915294422462716,
+        "pred_median_abs_diff": 0.0013470137491822243,
+        "pred_max_abs_diff": 157.744384765625
+      },
+      "diagnostics": null,
+      "elapsed_sec": 465.47
+    },
+    "xgb_official_495_demo": {
+      "method": "xgb_official_495_demo",
+      "overall_fallback_rate": 0.0,
+      "n_rows": 30999,
+      "n_users": 1762,
+      "n_tasks": 32,
+      "quick_point_skill_vs_linear": {
+        "skill": {
+          "Medical conditions": 0.0070665238886344905,
+          "Body metrics and biomarkers": 0.18782751521899588,
+          "Demographics": 0.4798317111614441,
+          "Sleep and lifestyle": 0.11161417700526621,
+          "Mental well-being": -0.0457468877624565,
+          "Overall": 0.14811860790237683
+        },
+        "rank": {
+          "Medical conditions": 1.6666666666666667,
+          "Body metrics and biomarkers": 1.25,
+          "Demographics": 1.0,
+          "Sleep and lifestyle": 1.4,
+          "Mental well-being": 1.6,
+          "Overall": 1.3833333333333333
+        }
+      },
+      "parity_vs_hf_ref": null,
+      "diagnostics": null,
+      "elapsed_sec": 298.0
+    },
+    "xgb_tuned_495": {
+      "method": "xgb_tuned_495",
+      "overall_fallback_rate": 0.0,
+      "n_rows": 30999,
+      "n_users": 1762,
+      "n_tasks": 32,
+      "quick_point_skill_vs_linear": {
+        "skill": {
+          "Medical conditions": -0.009490182118497836,
+          "Body metrics and biomarkers": 0.18365466098441896,
+          "Demographics": 0.49491412736807117,
+          "Sleep and lifestyle": 0.11120805279630774,
+          "Mental well-being": 0.0036457233968820724,
+          "Overall": 0.15678647648543642
+        },
+        "rank": {
+          "Medical conditions": 1.5833333333333333,
+          "Body metrics and biomarkers": 1.125,
+          "Demographics": 1.0,
+          "Sleep and lifestyle": 1.0,
+          "Mental well-being": 1.6,
+          "Overall": 1.2616666666666667
+        }
+      },
+      "parity_vs_hf_ref": null,
+      "diagnostics": {
+        "Atrial fibrillation (Afib)": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 493,
+          "selected_cfg": "d2_sreg",
+          "oof_metric": 0.05365,
+          "avg_best_trees": 154.6
+        },
+        "BMI_categories": {
+          "task_type": "ordinal",
+          "n_train": 2660,
+          "n_features_kept": 493,
+          "selected_cfg": "d3_bal_unb",
+          "oof_metric": 0.44374,
+          "avg_best_trees": 196.3
+        },
+        "BMI_values": {
+          "task_type": "regression",
+          "n_train": 2660,
+          "n_features_kept": 493,
+          "selected_cfg": "d4_rich",
+          "oof_metric": 0.59633,
+          "avg_best_trees": 230.0
+        },
+        "BiologicalSex": {
+          "task_type": "binary",
+          "n_train": 3341,
+          "n_features_kept": 493,
+          "selected_cfg": "d3_bal",
+          "oof_metric": 0.94714,
+          "avg_best_trees": 307.4
+        },
+        "CAD": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 493,
+          "selected_cfg": "d4_rich",
+          "oof_metric": 0.08675,
+          "avg_best_trees": 55.2
+        },
+        "Cerebrovascular Disease": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 493,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.0546,
+          "avg_best_trees": 29.6
+        },
+        "Congenital Heart": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 493,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.026,
+          "avg_best_trees": 35.6
+        },
+        "Diabetes": {
+          "task_type": "binary",
+          "n_train": 1048,
+          "n_features_kept": 493,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.14999,
+          "avg_best_trees": 50.0
+        },
+        "GoSleepTime_categories": {
+          "task_type": "ordinal",
+          "n_train": 2725,
+          "n_features_kept": 493,
+          "selected_cfg": "d3_bal_bal",
+          "oof_metric": 0.22675,
+          "avg_best_trees": 95.5
+        },
+        "Hdl": {
+          "task_type": "regression",
+          "n_train": 797,
+          "n_features_kept": 493,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.23243,
+          "avg_best_trees": 85.2
+        },
+        "Heart Failure or CHF": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 493,
+          "selected_cfg": "d2_sreg_sqrtw",
+          "oof_metric": 0.01956,
+          "avg_best_trees": 305.4
+        },
+        "Hypertension": {
+          "task_type": "binary",
+          "n_train": 1048,
+          "n_features_kept": 493,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.42301,
+          "avg_best_trees": 94.8
+        },
+        "Ldl": {
+          "task_type": "regression",
+          "n_train": 668,
+          "n_features_kept": 493,
+          "selected_cfg": "d2_ureg",
+          "oof_metric": 0.14259,
+          "avg_best_trees": 32.0
+        },
+        "PH": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 493,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.10203,
+          "avg_best_trees": 128.8
+        },
+        "Peripheral/Systemic Vascular Disease": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 493,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.01364,
+          "avg_best_trees": 14.6
+        },
+        "SystolicBloodPressure": {
+          "task_type": "regression",
+          "n_train": 890,
+          "n_features_kept": 493,
+          "selected_cfg": "d2_ureg",
+          "oof_metric": 0.13938,
+          "avg_best_trees": 83.6
+        },
+        "TotalCholesterol": {
+          "task_type": "regression",
+          "n_train": 841,
+          "n_features_kept": 493,
+          "selected_cfg": "d4_rich",
+          "oof_metric": 0.1963,
+          "avg_best_trees": 31.6
+        },
+        "WakeUpTime_categories": {
+          "task_type": "ordinal",
+          "n_train": 2702,
+          "n_features_kept": 493,
+          "selected_cfg": "d2_sreg_unb",
+          "oof_metric": 0.25424,
+          "avg_best_trees": 139.9
+        },
+        "WeightKilograms": {
+          "task_type": "regression",
+          "n_train": 2669,
+          "n_features_kept": 493,
+          "selected_cfg": "d4_rich",
+          "oof_metric": 0.6742,
+          "avg_best_trees": 224.8
+        },
+        "age": {
+          "task_type": "regression",
+          "n_train": 3429,
+          "n_features_kept": 493,
+          "selected_cfg": "d4_rich",
+          "oof_metric": 0.57921,
+          "avg_best_trees": 301.8
+        },
+        "blood_pressure_categories": {
+          "task_type": "ordinal",
+          "n_train": 890,
+          "n_features_kept": 493,
+          "selected_cfg": "d2_mreg_bal",
+          "oof_metric": 0.12143,
+          "avg_best_trees": 23.2
+        },
+        "cardiovascular_disease": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 493,
+          "selected_cfg": "d2_sreg",
+          "oof_metric": 0.2902,
+          "avg_best_trees": 100.4
+        },
+        "feel_worthwhile1": {
+          "task_type": "ordinal",
+          "n_train": 1677,
+          "n_features_kept": 493,
+          "selected_cfg": "d2_sreg_bal",
+          "oof_metric": 0.14532,
+          "avg_best_trees": 41.9
+        },
+        "feel_worthwhile2": {
+          "task_type": "ordinal",
+          "n_train": 1680,
+          "n_features_kept": 493,
+          "selected_cfg": "d2_sreg_bal",
+          "oof_metric": 0.14217,
+          "avg_best_trees": 50.3
+        },
+        "feel_worthwhile3": {
+          "task_type": "ordinal",
+          "n_train": 1570,
+          "n_features_kept": 493,
+          "selected_cfg": "d2_sreg_bal",
+          "oof_metric": 0.16692,
+          "avg_best_trees": 106.7
+        },
+        "feel_worthwhile4": {
+          "task_type": "ordinal",
+          "n_train": 1183,
+          "n_features_kept": 493,
+          "selected_cfg": "d3_bal_bal",
+          "oof_metric": 0.16062,
+          "avg_best_trees": 35.1
+        },
+        "framingham_risk": {
+          "task_type": "regression",
+          "n_train": 544,
+          "n_features_kept": 494,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.4095,
+          "avg_best_trees": 133.4
+        },
+        "satisfiedwith_life": {
+          "task_type": "ordinal",
+          "n_train": 1676,
+          "n_features_kept": 493,
+          "selected_cfg": "d3_bal_bal",
+          "oof_metric": 0.16413,
+          "avg_best_trees": 38.5
+        },
+        "sleep_diagnosis1": {
+          "task_type": "binary",
+          "n_train": 2596,
+          "n_features_kept": 493,
+          "selected_cfg": "d2_sreg",
+          "oof_metric": 0.33886,
+          "avg_best_trees": 127.8
+        },
+        "sleep_time_categories": {
+          "task_type": "ordinal",
+          "n_train": 2324,
+          "n_features_kept": 493,
+          "selected_cfg": "d2_ureg_bal",
+          "oof_metric": 0.11439,
+          "avg_best_trees": 64.7
+        },
+        "vigorous_act": {
+          "task_type": "regression",
+          "n_train": 2278,
+          "n_features_kept": 493,
+          "selected_cfg": "d2_ureg",
+          "oof_metric": 0.31603,
+          "avg_best_trees": 125.0
+        },
+        "work": {
+          "task_type": "binary",
+          "n_train": 2325,
+          "n_features_kept": 493,
+          "selected_cfg": "d2_sreg",
+          "oof_metric": 0.91761,
+          "avg_best_trees": 249.8
+        }
+      },
+      "elapsed_sec": 466.96
+    },
+    "xgb_tuned_495_demo": {
+      "method": "xgb_tuned_495_demo",
+      "overall_fallback_rate": 0.0,
+      "n_rows": 30999,
+      "n_users": 1762,
+      "n_tasks": 32,
+      "quick_point_skill_vs_linear": {
+        "skill": {
+          "Medical conditions": 0.023921619883044976,
+          "Body metrics and biomarkers": 0.216265695725526,
+          "Demographics": 0.49491412736807117,
+          "Sleep and lifestyle": 0.1476003360771163,
+          "Mental well-being": 0.007123653589433343,
+          "Overall": 0.17796508652863835
+        },
+        "rank": {
+          "Medical conditions": 1.5,
+          "Body metrics and biomarkers": 1.0,
+          "Demographics": 1.0,
+          "Sleep and lifestyle": 1.0,
+          "Mental well-being": 1.6,
+          "Overall": 1.22
+        }
+      },
+      "parity_vs_hf_ref": null,
+      "diagnostics": {
+        "Atrial fibrillation (Afib)": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 496,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.07854,
+          "avg_best_trees": 47.0
+        },
+        "BMI_categories": {
+          "task_type": "ordinal",
+          "n_train": 2660,
+          "n_features_kept": 493,
+          "selected_cfg": "d3_bal_unb",
+          "oof_metric": 0.44374,
+          "avg_best_trees": 196.3
+        },
+        "BMI_values": {
+          "task_type": "regression",
+          "n_train": 2660,
+          "n_features_kept": 493,
+          "selected_cfg": "d4_rich",
+          "oof_metric": 0.59633,
+          "avg_best_trees": 230.0
+        },
+        "BiologicalSex": {
+          "task_type": "binary",
+          "n_train": 3341,
+          "n_features_kept": 493,
+          "selected_cfg": "d3_bal",
+          "oof_metric": 0.94714,
+          "avg_best_trees": 307.4
+        },
+        "CAD": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 496,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.10489,
+          "avg_best_trees": 106.6
+        },
+        "Cerebrovascular Disease": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 496,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.11363,
+          "avg_best_trees": 40.8
+        },
+        "Congenital Heart": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 496,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.03524,
+          "avg_best_trees": 18.2
+        },
+        "Diabetes": {
+          "task_type": "binary",
+          "n_train": 1048,
+          "n_features_kept": 496,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.2132,
+          "avg_best_trees": 95.4
+        },
+        "GoSleepTime_categories": {
+          "task_type": "ordinal",
+          "n_train": 2725,
+          "n_features_kept": 496,
+          "selected_cfg": "d3_bal_unb",
+          "oof_metric": 0.24666,
+          "avg_best_trees": 123.0
+        },
+        "Hdl": {
+          "task_type": "regression",
+          "n_train": 797,
+          "n_features_kept": 496,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.23728,
+          "avg_best_trees": 76.0
+        },
+        "Heart Failure or CHF": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 496,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.05861,
+          "avg_best_trees": 88.8
+        },
+        "Hypertension": {
+          "task_type": "binary",
+          "n_train": 1048,
+          "n_features_kept": 496,
+          "selected_cfg": "d2_ureg",
+          "oof_metric": 0.5381,
+          "avg_best_trees": 276.6
+        },
+        "Ldl": {
+          "task_type": "regression",
+          "n_train": 668,
+          "n_features_kept": 496,
+          "selected_cfg": "d4_rich",
+          "oof_metric": 0.14953,
+          "avg_best_trees": 10.2
+        },
+        "PH": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 496,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.08629,
+          "avg_best_trees": 143.8
+        },
+        "Peripheral/Systemic Vascular Disease": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 496,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.01738,
+          "avg_best_trees": 22.8
+        },
+        "SystolicBloodPressure": {
+          "task_type": "regression",
+          "n_train": 890,
+          "n_features_kept": 496,
+          "selected_cfg": "d2_sreg",
+          "oof_metric": 0.24254,
+          "avg_best_trees": 89.2
+        },
+        "TotalCholesterol": {
+          "task_type": "regression",
+          "n_train": 841,
+          "n_features_kept": 496,
+          "selected_cfg": "d3_bal",
+          "oof_metric": 0.18858,
+          "avg_best_trees": 40.6
+        },
+        "WakeUpTime_categories": {
+          "task_type": "ordinal",
+          "n_train": 2702,
+          "n_features_kept": 496,
+          "selected_cfg": "d2_sreg_unb",
+          "oof_metric": 0.26628,
+          "avg_best_trees": 146.1
+        },
+        "WeightKilograms": {
+          "task_type": "regression",
+          "n_train": 2669,
+          "n_features_kept": 493,
+          "selected_cfg": "d4_rich",
+          "oof_metric": 0.6742,
+          "avg_best_trees": 224.8
+        },
+        "age": {
+          "task_type": "regression",
+          "n_train": 3429,
+          "n_features_kept": 493,
+          "selected_cfg": "d4_rich",
+          "oof_metric": 0.57921,
+          "avg_best_trees": 301.8
+        },
+        "blood_pressure_categories": {
+          "task_type": "ordinal",
+          "n_train": 890,
+          "n_features_kept": 496,
+          "selected_cfg": "d3_bal_unb",
+          "oof_metric": 0.18544,
+          "avg_best_trees": 51.7
+        },
+        "cardiovascular_disease": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 496,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.33637,
+          "avg_best_trees": 79.4
+        },
+        "feel_worthwhile1": {
+          "task_type": "ordinal",
+          "n_train": 1677,
+          "n_features_kept": 496,
+          "selected_cfg": "d3_bal_bal",
+          "oof_metric": 0.14275,
+          "avg_best_trees": 37.6
+        },
+        "feel_worthwhile2": {
+          "task_type": "ordinal",
+          "n_train": 1680,
+          "n_features_kept": 496,
+          "selected_cfg": "d2_mreg_bal",
+          "oof_metric": 0.14488,
+          "avg_best_trees": 51.8
+        },
+        "feel_worthwhile3": {
+          "task_type": "ordinal",
+          "n_train": 1570,
+          "n_features_kept": 496,
+          "selected_cfg": "d3_bal_bal",
+          "oof_metric": 0.19079,
+          "avg_best_trees": 75.1
+        },
+        "feel_worthwhile4": {
+          "task_type": "ordinal",
+          "n_train": 1183,
+          "n_features_kept": 496,
+          "selected_cfg": "d2_sreg_bal",
+          "oof_metric": 0.17786,
+          "avg_best_trees": 56.8
+        },
+        "framingham_risk": {
+          "task_type": "regression",
+          "n_train": 544,
+          "n_features_kept": 494,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.4095,
+          "avg_best_trees": 133.4
+        },
+        "satisfiedwith_life": {
+          "task_type": "ordinal",
+          "n_train": 1676,
+          "n_features_kept": 496,
+          "selected_cfg": "d2_ureg_bal",
+          "oof_metric": 0.19832,
+          "avg_best_trees": 89.5
+        },
+        "sleep_diagnosis1": {
+          "task_type": "binary",
+          "n_train": 2596,
+          "n_features_kept": 496,
+          "selected_cfg": "d2_sreg_sqrtw",
+          "oof_metric": 0.37277,
+          "avg_best_trees": 234.0
+        },
+        "sleep_time_categories": {
+          "task_type": "ordinal",
+          "n_train": 2324,
+          "n_features_kept": 496,
+          "selected_cfg": "d2_mreg_bal",
+          "oof_metric": 0.12375,
+          "avg_best_trees": 63.8
+        },
+        "vigorous_act": {
+          "task_type": "regression",
+          "n_train": 2278,
+          "n_features_kept": 496,
+          "selected_cfg": "d2_ureg",
+          "oof_metric": 0.31183,
+          "avg_best_trees": 114.2
+        },
+        "work": {
+          "task_type": "binary",
+          "n_train": 2325,
+          "n_features_kept": 496,
+          "selected_cfg": "d2_sreg",
+          "oof_metric": 0.94367,
+          "avg_best_trees": 259.4
+        }
+      },
+      "elapsed_sec": 836.24
+    },
+    "xgb_tuned_no_arima_cc": {
+      "method": "xgb_tuned_no_arima_cc",
+      "overall_fallback_rate": 0.0,
+      "n_rows": 30999,
+      "n_users": 1762,
+      "n_tasks": 32,
+      "quick_point_skill_vs_linear": {
+        "skill": {
+          "Medical conditions": 0.008695220605446807,
+          "Body metrics and biomarkers": 0.18344660368195942,
+          "Demographics": 0.4896638299373912,
+          "Sleep and lifestyle": 0.10752564081909666,
+          "Mental well-being": -0.0003841693745290087,
+          "Overall": 0.157789425133873
+        },
+        "rank": {
+          "Medical conditions": 1.5833333333333333,
+          "Body metrics and biomarkers": 1.0,
+          "Demographics": 1.0,
+          "Sleep and lifestyle": 1.2,
+          "Mental well-being": 1.4,
+          "Overall": 1.2366666666666668
+        }
+      },
+      "parity_vs_hf_ref": null,
+      "diagnostics": {
+        "Atrial fibrillation (Afib)": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 369,
+          "selected_cfg": "d4_rich",
+          "oof_metric": 0.05993,
+          "avg_best_trees": 108.6
+        },
+        "BMI_categories": {
+          "task_type": "ordinal",
+          "n_train": 2660,
+          "n_features_kept": 369,
+          "selected_cfg": "d3_bal_unb",
+          "oof_metric": 0.43006,
+          "avg_best_trees": 191.8
+        },
+        "BMI_values": {
+          "task_type": "regression",
+          "n_train": 2660,
+          "n_features_kept": 369,
+          "selected_cfg": "d3_bal",
+          "oof_metric": 0.59633,
+          "avg_best_trees": 341.2
+        },
+        "BiologicalSex": {
+          "task_type": "binary",
+          "n_train": 3341,
+          "n_features_kept": 369,
+          "selected_cfg": "d3_bal",
+          "oof_metric": 0.94811,
+          "avg_best_trees": 313.8
+        },
+        "CAD": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 369,
+          "selected_cfg": "d2_sreg",
+          "oof_metric": 0.09122,
+          "avg_best_trees": 87.2
+        },
+        "Cerebrovascular Disease": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 369,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.04901,
+          "avg_best_trees": 32.6
+        },
+        "Congenital Heart": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 369,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.03411,
+          "avg_best_trees": 28.2
+        },
+        "Diabetes": {
+          "task_type": "binary",
+          "n_train": 1048,
+          "n_features_kept": 369,
+          "selected_cfg": "d3_bal",
+          "oof_metric": 0.14985,
+          "avg_best_trees": 78.8
+        },
+        "GoSleepTime_categories": {
+          "task_type": "ordinal",
+          "n_train": 2725,
+          "n_features_kept": 369,
+          "selected_cfg": "d2_sreg_bal",
+          "oof_metric": 0.21908,
+          "avg_best_trees": 146.1
+        },
+        "Hdl": {
+          "task_type": "regression",
+          "n_train": 797,
+          "n_features_kept": 369,
+          "selected_cfg": "d2_sreg",
+          "oof_metric": 0.22909,
+          "avg_best_trees": 79.0
+        },
+        "Heart Failure or CHF": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 369,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.03114,
+          "avg_best_trees": 39.8
+        },
+        "Hypertension": {
+          "task_type": "binary",
+          "n_train": 1048,
+          "n_features_kept": 369,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.42087,
+          "avg_best_trees": 82.4
+        },
+        "Ldl": {
+          "task_type": "regression",
+          "n_train": 668,
+          "n_features_kept": 369,
+          "selected_cfg": "d2_ureg",
+          "oof_metric": 0.12372,
+          "avg_best_trees": 27.0
+        },
+        "PH": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 369,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.08762,
+          "avg_best_trees": 119.8
+        },
+        "Peripheral/Systemic Vascular Disease": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 369,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.01374,
+          "avg_best_trees": 16.4
+        },
+        "SystolicBloodPressure": {
+          "task_type": "regression",
+          "n_train": 890,
+          "n_features_kept": 369,
+          "selected_cfg": "d2_ureg",
+          "oof_metric": 0.12539,
+          "avg_best_trees": 51.6
+        },
+        "TotalCholesterol": {
+          "task_type": "regression",
+          "n_train": 841,
+          "n_features_kept": 369,
+          "selected_cfg": "d2_ureg",
+          "oof_metric": 0.18118,
+          "avg_best_trees": 53.4
+        },
+        "WakeUpTime_categories": {
+          "task_type": "ordinal",
+          "n_train": 2702,
+          "n_features_kept": 369,
+          "selected_cfg": "d2_sreg_unb",
+          "oof_metric": 0.24606,
+          "avg_best_trees": 187.9
+        },
+        "WeightKilograms": {
+          "task_type": "regression",
+          "n_train": 2669,
+          "n_features_kept": 369,
+          "selected_cfg": "d4_rich",
+          "oof_metric": 0.67158,
+          "avg_best_trees": 196.8
+        },
+        "age": {
+          "task_type": "regression",
+          "n_train": 3429,
+          "n_features_kept": 369,
+          "selected_cfg": "d2_ureg",
+          "oof_metric": 0.5811,
+          "avg_best_trees": 546.2
+        },
+        "blood_pressure_categories": {
+          "task_type": "ordinal",
+          "n_train": 890,
+          "n_features_kept": 369,
+          "selected_cfg": "d2_mreg_bal",
+          "oof_metric": 0.13273,
+          "avg_best_trees": 27.7
+        },
+        "cardiovascular_disease": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 369,
+          "selected_cfg": "d4_rich",
+          "oof_metric": 0.27442,
+          "avg_best_trees": 81.8
+        },
+        "feel_worthwhile1": {
+          "task_type": "ordinal",
+          "n_train": 1677,
+          "n_features_kept": 369,
+          "selected_cfg": "d2_mreg_bal",
+          "oof_metric": 0.15267,
+          "avg_best_trees": 27.5
+        },
+        "feel_worthwhile2": {
+          "task_type": "ordinal",
+          "n_train": 1680,
+          "n_features_kept": 369,
+          "selected_cfg": "d2_mreg_bal",
+          "oof_metric": 0.13792,
+          "avg_best_trees": 43.3
+        },
+        "feel_worthwhile3": {
+          "task_type": "ordinal",
+          "n_train": 1570,
+          "n_features_kept": 369,
+          "selected_cfg": "d2_sreg_bal",
+          "oof_metric": 0.16856,
+          "avg_best_trees": 92.5
+        },
+        "feel_worthwhile4": {
+          "task_type": "ordinal",
+          "n_train": 1183,
+          "n_features_kept": 369,
+          "selected_cfg": "d2_sreg_bal",
+          "oof_metric": 0.16358,
+          "avg_best_trees": 49.5
+        },
+        "framingham_risk": {
+          "task_type": "regression",
+          "n_train": 544,
+          "n_features_kept": 369,
+          "selected_cfg": "d4_rich",
+          "oof_metric": 0.42141,
+          "avg_best_trees": 136.0
+        },
+        "satisfiedwith_life": {
+          "task_type": "ordinal",
+          "n_train": 1676,
+          "n_features_kept": 369,
+          "selected_cfg": "d2_ureg_bal",
+          "oof_metric": 0.15703,
+          "avg_best_trees": 78.6
+        },
+        "sleep_diagnosis1": {
+          "task_type": "binary",
+          "n_train": 2596,
+          "n_features_kept": 369,
+          "selected_cfg": "d2_ureg",
+          "oof_metric": 0.33792,
+          "avg_best_trees": 181.0
+        },
+        "sleep_time_categories": {
+          "task_type": "ordinal",
+          "n_train": 2324,
+          "n_features_kept": 369,
+          "selected_cfg": "d2_sreg_bal",
+          "oof_metric": 0.11552,
+          "avg_best_trees": 55.7
+        },
+        "vigorous_act": {
+          "task_type": "regression",
+          "n_train": 2278,
+          "n_features_kept": 369,
+          "selected_cfg": "d2_ureg",
+          "oof_metric": 0.30825,
+          "avg_best_trees": 122.0
+        },
+        "work": {
+          "task_type": "binary",
+          "n_train": 2325,
+          "n_features_kept": 369,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.91914,
+          "avg_best_trees": 228.6
+        }
+      },
+      "elapsed_sec": 364.13
+    },
+    "xgb_v2_full": {
+      "method": "xgb_v2_full",
+      "overall_fallback_rate": 0.0,
+      "n_rows": 30999,
+      "n_users": 1762,
+      "n_tasks": 32,
+      "quick_point_skill_vs_linear": {
+        "skill": {
+          "Medical conditions": 0.019448217878733298,
+          "Body metrics and biomarkers": 0.3379455337071018,
+          "Demographics": 0.5803271199814669,
+          "Sleep and lifestyle": 0.15226054914686205,
+          "Mental well-being": 0.02812704143437228,
+          "Overall": 0.22362169242970725
+        },
+        "rank": {
+          "Medical conditions": 1.5,
+          "Body metrics and biomarkers": 1.125,
+          "Demographics": 1.0,
+          "Sleep and lifestyle": 1.2,
+          "Mental well-being": 1.4,
+          "Overall": 1.2449999999999999
+        }
+      },
+      "parity_vs_hf_ref": null,
+      "diagnostics": {
+        "Atrial fibrillation (Afib)": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 650,
+          "selected_cfg": "d2_sreg",
+          "oof_metric": 0.05521,
+          "avg_best_trees": 132.2
+        },
+        "BMI_categories": {
+          "task_type": "ordinal",
+          "n_train": 2660,
+          "n_features_kept": 650,
+          "selected_cfg": "d2_sreg_unb",
+          "oof_metric": 0.61688,
+          "avg_best_trees": 308.4
+        },
+        "BMI_values": {
+          "task_type": "regression",
+          "n_train": 2660,
+          "n_features_kept": 650,
+          "selected_cfg": "d3_bal",
+          "oof_metric": 0.76746,
+          "avg_best_trees": 314.2
+        },
+        "BiologicalSex": {
+          "task_type": "binary",
+          "n_train": 3341,
+          "n_features_kept": 650,
+          "selected_cfg": "d3_bal",
+          "oof_metric": 0.95922,
+          "avg_best_trees": 378.6
+        },
+        "CAD": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 650,
+          "selected_cfg": "d4_rich",
+          "oof_metric": 0.08439,
+          "avg_best_trees": 81.0
+        },
+        "Cerebrovascular Disease": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 650,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.05969,
+          "avg_best_trees": 28.8
+        },
+        "Congenital Heart": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 650,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.0159,
+          "avg_best_trees": 16.4
+        },
+        "Diabetes": {
+          "task_type": "binary",
+          "n_train": 1048,
+          "n_features_kept": 650,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.15814,
+          "avg_best_trees": 71.8
+        },
+        "GoSleepTime_categories": {
+          "task_type": "ordinal",
+          "n_train": 2725,
+          "n_features_kept": 650,
+          "selected_cfg": "d2_sreg_bal",
+          "oof_metric": 0.26551,
+          "avg_best_trees": 163.1
+        },
+        "Hdl": {
+          "task_type": "regression",
+          "n_train": 797,
+          "n_features_kept": 650,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.25735,
+          "avg_best_trees": 57.2
+        },
+        "Heart Failure or CHF": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 650,
+          "selected_cfg": "d2_sreg_sqrtw",
+          "oof_metric": 0.03099,
+          "avg_best_trees": 327.0
+        },
+        "Hypertension": {
+          "task_type": "binary",
+          "n_train": 1048,
+          "n_features_kept": 650,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.43083,
+          "avg_best_trees": 72.8
+        },
+        "Ldl": {
+          "task_type": "regression",
+          "n_train": 668,
+          "n_features_kept": 650,
+          "selected_cfg": "d3_bal",
+          "oof_metric": 0.14989,
+          "avg_best_trees": 27.4
+        },
+        "PH": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 650,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.09026,
+          "avg_best_trees": 126.0
+        },
+        "Peripheral/Systemic Vascular Disease": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 650,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.01212,
+          "avg_best_trees": 22.8
+        },
+        "SystolicBloodPressure": {
+          "task_type": "regression",
+          "n_train": 890,
+          "n_features_kept": 650,
+          "selected_cfg": "d2_ureg",
+          "oof_metric": 0.17795,
+          "avg_best_trees": 59.0
+        },
+        "TotalCholesterol": {
+          "task_type": "regression",
+          "n_train": 841,
+          "n_features_kept": 650,
+          "selected_cfg": "d2_ureg",
+          "oof_metric": 0.23806,
+          "avg_best_trees": 78.2
+        },
+        "WakeUpTime_categories": {
+          "task_type": "ordinal",
+          "n_train": 2702,
+          "n_features_kept": 650,
+          "selected_cfg": "d2_sreg_unb",
+          "oof_metric": 0.26829,
+          "avg_best_trees": 143.3
+        },
+        "WeightKilograms": {
+          "task_type": "regression",
+          "n_train": 2669,
+          "n_features_kept": 650,
+          "selected_cfg": "d4_rich",
+          "oof_metric": 0.82954,
+          "avg_best_trees": 225.2
+        },
+        "age": {
+          "task_type": "regression",
+          "n_train": 3429,
+          "n_features_kept": 650,
+          "selected_cfg": "d2_ureg",
+          "oof_metric": 0.6177,
+          "avg_best_trees": 537.4
+        },
+        "blood_pressure_categories": {
+          "task_type": "ordinal",
+          "n_train": 890,
+          "n_features_kept": 650,
+          "selected_cfg": "d3_bal_bal",
+          "oof_metric": 0.15169,
+          "avg_best_trees": 32.7
+        },
+        "cardiovascular_disease": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 650,
+          "selected_cfg": "d2_ureg",
+          "oof_metric": 0.28898,
+          "avg_best_trees": 160.4
+        },
+        "feel_worthwhile1": {
+          "task_type": "ordinal",
+          "n_train": 1677,
+          "n_features_kept": 650,
+          "selected_cfg": "d2_mreg_bal",
+          "oof_metric": 0.1581,
+          "avg_best_trees": 28.6
+        },
+        "feel_worthwhile2": {
+          "task_type": "ordinal",
+          "n_train": 1680,
+          "n_features_kept": 650,
+          "selected_cfg": "d2_mreg_bal",
+          "oof_metric": 0.13002,
+          "avg_best_trees": 37.1
+        },
+        "feel_worthwhile3": {
+          "task_type": "ordinal",
+          "n_train": 1570,
+          "n_features_kept": 650,
+          "selected_cfg": "d3_bal_bal",
+          "oof_metric": 0.20617,
+          "avg_best_trees": 72.9
+        },
+        "feel_worthwhile4": {
+          "task_type": "ordinal",
+          "n_train": 1183,
+          "n_features_kept": 650,
+          "selected_cfg": "d3_bal_bal",
+          "oof_metric": 0.17722,
+          "avg_best_trees": 45.1
+        },
+        "framingham_risk": {
+          "task_type": "regression",
+          "n_train": 544,
+          "n_features_kept": 650,
+          "selected_cfg": "d2_sreg",
+          "oof_metric": 0.42214,
+          "avg_best_trees": 310.0
+        },
+        "satisfiedwith_life": {
+          "task_type": "ordinal",
+          "n_train": 1676,
+          "n_features_kept": 650,
+          "selected_cfg": "d2_ureg_bal",
+          "oof_metric": 0.16498,
+          "avg_best_trees": 89.3
+        },
+        "sleep_diagnosis1": {
+          "task_type": "binary",
+          "n_train": 2596,
+          "n_features_kept": 650,
+          "selected_cfg": "d2_ureg",
+          "oof_metric": 0.35497,
+          "avg_best_trees": 163.8
+        },
+        "sleep_time_categories": {
+          "task_type": "ordinal",
+          "n_train": 2324,
+          "n_features_kept": 650,
+          "selected_cfg": "d2_ureg_bal",
+          "oof_metric": 0.14331,
+          "avg_best_trees": 69.9
+        },
+        "vigorous_act": {
+          "task_type": "regression",
+          "n_train": 2278,
+          "n_features_kept": 650,
+          "selected_cfg": "d2_ureg",
+          "oof_metric": 0.33144,
+          "avg_best_trees": 122.0
+        },
+        "work": {
+          "task_type": "binary",
+          "n_train": 2325,
+          "n_features_kept": 650,
+          "selected_cfg": "d2_ureg",
+          "oof_metric": 0.92885,
+          "avg_best_trees": 328.2
+        }
+      },
+      "elapsed_sec": 639.26
+    },
+    "xgb_v2_full_demo": {
+      "method": "xgb_v2_full_demo",
+      "overall_fallback_rate": 0.0,
+      "n_rows": 30999,
+      "n_users": 1762,
+      "n_tasks": 32,
+      "quick_point_skill_vs_linear": {
+        "skill": {
+          "Medical conditions": 0.049150237489599014,
+          "Body metrics and biomarkers": 0.34972243231434497,
+          "Demographics": 0.5803271199814669,
+          "Sleep and lifestyle": 0.1721518120283667,
+          "Mental well-being": 0.032197206017972935,
+          "Overall": 0.2367097615663501
+        },
+        "rank": {
+          "Medical conditions": 1.5,
+          "Body metrics and biomarkers": 1.0,
+          "Demographics": 1.0,
+          "Sleep and lifestyle": 1.0,
+          "Mental well-being": 1.4,
+          "Overall": 1.1800000000000002
+        }
+      },
+      "parity_vs_hf_ref": null,
+      "diagnostics": {
+        "Atrial fibrillation (Afib)": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 653,
+          "selected_cfg": "d2_sreg",
+          "oof_metric": 0.06294,
+          "avg_best_trees": 138.8
+        },
+        "BMI_categories": {
+          "task_type": "ordinal",
+          "n_train": 2660,
+          "n_features_kept": 650,
+          "selected_cfg": "d2_sreg_unb",
+          "oof_metric": 0.61688,
+          "avg_best_trees": 308.4
+        },
+        "BMI_values": {
+          "task_type": "regression",
+          "n_train": 2660,
+          "n_features_kept": 650,
+          "selected_cfg": "d3_bal",
+          "oof_metric": 0.76746,
+          "avg_best_trees": 314.2
+        },
+        "BiologicalSex": {
+          "task_type": "binary",
+          "n_train": 3341,
+          "n_features_kept": 650,
+          "selected_cfg": "d3_bal",
+          "oof_metric": 0.95922,
+          "avg_best_trees": 378.6
+        },
+        "CAD": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 653,
+          "selected_cfg": "d2_sreg_sqrtw",
+          "oof_metric": 0.11286,
+          "avg_best_trees": 482.6
+        },
+        "Cerebrovascular Disease": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 653,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.08522,
+          "avg_best_trees": 48.6
+        },
+        "Congenital Heart": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 653,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.0392,
+          "avg_best_trees": 5.6
+        },
+        "Diabetes": {
+          "task_type": "binary",
+          "n_train": 1048,
+          "n_features_kept": 653,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.22666,
+          "avg_best_trees": 97.2
+        },
+        "GoSleepTime_categories": {
+          "task_type": "ordinal",
+          "n_train": 2725,
+          "n_features_kept": 653,
+          "selected_cfg": "d3_bal_bal",
+          "oof_metric": 0.27642,
+          "avg_best_trees": 112.2
+        },
+        "Hdl": {
+          "task_type": "regression",
+          "n_train": 797,
+          "n_features_kept": 653,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.25501,
+          "avg_best_trees": 41.2
+        },
+        "Heart Failure or CHF": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 653,
+          "selected_cfg": "d2_sreg_sqrtw",
+          "oof_metric": 0.03015,
+          "avg_best_trees": 298.4
+        },
+        "Hypertension": {
+          "task_type": "binary",
+          "n_train": 1048,
+          "n_features_kept": 653,
+          "selected_cfg": "d4_rich",
+          "oof_metric": 0.52242,
+          "avg_best_trees": 111.6
+        },
+        "Ldl": {
+          "task_type": "regression",
+          "n_train": 668,
+          "n_features_kept": 653,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.14657,
+          "avg_best_trees": 15.4
+        },
+        "PH": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 653,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.10904,
+          "avg_best_trees": 137.6
+        },
+        "Peripheral/Systemic Vascular Disease": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 653,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.01585,
+          "avg_best_trees": 11.0
+        },
+        "SystolicBloodPressure": {
+          "task_type": "regression",
+          "n_train": 890,
+          "n_features_kept": 653,
+          "selected_cfg": "d2_sreg",
+          "oof_metric": 0.20801,
+          "avg_best_trees": 80.6
+        },
+        "TotalCholesterol": {
+          "task_type": "regression",
+          "n_train": 841,
+          "n_features_kept": 653,
+          "selected_cfg": "d2_ureg",
+          "oof_metric": 0.23081,
+          "avg_best_trees": 73.4
+        },
+        "WakeUpTime_categories": {
+          "task_type": "ordinal",
+          "n_train": 2702,
+          "n_features_kept": 653,
+          "selected_cfg": "d3_bal_unb",
+          "oof_metric": 0.28702,
+          "avg_best_trees": 109.7
+        },
+        "WeightKilograms": {
+          "task_type": "regression",
+          "n_train": 2669,
+          "n_features_kept": 650,
+          "selected_cfg": "d4_rich",
+          "oof_metric": 0.82954,
+          "avg_best_trees": 225.2
+        },
+        "age": {
+          "task_type": "regression",
+          "n_train": 3429,
+          "n_features_kept": 650,
+          "selected_cfg": "d2_ureg",
+          "oof_metric": 0.6177,
+          "avg_best_trees": 537.4
+        },
+        "blood_pressure_categories": {
+          "task_type": "ordinal",
+          "n_train": 890,
+          "n_features_kept": 653,
+          "selected_cfg": "d2_mreg_bal",
+          "oof_metric": 0.21028,
+          "avg_best_trees": 36.3
+        },
+        "cardiovascular_disease": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 653,
+          "selected_cfg": "d3_bal",
+          "oof_metric": 0.33202,
+          "avg_best_trees": 84.6
+        },
+        "feel_worthwhile1": {
+          "task_type": "ordinal",
+          "n_train": 1677,
+          "n_features_kept": 653,
+          "selected_cfg": "d3_bal_bal",
+          "oof_metric": 0.17091,
+          "avg_best_trees": 33.8
+        },
+        "feel_worthwhile2": {
+          "task_type": "ordinal",
+          "n_train": 1680,
+          "n_features_kept": 653,
+          "selected_cfg": "d2_mreg_bal",
+          "oof_metric": 0.12823,
+          "avg_best_trees": 38.5
+        },
+        "feel_worthwhile3": {
+          "task_type": "ordinal",
+          "n_train": 1570,
+          "n_features_kept": 653,
+          "selected_cfg": "d2_sreg_bal",
+          "oof_metric": 0.19004,
+          "avg_best_trees": 87.7
+        },
+        "feel_worthwhile4": {
+          "task_type": "ordinal",
+          "n_train": 1183,
+          "n_features_kept": 653,
+          "selected_cfg": "d2_sreg_bal",
+          "oof_metric": 0.19976,
+          "avg_best_trees": 56.6
+        },
+        "framingham_risk": {
+          "task_type": "regression",
+          "n_train": 544,
+          "n_features_kept": 650,
+          "selected_cfg": "d2_sreg",
+          "oof_metric": 0.42214,
+          "avg_best_trees": 310.0
+        },
+        "satisfiedwith_life": {
+          "task_type": "ordinal",
+          "n_train": 1676,
+          "n_features_kept": 653,
+          "selected_cfg": "d2_sreg_bal",
+          "oof_metric": 0.19352,
+          "avg_best_trees": 57.0
+        },
+        "sleep_diagnosis1": {
+          "task_type": "binary",
+          "n_train": 2596,
+          "n_features_kept": 653,
+          "selected_cfg": "d2_ureg",
+          "oof_metric": 0.38257,
+          "avg_best_trees": 216.4
+        },
+        "sleep_time_categories": {
+          "task_type": "ordinal",
+          "n_train": 2324,
+          "n_features_kept": 653,
+          "selected_cfg": "d2_mreg_bal",
+          "oof_metric": 0.13132,
+          "avg_best_trees": 55.8
+        },
+        "vigorous_act": {
+          "task_type": "regression",
+          "n_train": 2278,
+          "n_features_kept": 653,
+          "selected_cfg": "d2_ureg",
+          "oof_metric": 0.3318,
+          "avg_best_trees": 148.4
+        },
+        "work": {
+          "task_type": "binary",
+          "n_train": 2325,
+          "n_features_kept": 653,
+          "selected_cfg": "d3_bal",
+          "oof_metric": 0.94797,
+          "avg_best_trees": 177.2
+        }
+      },
+      "elapsed_sec": 1178.0
+    },
+    "xgb_v2_m1": {
+      "method": "xgb_v2_m1",
+      "overall_fallback_rate": 0.0,
+      "n_rows": 30999,
+      "n_users": 1762,
+      "n_tasks": 32,
+      "quick_point_skill_vs_linear": {
+        "skill": {
+          "Medical conditions": 0.001746805804753615,
+          "Body metrics and biomarkers": 0.3284772056236448,
+          "Demographics": 0.5696367392176135,
+          "Sleep and lifestyle": 0.11474817373723023,
+          "Mental well-being": 0.013576490254269324,
+          "Overall": 0.20563708292750232
+        },
+        "rank": {
+          "Medical conditions": 1.5,
+          "Body metrics and biomarkers": 1.0,
+          "Demographics": 1.0,
+          "Sleep and lifestyle": 1.0,
+          "Mental well-being": 1.6,
+          "Overall": 1.22
+        }
+      },
+      "parity_vs_hf_ref": null,
+      "diagnostics": {
+        "Atrial fibrillation (Afib)": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 451,
+          "selected_cfg": "d2_sreg",
+          "oof_metric": 0.06116,
+          "avg_best_trees": 158.8
+        },
+        "BMI_categories": {
+          "task_type": "ordinal",
+          "n_train": 2660,
+          "n_features_kept": 451,
+          "selected_cfg": "d3_bal_unb",
+          "oof_metric": 0.61042,
+          "avg_best_trees": 239.6
+        },
+        "BMI_values": {
+          "task_type": "regression",
+          "n_train": 2660,
+          "n_features_kept": 451,
+          "selected_cfg": "d4_rich",
+          "oof_metric": 0.75279,
+          "avg_best_trees": 268.0
+        },
+        "BiologicalSex": {
+          "task_type": "binary",
+          "n_train": 3341,
+          "n_features_kept": 451,
+          "selected_cfg": "d3_bal",
+          "oof_metric": 0.95967,
+          "avg_best_trees": 295.6
+        },
+        "CAD": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 451,
+          "selected_cfg": "d3_bal",
+          "oof_metric": 0.09015,
+          "avg_best_trees": 27.4
+        },
+        "Cerebrovascular Disease": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 451,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.05328,
+          "avg_best_trees": 40.4
+        },
+        "Congenital Heart": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 451,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.02619,
+          "avg_best_trees": 29.2
+        },
+        "Diabetes": {
+          "task_type": "binary",
+          "n_train": 1048,
+          "n_features_kept": 451,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.18336,
+          "avg_best_trees": 81.8
+        },
+        "GoSleepTime_categories": {
+          "task_type": "ordinal",
+          "n_train": 2725,
+          "n_features_kept": 451,
+          "selected_cfg": "d2_ureg_bal",
+          "oof_metric": 0.24994,
+          "avg_best_trees": 189.3
+        },
+        "Hdl": {
+          "task_type": "regression",
+          "n_train": 797,
+          "n_features_kept": 451,
+          "selected_cfg": "d2_sreg",
+          "oof_metric": 0.26202,
+          "avg_best_trees": 86.2
+        },
+        "Heart Failure or CHF": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 451,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.09766,
+          "avg_best_trees": 99.0
+        },
+        "Hypertension": {
+          "task_type": "binary",
+          "n_train": 1048,
+          "n_features_kept": 451,
+          "selected_cfg": "d4_rich",
+          "oof_metric": 0.44795,
+          "avg_best_trees": 68.2
+        },
+        "Ldl": {
+          "task_type": "regression",
+          "n_train": 668,
+          "n_features_kept": 451,
+          "selected_cfg": "d2_sreg",
+          "oof_metric": 0.14936,
+          "avg_best_trees": 26.0
+        },
+        "PH": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 451,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.09106,
+          "avg_best_trees": 118.4
+        },
+        "Peripheral/Systemic Vascular Disease": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 451,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.01882,
+          "avg_best_trees": 10.6
+        },
+        "SystolicBloodPressure": {
+          "task_type": "regression",
+          "n_train": 890,
+          "n_features_kept": 451,
+          "selected_cfg": "d2_ureg",
+          "oof_metric": 0.18776,
+          "avg_best_trees": 39.4
+        },
+        "TotalCholesterol": {
+          "task_type": "regression",
+          "n_train": 841,
+          "n_features_kept": 451,
+          "selected_cfg": "d2_ureg",
+          "oof_metric": 0.24563,
+          "avg_best_trees": 71.2
+        },
+        "WakeUpTime_categories": {
+          "task_type": "ordinal",
+          "n_train": 2702,
+          "n_features_kept": 451,
+          "selected_cfg": "d3_bal_bal",
+          "oof_metric": 0.25843,
+          "avg_best_trees": 90.6
+        },
+        "WeightKilograms": {
+          "task_type": "regression",
+          "n_train": 2669,
+          "n_features_kept": 451,
+          "selected_cfg": "d4_rich",
+          "oof_metric": 0.82288,
+          "avg_best_trees": 276.0
+        },
+        "age": {
+          "task_type": "regression",
+          "n_train": 3429,
+          "n_features_kept": 451,
+          "selected_cfg": "d4_rich",
+          "oof_metric": 0.60292,
+          "avg_best_trees": 269.4
+        },
+        "blood_pressure_categories": {
+          "task_type": "ordinal",
+          "n_train": 890,
+          "n_features_kept": 451,
+          "selected_cfg": "d2_ureg_bal",
+          "oof_metric": 0.18443,
+          "avg_best_trees": 60.1
+        },
+        "cardiovascular_disease": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 451,
+          "selected_cfg": "d2_sreg_sqrtw",
+          "oof_metric": 0.28636,
+          "avg_best_trees": 204.8
+        },
+        "feel_worthwhile1": {
+          "task_type": "ordinal",
+          "n_train": 1677,
+          "n_features_kept": 451,
+          "selected_cfg": "d2_ureg_bal",
+          "oof_metric": 0.14908,
+          "avg_best_trees": 49.7
+        },
+        "feel_worthwhile2": {
+          "task_type": "ordinal",
+          "n_train": 1680,
+          "n_features_kept": 451,
+          "selected_cfg": "d2_sreg_bal",
+          "oof_metric": 0.14822,
+          "avg_best_trees": 50.0
+        },
+        "feel_worthwhile3": {
+          "task_type": "ordinal",
+          "n_train": 1570,
+          "n_features_kept": 451,
+          "selected_cfg": "d2_sreg_bal",
+          "oof_metric": 0.18121,
+          "avg_best_trees": 107.1
+        },
+        "feel_worthwhile4": {
+          "task_type": "ordinal",
+          "n_train": 1183,
+          "n_features_kept": 451,
+          "selected_cfg": "d3_bal_bal",
+          "oof_metric": 0.16652,
+          "avg_best_trees": 43.9
+        },
+        "framingham_risk": {
+          "task_type": "regression",
+          "n_train": 544,
+          "n_features_kept": 451,
+          "selected_cfg": "d3_bal",
+          "oof_metric": 0.43799,
+          "avg_best_trees": 151.2
+        },
+        "satisfiedwith_life": {
+          "task_type": "ordinal",
+          "n_train": 1676,
+          "n_features_kept": 451,
+          "selected_cfg": "d2_mreg_bal",
+          "oof_metric": 0.18575,
+          "avg_best_trees": 56.9
+        },
+        "sleep_diagnosis1": {
+          "task_type": "binary",
+          "n_train": 2596,
+          "n_features_kept": 451,
+          "selected_cfg": "d2_ureg",
+          "oof_metric": 0.34978,
+          "avg_best_trees": 160.4
+        },
+        "sleep_time_categories": {
+          "task_type": "ordinal",
+          "n_train": 2324,
+          "n_features_kept": 451,
+          "selected_cfg": "d2_ureg_bal",
+          "oof_metric": 0.14813,
+          "avg_best_trees": 92.8
+        },
+        "vigorous_act": {
+          "task_type": "regression",
+          "n_train": 2278,
+          "n_features_kept": 451,
+          "selected_cfg": "d2_ureg",
+          "oof_metric": 0.32218,
+          "avg_best_trees": 111.6
+        },
+        "work": {
+          "task_type": "binary",
+          "n_train": 2325,
+          "n_features_kept": 451,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.91988,
+          "avg_best_trees": 229.4
+        }
+      },
+      "elapsed_sec": 455.64
+    },
+    "xgb_v2_m12": {
+      "method": "xgb_v2_m12",
+      "overall_fallback_rate": 0.0,
+      "n_rows": 30999,
+      "n_users": 1762,
+      "n_tasks": 32,
+      "quick_point_skill_vs_linear": {
+        "skill": {
+          "Medical conditions": 0.021448567519098294,
+          "Body metrics and biomarkers": 0.3354171234861768,
+          "Demographics": 0.566407575635051,
+          "Sleep and lifestyle": 0.11386148262173212,
+          "Mental well-being": 0.025802698309075223,
+          "Overall": 0.21258748951422665
+        },
+        "rank": {
+          "Medical conditions": 1.5,
+          "Body metrics and biomarkers": 1.125,
+          "Demographics": 1.0,
+          "Sleep and lifestyle": 1.2,
+          "Mental well-being": 1.2,
+          "Overall": 1.205
+        }
+      },
+      "parity_vs_hf_ref": null,
+      "diagnostics": {
+        "Atrial fibrillation (Afib)": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 513,
+          "selected_cfg": "d4_rich",
+          "oof_metric": 0.05854,
+          "avg_best_trees": 101.6
+        },
+        "BMI_categories": {
+          "task_type": "ordinal",
+          "n_train": 2660,
+          "n_features_kept": 513,
+          "selected_cfg": "d2_sreg_unb",
+          "oof_metric": 0.60825,
+          "avg_best_trees": 281.6
+        },
+        "BMI_values": {
+          "task_type": "regression",
+          "n_train": 2660,
+          "n_features_kept": 513,
+          "selected_cfg": "d4_rich",
+          "oof_metric": 0.75639,
+          "avg_best_trees": 256.4
+        },
+        "BiologicalSex": {
+          "task_type": "binary",
+          "n_train": 3341,
+          "n_features_kept": 513,
+          "selected_cfg": "d2_sreg_sqrtw",
+          "oof_metric": 0.96121,
+          "avg_best_trees": 712.4
+        },
+        "CAD": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 513,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.08885,
+          "avg_best_trees": 46.0
+        },
+        "Cerebrovascular Disease": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 513,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.0683,
+          "avg_best_trees": 23.2
+        },
+        "Congenital Heart": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 513,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.04676,
+          "avg_best_trees": 14.0
+        },
+        "Diabetes": {
+          "task_type": "binary",
+          "n_train": 1048,
+          "n_features_kept": 513,
+          "selected_cfg": "d2_ureg",
+          "oof_metric": 0.16506,
+          "avg_best_trees": 396.4
+        },
+        "GoSleepTime_categories": {
+          "task_type": "ordinal",
+          "n_train": 2725,
+          "n_features_kept": 513,
+          "selected_cfg": "d2_mreg_bal",
+          "oof_metric": 0.25512,
+          "avg_best_trees": 134.2
+        },
+        "Hdl": {
+          "task_type": "regression",
+          "n_train": 797,
+          "n_features_kept": 513,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.27054,
+          "avg_best_trees": 69.4
+        },
+        "Heart Failure or CHF": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 513,
+          "selected_cfg": "d2_sreg_sqrtw",
+          "oof_metric": 0.01781,
+          "avg_best_trees": 362.8
+        },
+        "Hypertension": {
+          "task_type": "binary",
+          "n_train": 1048,
+          "n_features_kept": 513,
+          "selected_cfg": "d4_rich",
+          "oof_metric": 0.44715,
+          "avg_best_trees": 80.6
+        },
+        "Ldl": {
+          "task_type": "regression",
+          "n_train": 668,
+          "n_features_kept": 513,
+          "selected_cfg": "d2_sreg",
+          "oof_metric": 0.14182,
+          "avg_best_trees": 37.2
+        },
+        "PH": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 513,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.09333,
+          "avg_best_trees": 132.0
+        },
+        "Peripheral/Systemic Vascular Disease": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 513,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.01502,
+          "avg_best_trees": 23.2
+        },
+        "SystolicBloodPressure": {
+          "task_type": "regression",
+          "n_train": 890,
+          "n_features_kept": 513,
+          "selected_cfg": "d2_ureg",
+          "oof_metric": 0.17456,
+          "avg_best_trees": 51.0
+        },
+        "TotalCholesterol": {
+          "task_type": "regression",
+          "n_train": 841,
+          "n_features_kept": 513,
+          "selected_cfg": "d2_ureg",
+          "oof_metric": 0.24862,
+          "avg_best_trees": 82.2
+        },
+        "WakeUpTime_categories": {
+          "task_type": "ordinal",
+          "n_train": 2702,
+          "n_features_kept": 513,
+          "selected_cfg": "d3_bal_unb",
+          "oof_metric": 0.27468,
+          "avg_best_trees": 100.2
+        },
+        "WeightKilograms": {
+          "task_type": "regression",
+          "n_train": 2669,
+          "n_features_kept": 513,
+          "selected_cfg": "d3_bal",
+          "oof_metric": 0.82629,
+          "avg_best_trees": 419.2
+        },
+        "age": {
+          "task_type": "regression",
+          "n_train": 3429,
+          "n_features_kept": 513,
+          "selected_cfg": "d3_bal",
+          "oof_metric": 0.60888,
+          "avg_best_trees": 341.6
+        },
+        "blood_pressure_categories": {
+          "task_type": "ordinal",
+          "n_train": 890,
+          "n_features_kept": 513,
+          "selected_cfg": "d2_mreg_bal",
+          "oof_metric": 0.17347,
+          "avg_best_trees": 28.9
+        },
+        "cardiovascular_disease": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 513,
+          "selected_cfg": "d2_ureg",
+          "oof_metric": 0.28085,
+          "avg_best_trees": 194.2
+        },
+        "feel_worthwhile1": {
+          "task_type": "ordinal",
+          "n_train": 1677,
+          "n_features_kept": 513,
+          "selected_cfg": "d3_bal_bal",
+          "oof_metric": 0.14466,
+          "avg_best_trees": 32.7
+        },
+        "feel_worthwhile2": {
+          "task_type": "ordinal",
+          "n_train": 1680,
+          "n_features_kept": 513,
+          "selected_cfg": "d2_mreg_bal",
+          "oof_metric": 0.12331,
+          "avg_best_trees": 48.3
+        },
+        "feel_worthwhile3": {
+          "task_type": "ordinal",
+          "n_train": 1570,
+          "n_features_kept": 513,
+          "selected_cfg": "d2_mreg_bal",
+          "oof_metric": 0.19506,
+          "avg_best_trees": 46.1
+        },
+        "feel_worthwhile4": {
+          "task_type": "ordinal",
+          "n_train": 1183,
+          "n_features_kept": 513,
+          "selected_cfg": "d2_mreg_bal",
+          "oof_metric": 0.16687,
+          "avg_best_trees": 48.1
+        },
+        "framingham_risk": {
+          "task_type": "regression",
+          "n_train": 544,
+          "n_features_kept": 513,
+          "selected_cfg": "d3_bal",
+          "oof_metric": 0.42376,
+          "avg_best_trees": 149.4
+        },
+        "satisfiedwith_life": {
+          "task_type": "ordinal",
+          "n_train": 1676,
+          "n_features_kept": 513,
+          "selected_cfg": "d2_mreg_bal",
+          "oof_metric": 0.18056,
+          "avg_best_trees": 44.5
+        },
+        "sleep_diagnosis1": {
+          "task_type": "binary",
+          "n_train": 2596,
+          "n_features_kept": 513,
+          "selected_cfg": "d2_ureg",
+          "oof_metric": 0.34946,
+          "avg_best_trees": 177.0
+        },
+        "sleep_time_categories": {
+          "task_type": "ordinal",
+          "n_train": 2324,
+          "n_features_kept": 513,
+          "selected_cfg": "d2_ureg_bal",
+          "oof_metric": 0.11537,
+          "avg_best_trees": 69.7
+        },
+        "vigorous_act": {
+          "task_type": "regression",
+          "n_train": 2278,
+          "n_features_kept": 513,
+          "selected_cfg": "d2_ureg",
+          "oof_metric": 0.33019,
+          "avg_best_trees": 115.2
+        },
+        "work": {
+          "task_type": "binary",
+          "n_train": 2325,
+          "n_features_kept": 513,
+          "selected_cfg": "d2_ureg",
+          "oof_metric": 0.92008,
+          "avg_best_trees": 335.8
+        }
+      },
+      "elapsed_sec": 520.83
+    },
+    "xgb_v2_plus_all_off": {
+      "method": "xgb_v2_plus_all_off",
+      "overall_fallback_rate": 0.0,
+      "n_rows": 30999,
+      "n_users": 1762,
+      "n_tasks": 32,
+      "quick_point_skill_vs_linear": {
+        "skill": {
+          "Medical conditions": 0.016600833744731647,
+          "Body metrics and biomarkers": 0.342347160334453,
+          "Demographics": 0.566263039214151,
+          "Sleep and lifestyle": 0.14961704123489838,
+          "Mental well-being": 0.029599285715553147,
+          "Overall": 0.22088547204875741
+        },
+        "rank": {
+          "Medical conditions": 1.4166666666666667,
+          "Body metrics and biomarkers": 1.0,
+          "Demographics": 1.0,
+          "Sleep and lifestyle": 1.0,
+          "Mental well-being": 1.4,
+          "Overall": 1.1633333333333333
+        }
+      },
+      "parity_vs_hf_ref": null,
+      "diagnostics": {
+        "Atrial fibrillation (Afib)": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 774,
+          "selected_cfg": "d2_sreg",
+          "oof_metric": 0.05591,
+          "avg_best_trees": 127.6
+        },
+        "BMI_categories": {
+          "task_type": "ordinal",
+          "n_train": 2660,
+          "n_features_kept": 774,
+          "selected_cfg": "d3_bal_unb",
+          "oof_metric": 0.62509,
+          "avg_best_trees": 214.6
+        },
+        "BMI_values": {
+          "task_type": "regression",
+          "n_train": 2660,
+          "n_features_kept": 774,
+          "selected_cfg": "d3_bal",
+          "oof_metric": 0.76647,
+          "avg_best_trees": 271.2
+        },
+        "BiologicalSex": {
+          "task_type": "binary",
+          "n_train": 3341,
+          "n_features_kept": 774,
+          "selected_cfg": "d2_ureg",
+          "oof_metric": 0.95935,
+          "avg_best_trees": 657.2
+        },
+        "CAD": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 774,
+          "selected_cfg": "d4_rich",
+          "oof_metric": 0.09136,
+          "avg_best_trees": 74.8
+        },
+        "Cerebrovascular Disease": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 774,
+          "selected_cfg": "d3_bal",
+          "oof_metric": 0.07223,
+          "avg_best_trees": 40.6
+        },
+        "Congenital Heart": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 774,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.04146,
+          "avg_best_trees": 19.8
+        },
+        "Diabetes": {
+          "task_type": "binary",
+          "n_train": 1048,
+          "n_features_kept": 774,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.17419,
+          "avg_best_trees": 58.4
+        },
+        "GoSleepTime_categories": {
+          "task_type": "ordinal",
+          "n_train": 2725,
+          "n_features_kept": 774,
+          "selected_cfg": "d3_bal_bal",
+          "oof_metric": 0.2579,
+          "avg_best_trees": 96.7
+        },
+        "Hdl": {
+          "task_type": "regression",
+          "n_train": 797,
+          "n_features_kept": 774,
+          "selected_cfg": "d2_sreg",
+          "oof_metric": 0.25339,
+          "avg_best_trees": 99.2
+        },
+        "Heart Failure or CHF": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 774,
+          "selected_cfg": "d2_sreg_sqrtw",
+          "oof_metric": 0.03098,
+          "avg_best_trees": 324.8
+        },
+        "Hypertension": {
+          "task_type": "binary",
+          "n_train": 1048,
+          "n_features_kept": 774,
+          "selected_cfg": "d3_bal",
+          "oof_metric": 0.44226,
+          "avg_best_trees": 66.8
+        },
+        "Ldl": {
+          "task_type": "regression",
+          "n_train": 668,
+          "n_features_kept": 774,
+          "selected_cfg": "d2_ureg",
+          "oof_metric": 0.1452,
+          "avg_best_trees": 58.8
+        },
+        "PH": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 774,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.1005,
+          "avg_best_trees": 123.2
+        },
+        "Peripheral/Systemic Vascular Disease": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 774,
+          "selected_cfg": "d2_mreg",
+          "oof_metric": 0.01299,
+          "avg_best_trees": 14.0
+        },
+        "SystolicBloodPressure": {
+          "task_type": "regression",
+          "n_train": 890,
+          "n_features_kept": 774,
+          "selected_cfg": "d2_ureg",
+          "oof_metric": 0.17804,
+          "avg_best_trees": 56.8
+        },
+        "TotalCholesterol": {
+          "task_type": "regression",
+          "n_train": 841,
+          "n_features_kept": 774,
+          "selected_cfg": "d2_ureg",
+          "oof_metric": 0.24623,
+          "avg_best_trees": 92.0
+        },
+        "WakeUpTime_categories": {
+          "task_type": "ordinal",
+          "n_train": 2702,
+          "n_features_kept": 774,
+          "selected_cfg": "d2_sreg_unb",
+          "oof_metric": 0.25755,
+          "avg_best_trees": 149.7
+        },
+        "WeightKilograms": {
+          "task_type": "regression",
+          "n_train": 2669,
+          "n_features_kept": 774,
+          "selected_cfg": "d3_bal",
+          "oof_metric": 0.83156,
+          "avg_best_trees": 314.4
+        },
+        "age": {
+          "task_type": "regression",
+          "n_train": 3429,
+          "n_features_kept": 774,
+          "selected_cfg": "d2_sreg",
+          "oof_metric": 0.6161,
+          "avg_best_trees": 483.8
+        },
+        "blood_pressure_categories": {
+          "task_type": "ordinal",
+          "n_train": 890,
+          "n_features_kept": 774,
+          "selected_cfg": "d2_sreg_bal",
+          "oof_metric": 0.19941,
+          "avg_best_trees": 41.0
+        },
+        "cardiovascular_disease": {
+          "task_type": "binary",
+          "n_train": 2197,
+          "n_features_kept": 774,
+          "selected_cfg": "d4_rich",
+          "oof_metric": 0.29306,
+          "avg_best_trees": 76.6
+        },
+        "feel_worthwhile1": {
+          "task_type": "ordinal",
+          "n_train": 1677,
+          "n_features_kept": 774,
+          "selected_cfg": "d2_mreg_bal",
+          "oof_metric": 0.13803,
+          "avg_best_trees": 30.3
+        },
+        "feel_worthwhile2": {
+          "task_type": "ordinal",
+          "n_train": 1680,
+          "n_features_kept": 774,
+          "selected_cfg": "d2_mreg_bal",
+          "oof_metric": 0.15672,
+          "avg_best_trees": 42.3
+        },
+        "feel_worthwhile3": {
+          "task_type": "ordinal",
+          "n_train": 1570,
+          "n_features_kept": 774,
+          "selected_cfg": "d2_sreg_bal",
+          "oof_metric": 0.18818,
+          "avg_best_trees": 79.0
+        },
+        "feel_worthwhile4": {
+          "task_type": "ordinal",
+          "n_train": 1183,
+          "n_features_kept": 774,
+          "selected_cfg": "d2_mreg_bal",
+          "oof_metric": 0.16886,
+          "avg_best_trees": 54.5
+        },
+        "framingham_risk": {
+          "task_type": "regression",
+          "n_train": 544,
+          "n_features_kept": 775,
+          "selected_cfg": "d2_sreg",
+          "oof_metric": 0.42668,
+          "avg_best_trees": 287.8
+        },
+        "satisfiedwith_life": {
+          "task_type": "ordinal",
+          "n_train": 1676,
+          "n_features_kept": 774,
+          "selected_cfg": "d2_mreg_bal",
+          "oof_metric": 0.17148,
+          "avg_best_trees": 51.5
+        },
+        "sleep_diagnosis1": {
+          "task_type": "binary",
+          "n_train": 2596,
+          "n_features_kept": 774,
+          "selected_cfg": "d2_ureg",
+          "oof_metric": 0.36055,
+          "avg_best_trees": 154.4
+        },
+        "sleep_time_categories": {
+          "task_type": "ordinal",
+          "n_train": 2324,
+          "n_features_kept": 774,
+          "selected_cfg": "d2_sreg_bal",
+          "oof_metric": 0.13803,
+          "avg_best_trees": 60.9
+        },
+        "vigorous_act": {
+          "task_type": "regression",
+          "n_train": 2278,
+          "n_features_kept": 774,
+          "selected_cfg": "d2_ureg",
+          "oof_metric": 0.32852,
+          "avg_best_trees": 122.4
+        },
+        "work": {
+          "task_type": "binary",
+          "n_train": 2325,
+          "n_features_kept": 774,
+          "selected_cfg": "d2_ureg",
+          "oof_metric": 0.92801,
+          "avg_best_trees": 298.4
+        }
+      },
+      "elapsed_sec": 751.27
+    }
+  }
+}
